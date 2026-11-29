@@ -1,32 +1,38 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-11-29T14:00:47.038200+00:00",
+ "generatedAt": "2026-11-29T23:01:01.969927+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-11-29T14:01:12.933675+00:00",
+  "generatedAt": "2026-11-29T23:01:09.487042+00:00",
   "bullets": [
    {
-    "text": "Frontier AI models now generate images more effectively through code than dedicated image generators, shifting how visual AI reasoning works.",
+    "text": "Nvidia CEO Jensen Huang testifies before Congress this week on separate occasions, signaling heightened legislative scrutiny of AI hardware dominance and national security implications.",
+    "links": [
+     "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+    ]
+   },
+   {
+    "text": "Frontier language models now generate superior images through code-based outputs rather than dedicated image generators, reshaping how AI labs approach visual reasoning capabilities.",
     "links": [
      "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     ]
    },
    {
-    "text": "Frontier labs are aggressively acquiring coding datasets to train models, creating a competitive market where exclusivity versus cost shapes AI development strategy.",
+    "text": "AI infrastructure costs are shifting dramatically as labs aggressively acquire coding data at premium prices, creating a competitive market that shapes model training strategies and competitive advantage.",
     "links": [
      "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
      "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"
     ]
    },
    {
-    "text": "Samsung is testing photo reframing that lets users change angles after capture, bringing AI-powered computational photography to consumer devices.",
+    "text": "Samsung's upcoming Recompose feature enables users to change photo angles after capture using AI, bringing computational photography from research into mainstream consumer devices.",
     "links": [
      "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
     ]
    },
    {
-    "text": "The U.S. government views AI as systemically important to economic and national security, raising questions about whether industry failure would trigger state intervention akin to 2008 bank bailouts.",
+    "text": "Optical AI chips using light waves instead of electronics are in development to drastically reduce energy consumption, addressing the computational bottleneck limiting AI deployment at scale.",
     "links": [
-     "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-is-Too-Big-to-Fail-e3t47qv"
+     "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
     ]
    }
   ]
@@ -71,6 +77,24 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Jensen Huang scheduled to testify before Congress this week",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-11-29T21:43:48+00:00",
+   "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Nvidia CEO Jensen Huang is scheduled to testify before both houses of Congress this week, with separate sessions including one on Tuesday before three House committees (intelligence, foreign affairs, and others) and another closed-door session on Wednesday where Nvidia's General Counsel Tim Teter will also be questioned.",
+   "whyMatters": [
+    "Congressional scrutiny of Nvidia reflects growing policy attention to AI chip manufacturing and export controls, particularly around national security and foreign competition concerns",
+    "These hearings signal that policymakers are engaging directly with major AI infrastructure providers on regulatory and geopolitical questions that will shape AI development and deployment in the U.S."
+   ]
+  },
   {
    "title": "The Personal Software People Are Actually Building With AI",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Personal-Software-People-Are-Actually-Building-With-AI-e3t75sd",
@@ -830,24 +854,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Highlights safety and reliability challenges in autonomous delivery systems at scale",
     "Raises regulatory questions about how FAA oversight will evolve as commercial drone operations expand"
-   ]
-  },
-  {
-   "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-   "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-11-24T18:38:16+00:00",
-   "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "David Fincher's new film, a sequel to Once Upon a Time in Hollywood, is facing accusations from early screeners that it used generative AI, with viewers noting uncanny and inconsistent visuals throughout.",
-   "whyMatters": [
-    "Tests audience and industry attitudes toward AI use in filmmaking and visual consistency standards",
-    "Raises disclosure questions: whether filmmakers should be transparent about AI use in production"
    ]
   },
   {
@@ -3425,42 +3431,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "AI-driven vulnerability discovery is accelerating the pace of security research, creating both offensive and defensive pressures on the industry",
     "Organizations need clearer guardrails and testing standards to distinguish between reliable AI-generated exploits and those that fail in real-world conditions, affecting incident response and risk management"
-   ]
-  },
-  {
-   "title": "Reclaiming Human Agency – Part 2 #74",
-   "link": "https://aiandfaith.org/aif-podcast/reclaiming-human-agency-part-2/",
-   "source": "AI and Faith",
-   "category": "religion",
-   "date": "2026-10-15T20:40:46+00:00",
-   "summary": "In this conversation, we continue our discussion of the book ⁠Reclaiming Human Agency in the Age of Artificial Intelligence⁠. In the ⁠previous episode⁠, we were joined by three of the",
-   "religionScore": 5,
-   "religionHits": [],
-   "audio": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-9-15/434257510-44100-2-758db32bdcddc.m4a",
-   "image": "https://aiandfaith.org/wp-content/uploads/2026/10/AIF-PODCAST-Reclaiming-Human-Agency-podcast-image_result-300x300.webp",
-   "themes": [],
-   "aiSummary": "A podcast episode continues discussion of the book 'Reclaiming Human Agency in the Age of Artificial Intelligence,' examining how humans can maintain agency and autonomy as AI systems expand in influence and decision-making.",
-   "whyMatters": [
-    "Directly addresses the intersection of AI ethics and religious/philosophical frameworks around human dignity and choice—core concerns for faith communities and educators",
-    "Provides structured exploration of how individuals and institutions can resist over-automation and maintain meaningful human participation in consequential decisions"
-   ]
-  },
-  {
-   "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-   "link": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-10-15T16:08:03+00:00",
-   "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind used its Antigravity for Science platform to accelerate discovery of new antimicrobial peptides, which are protein-based compounds that can combat bacterial and other microbial infections. The system helps researchers identify promising candidates faster than conventional laboratory methods.",
-   "whyMatters": [
-    "Addresses urgent public health need for novel antimicrobials as antibiotic resistance spreads globally",
-    "Demonstrates practical AI application to drug discovery that could reduce time and cost of bringing new therapies to market"
    ]
   }
  ]
