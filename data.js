@@ -1,82 +1,205 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-11-29T23:01:01.969927+00:00",
+ "generatedAt": "2026-11-30T14:20:12.115061+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-11-29T23:01:09.487042+00:00",
+  "generatedAt": "2026-11-30T14:20:32.527425+00:00",
   "bullets": [
    {
-    "text": "Nvidia CEO Jensen Huang testifies before Congress this week on separate occasions, signaling heightened legislative scrutiny of AI hardware dominance and national security implications.",
+    "text": "Nvidia CEO Jensen Huang testifies before Congress this week amid intensifying government scrutiny of AI industry dominance and national security implications.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
     ]
    },
    {
-    "text": "Frontier language models now generate superior images through code-based outputs rather than dedicated image generators, reshaping how AI labs approach visual reasoning capabilities.",
+    "text": "Amazon launches Quick Docs, Sheets, and Slides to directly compete with Microsoft 365 and Google Workspace, extending AI into enterprise productivity.",
     "links": [
-     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+     "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
     ]
    },
    {
-    "text": "AI infrastructure costs are shifting dramatically as labs aggressively acquire coding data at premium prices, creating a competitive market that shapes model training strategies and competitive advantage.",
+    "text": "Frontier labs are aggressively acquiring coding datasets at premium prices, signaling that high-quality training data has become a critical competitive asset.",
     "links": [
      "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
      "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"
     ]
    },
    {
-    "text": "Samsung's upcoming Recompose feature enables users to change photo angles after capture using AI, bringing computational photography from research into mainstream consumer devices.",
+    "text": "First fully end-to-end encrypted LLM, Bel-0, launches using homomorphic encryption—proving privacy-preserving AI is feasible but with significant performance tradeoffs.",
     "links": [
-     "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
-    ]
-   },
-   {
-    "text": "Optical AI chips using light waves instead of electronics are in development to drastically reduce energy consumption, addressing the computational bottleneck limiting AI deployment at scale.",
-    "links": [
-     "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
+     "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
     ]
    }
   ]
  },
  "lastDigestBrief": {
-  "generatedAt": "2026-11-29T12:29:34.768252+00:00",
+  "generatedAt": "2026-11-30T14:20:32.527425+00:00",
   "bullets": [
    {
-    "text": "Frontier AI models now generate images through code-based reasoning rather than dedicated image generators, proving more useful for visual tasks than specialized models.",
+    "text": "Nvidia CEO Jensen Huang testifies before Congress this week amid intensifying government scrutiny of AI industry dominance and national security implications.",
     "links": [
-     "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+     "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
     ]
    },
    {
-    "text": "AI outputs have become so homogenized—particularly Claude across videos, presentations, and professional work—that widespread adoption risks erasing individual voices and perspectives.",
+    "text": "Amazon launches Quick Docs, Sheets, and Slides to directly compete with Microsoft 365 and Google Workspace, extending AI into enterprise productivity.",
     "links": [
-     "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
+     "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
     ]
    },
    {
-    "text": "Samsung is testing Recompose, a feature letting users change photo angles and framing after capture, bringing computational photography to smartphone consumers.",
+    "text": "Frontier labs are aggressively acquiring coding datasets at premium prices, signaling that high-quality training data has become a critical competitive asset.",
     "links": [
-     "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+     "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+     "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"
     ]
    },
    {
-    "text": "Anthropic pivoted from pure research to $81 billion annual revenue by pivoting through Claude's success and strategic focus on AI coding capabilities.",
+    "text": "First fully end-to-end encrypted LLM, Bel-0, launches using homomorphic encryption—proving privacy-preserving AI is feasible but with significant performance tradeoffs.",
     "links": [
-     "https://podcasters.spotify.com/pod/show/nlw/episodes/How-Anthropic-Went-From-Anti-Product-to-81B-a-Year-e3t0vt0"
+     "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
     ]
    }
   ]
  },
  "tasteProfile": {
-  "updatedAt": "2026-11-29T12:29:31.163167+00:00",
+  "updatedAt": "2026-11-30T14:20:28.722810+00:00",
   "voteCount": 7,
   "bullets": [
    "Interested in AI ethics and moral/religious leadership perspectives on technology",
-   "Drawn to stories about major tech companies (Apple, Google/Waze) and their AI initiatives",
-   "Prefers substantive tech news with broader impact over niche developer tool updates",
-   "Values practical applications of AI in consumer-facing products"
+   "Engaged with practical AI applications in consumer tech (Apple, navigation tools)",
+   "Prefers substantive, informative content over technical release notes and changelog-style updates"
   ]
  },
  "items": [
+  {
+   "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+   "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-11-30T13:14:30+00:00",
+   "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Amazon Web Services launched Quick Docs, Quick Sheets, and Quick Slides—cloud-based office productivity tools designed to compete with Microsoft 365 and Google Workspace. These tools are built to support collaboration between people and AI agents in the cloud.",
+   "whyMatters": [
+    "Extends Amazon's challenge to Microsoft and Google in the lucrative productivity software market",
+    "Reflects broader industry shift toward AI-integrated office applications rather than standalone productivity tools"
+   ]
+  },
+  {
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "source": "MIT Tech Review · AI",
+   "category": "ai",
+   "date": "2026-11-30T13:00:00+00:00",
+   "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "robots"
+   ],
+   "aiSummary": "Zurich-based startup Enact Intelligence raised $30 million in pre-seed funding to develop robotic tactile sensing technology. The company is working to give robots a sense of touch to improve their ability to manipulate objects like gripping a glass without breaking it.",
+   "whyMatters": [
+    "Addresses a key limitation in physical AI—robots can recognize objects visually but struggle with precise physical interaction",
+    "Signals growing investor confidence (Yann LeCun, Mistral CEO, Hugging Face co-founder backing) in embodied AI as a frontier",
+    "Could have practical applications in manufacturing, logistics, and domestic robotics where fine motor control matters"
+   ]
+  },
+  {
+   "title": "AI learns from us. How can we learn from AI?",
+   "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "source": "MIT Tech Review · AI",
+   "category": "ai",
+   "date": "2026-11-30T10:00:00+00:00",
+   "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "MIT Tech Review published an excerpt from Grace Huckins' upcoming book \"The Prediction Revolution: AI and the Future of Science,\" which explores how AI is fundamentally changing scientific research and raises questions about whether data alone is sufficient for discovery.",
+   "whyMatters": [
+    "Examines epistemological shift: how AI as a tool changes what counts as scientific knowledge and evidence",
+    "Relevant to educators and researchers thinking about how to teach and conduct science in an AI-augmented era"
+   ]
+  },
+  {
+   "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+   "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-11-30T08:00:00+00:00",
+   "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Bel-0, the first large language model using fully homomorphic encryption for end-to-end privacy, has been released. The system is significantly slower and has limited capabilities compared to standard LLMs, but demonstrates that private AI conversations are technically possible.",
+   "whyMatters": [
+    "Represents proof of concept for privacy-preserving AI, addressing widespread concerns about data collection by commercial chatbots",
+    "Performance tradeoffs (speed and capability) illustrate the fundamental tension between privacy and practical usability in AI systems"
+   ]
+  },
+  {
+   "title": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+   "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-11-30T07:00:00+00:00",
+   "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "The article reports that people are seeking out 12-step addiction recovery programs to break dependency on AI chatbots like Claude and ChatGPT, framing AI use disorder as a genuine behavioral addiction requiring peer support.",
+   "whyMatters": [
+    "Highlights emerging social and psychological concerns about AI tool dependency outside technical circles",
+    "Raises questions for educators and community leaders about healthy AI use, particularly among younger users who may be most susceptible"
+   ]
+  },
+  {
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-11-29T23:58:09+00:00",
+   "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we w",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison appeared on Lenny Rachitsky's podcast to discuss how widespread adoption of AI coding agents has transformed software engineering over the past year, following up on a previous April conversation.",
+   "whyMatters": [
+    "Captures near-real-time industry assessment of how AI agents are changing engineering practice and workflows",
+    "Signals shift from 'can AI code?' to 'what do developers do when coding itself is largely automated?'"
+   ]
+  },
+  {
+   "title": "sqlite-utils 4.2.2",
+   "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-11-29T22:28:22+00:00",
+   "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "sqlite-utils released version 4.2.2, a bugfix update with contributions from multiple developers addressing stability and reliability issues in the SQLite utility library.",
+   "whyMatters": [
+    "Reflects ongoing maintenance and community development of foundational data tools used across AI/data projects",
+    "No major strategic impact indicated; routine software maintenance"
+   ]
+  },
   {
    "title": "Jensen Huang scheduled to testify before Congress this week",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
@@ -186,6 +309,24 @@ window.NEWS_DATA = {
     "Coding data has become a valuable commodity in AI development, affecting which companies can compete in frontier model training and raising questions about data sourcing practices and sustainability",
     "Access to quality coding data influences AI capabilities in software development, with implications for how AI tools will be built and deployed in professional and educational settings",
     "The market dynamics around data acquisition could affect pricing and availability of AI coding assistants used by developers and in computer science education programs"
+   ]
+  },
+  {
+   "title": "datasette-charts 0.5a0",
+   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-11-28T02:50:55+00:00",
+   "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp",
+   "themes": [],
+   "aiSummary": "Datasette Charts released version 0.5a0 with three new visualization types: calendar heatmaps, box plots, and active-over-time charts for representing temporal and variance data.",
+   "whyMatters": [
+    "Expands charting capabilities for data analysis and visualization, useful for researchers and analysts working with temporal datasets",
+    "Incremental tool development; no major strategic implications"
    ]
   },
   {
@@ -539,8 +680,8 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How to Talk About AI with Your Family",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-to-Talk-About-AI-with-Your-Family-e3t1hhr",
+   "title": "AI's Difficult Conversations",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/AIs-Difficult-Conversations-e3t1hhr",
    "source": "The AI Daily Brief",
    "category": "podcast",
    "date": "2026-11-25T21:41:57+00:00",
@@ -552,10 +693,10 @@ window.NEWS_DATA = {
    "themes": [
     "ethics"
    ],
-   "aiSummary": "The AI Daily Brief episode addresses common family questions about AI, including concerns about job displacement for young people, data center resource consumption, and practical use cases for AI tools like health insurance form processing.",
+   "aiSummary": "The AI Daily Brief episode addresses common Thanksgiving dinner questions about AI: job displacement concerns, data center water usage, and practical use cases. It also features a separate segment on Anthropic's rise in the AI safety landscape.",
    "whyMatters": [
-    "Helps educators and community leaders communicate about AI with clarity and nuance, distinguishing hype from substantive concerns",
-    "Addresses real-world questions that Jewish families and community members are likely asking, supporting informed discussion about AI's role in daily life and work"
+    "Addresses non-technical audience concerns about AI's societal impact in an accessible way",
+    "Relevant for educators and community leaders fielding similar questions from family and congregants about AI's real versus hyped implications"
    ]
   },
   {
@@ -775,25 +916,6 @@ window.NEWS_DATA = {
     "Helps developers and researchers understand pace and pattern of capability improvements in AI tooling",
     "Relevant to educators teaching AI: inflection points mark moments when AI agents' usefulness for coding tasks shifted meaningfully",
     "Provides concrete framework for tracking progress beyond hype"
-   ]
-  },
-  {
-   "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-   "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-11-24T20:52:19+00:00",
-   "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas. During the meeting, Huang […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "During his first all-hands meeting since returning as Nvidia CEO, Jensen Huang apologized to staff and denied that the Trump White House or tech leaders directly intervened to restore his position, contradicting some reporting on the circumstances. The meeting occurred amid ongoing scrutiny of his rehiring.",
-   "whyMatters": [
-    "Addresses internal company narrative and morale during period of external controversy",
-    "Reflects broader tension between official explanations and media reporting on CEO restoration",
-    "Matters for stakeholders trying to understand what actually happened versus spin"
    ]
   },
   {
@@ -1328,23 +1450,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Jensen Huang Is Back, and So Is Nvidia’s Stock",
-   "link": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-11-23T17:52:56+00:00",
-   "summary": "Jensen Huang comes back, numbers go up. Maybe the reason behind the CEO’s return is just that simple?",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Following Jensen Huang's return as Nvidia CEO, Nvidia's stock price rose, correlating the leadership decision directly with market confidence.",
-   "whyMatters": [
-    "Market response reflects investor confidence tied to specific executive leadership at a key AI infrastructure company"
-   ]
-  },
-  {
    "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
    "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
    "source": "MIT Tech Review · AI",
@@ -1436,24 +1541,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Direct intersection of AI and Jewish education; advances tools for rabbis and educators to work with traditional texts",
     "Demonstrates philanthropic investment in AI for religious and educational purposes within the Jewish community"
-   ]
-  },
-  {
-   "title": "Jensen Huang Is Back as Nvidia CEO",
-   "link": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-11-23T14:27:35+00:00",
-   "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including with a direct report.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Nvidia's board reinstated Jensen Huang as CEO, more than a week after he resigned amid allegations of multiple affairs including with a direct report. The reinstatement follows board deliberations about his fitness to lead.",
-   "whyMatters": [
-    "Major leadership restoration at a critical AI infrastructure company",
-    "Raises questions about corporate governance and accountability in the AI industry"
    ]
   },
   {
@@ -1861,24 +1948,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Token fraud is here and it’s BAD (YouTube)",
-   "link": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-20T02:49:57+00:00",
-   "summary": "Token fraud is here and it’s BAD (YouTube) Claire Vo runs ChatPRD , an AI platform that helps product managers \"turn an idea into a spec\". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time. In this YouTube video (see also the accompanying Twitter post ) Claire describes the flood of token fraud she has seen from groups abusing the produc",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "ChatPRD, an AI platform that helps product managers write specifications, is experiencing a flood of token fraud from groups abusing the product. The issue has become severe enough that the founder is publicly raising awareness about it.",
-   "whyMatters": [
-    "Token fraud is an emerging security threat in AI platforms as they scale",
-    "Highlights vulnerability of AI services to coordinated abuse and the need for stronger account verification and fraud detection"
-   ]
-  },
-  {
    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
    "link": "https://openai.com/business/customer-stories/hebbia",
    "source": "OpenAI News",
@@ -1969,24 +2038,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Provides historical context for understanding how the AI industry reached its current state",
     "Highlights inflection points that changed what AI could do and who controls the narrative"
-   ]
-  },
-  {
-   "title": "PostgreSQL 19 Released",
-   "link": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-19T20:43:57+00:00",
-   "summary": "PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth the wait. My favorite new feature is this one: For applications that send reads to standbys, Postgr",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "PostgreSQL 19 was released two months later than usual due to addressing numerous security vulnerabilities discovered by AI-assisted security tools. The release includes new performance features for read-heavy applications.",
-   "whyMatters": [
-    "Demonstrates how AI-powered vulnerability discovery is accelerating security work in critical infrastructure software",
-    "Shows practical impact of AI tooling on the pace of database development"
    ]
   },
   {
@@ -2149,27 +2200,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Makes security investigation tooling more accessible to organizations new to red-teaming",
     "Part of OpenAI's effort to democratize AI safety validation beyond research teams"
-   ]
-  },
-  {
-   "title": "llm-gemini 0.38",
-   "link": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-18T23:59:20+00:00",
-   "summary": "Release: llm-gemini 0.38 Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the same price , and Hydrogen was 3/4 of that price now but will be 1/4 of that price when the other two double an 1st Decem",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/gemini-4-neon__comparison-graphi.width-2000.webp",
-   "themes": [
-    "updates",
-    "environment"
-   ],
-   "aiSummary": "Google released Gemini 4 Neon, further complicating the pricing structure of the Gemini 4 series. The pricing changes create confusion among users regarding cost relationships between different model tiers.",
-   "whyMatters": [
-    "Highlights ongoing product strategy challenges in the competitive frontier AI model market",
-    "Affects developer and enterprise adoption decisions through unclear pricing signals"
    ]
   },
   {
@@ -2686,24 +2716,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Building AI that can work across the enterprise",
-   "link": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-   "source": "MIT Tech Review · AI",
-   "category": "ai",
-   "date": "2026-11-16T13:00:00+00:00",
-   "summary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a deeper challenge: rethinking how data, business processes, governance,…",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Enterprises are moving from isolated AI pilot projects toward integrated AI agents and autonomous workflows, requiring fundamental rethinking of data governance, business processes, and organizational structure.",
-   "whyMatters": [
-    "Signals shift from experimental AI to mission-critical deployment in business operations",
-    "Organizations need new frameworks for governance and coordination as AI becomes operationally embedded"
-   ]
-  },
-  {
    "title": "7 Things AI-Native Companies Do Differently",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/7-Things-AI-Native-Companies-Do-Differently-e3sdtgn",
    "source": "The AI Daily Brief",
@@ -2811,24 +2823,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates how AI can be used to democratize proprietary software by creating open-source replacements at scale",
     "Part of broader pushback against closed commercial platforms; could reshape software accessibility and business models in tech"
-   ]
-  },
-  {
-   "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-   "link": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-   "source": "MIT Tech Review · AI",
-   "category": "ai",
-   "date": "2026-11-12T20:16:24+00:00",
-   "summary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group claimed they were “potentially infeasible.” Foster, a Democrat who serves on the Committee on…",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Nvidia privately told Representative Bill Foster that it could technically implement chip-tracking measures to fight smuggling under proposed legislation, contradicting public industry claims that such measures are infeasible.",
-   "whyMatters": [
-    "Exposes disconnect between private technical capabilities and public industry lobbying positions on chip export controls",
-    "Suggests regulatory pressure may be driving disclosure of previously undisclosed technical feasibility"
    ]
   },
   {
