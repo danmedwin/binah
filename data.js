@@ -1,33 +1,41 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-01T21:53:54.658035+00:00",
+ "generatedAt": "2026-12-02T08:35:44.896078+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-01T21:54:49.827126+00:00",
+  "generatedAt": "2026-12-02T08:36:01.097721+00:00",
   "bullets": [
    {
-    "text": "Google plans to transform Search into an agentic \"personal knowledge agent\" by 2027 that learns user interests and takes autonomous action, fundamentally reshaping how billions access information.",
+    "text": "Google plans to transform Search into a \"personal knowledge agent\" by 2027 that learns user interests and takes autonomous action, fundamentally reshaping how billions access information.",
     "links": [
      "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
     ]
    },
    {
-    "text": "Neuralink receives FDA approval for its first pivotal clinical trial of brain-computer implants, advancing toward commercialization in the neural interface race.",
+    "text": "Amazon released Ergo, an open-weight AI model claiming top benchmark performance, positioning the U.S. with a domestically developed alternative to Chinese and proprietary offerings.",
     "links": [
-     "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/"
+     "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+     "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
     ]
    },
    {
-    "text": "China's new robotics export restrictions threaten U.S. companies like Tesla that depend heavily on its supply chain, escalating AI-era technological competition between nations.",
-    "links": [
-     "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
-    ]
-   },
-   {
-    "text": "Anthropic's encryption research sparked doomsday rumors but actually addresses post-quantum cryptography—a future threat—not current standards; the company forms a cryptography review board with Stanford, MIT, and IBM.",
+    "text": "Anthropic's encryption research sparked security rumors but clarifies to theoretically novel, practically infeasible advances; no current encryption standards are broken.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
      "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
      "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+    ]
+   },
+   {
+    "text": "Google now lets users opt out of AI training while keeping search history intact, reversing a 2026 policy requiring history deletion to block data use.",
+    "links": [
+     "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    ]
+   },
+   {
+    "text": "AI-generated game submissions overwhelmed Steam's review capacity, forcing Valve to cancel February's indie showcase and redirect resources to vetting.",
+    "links": [
+     "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+     "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
     ]
    }
   ]
@@ -78,7 +86,7 @@ window.NEWS_DATA = {
    "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
    "source": "The Verge · AI",
    "category": "ai",
-   "date": "2026-12-01T21:07:43+00:00",
+   "date": "2026-12-02T04:58:28+00:00",
    "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
    "religionScore": 0,
    "religionHits": [],
@@ -89,6 +97,96 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Internet encryption standards underpin security for banking, e-commerce, and critical infrastructure—any perceived breakthrough would have major implications",
     "The incident highlights how AI research announcements can be misinterpreted in the press, creating false urgency around technical advances that may lack real-world applicability"
+   ]
+  },
+  {
+   "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+   "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-02T00:02:51+00:00",
+   "summary": "December 1, 2026 — Amazon, the open frontier lab?",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Amazon has released Ergo 1.1T-A55B, a new open-weights AI model that has achieved the top position on benchmark leaderboards, reportedly surpassing Thinky. The announcement suggests Amazon is positioning itself as a significant player in the open-source AI frontier.",
+   "whyMatters": [
+    "Represents competitive pressure in the open-weights AI space, challenging other labs' dominance on key benchmarks",
+    "Signals Amazon's strategic shift toward contributing substantial models to the open research community rather than primarily proprietary systems"
+   ]
+  },
+  {
+   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+   "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-01T23:59:01+00:00",
+   "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. T",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison is launching a December advent calendar series showcasing new features in Datasette, his open-source data publication tool, starting with a video demonstration of large CSV import capabilities. The series will release a new feature explanation each day through Christmas.",
+   "whyMatters": [
+    "Educational outreach approach to documenting open-source software for developers",
+    "Accumulation of features throughout the year warrants structured communication to existing and potential users"
+   ]
+  },
+  {
+   "title": "datasette 1.0a46",
+   "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-01T23:08:10+00:00",
+   "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the bottom of this legislators database page for Alexandria",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "https://static.simonwillison.net/static/2026-12-01/CleanShot%202026-12-01%20at%204.48.18%20PM.png",
+   "themes": [],
+   "aiSummary": "Datasette version 1.0a46 alpha release introduces large CSV imports as its primary new feature, along with row pages now displaying incoming many-to-one foreign key relationships. The release aligns with Willison's new advent calendar documentation series.",
+   "whyMatters": [
+    "Improves data handling capability for a widely-used open-source tool",
+    "Better relational data visualization supports researchers and educators working with structured datasets"
+   ]
+  },
+  {
+   "title": "Google will allow you to opt out of AI training without losing your search history",
+   "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-01T22:16:34+00:00",
+   "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google is adding a new privacy setting that allows users to opt out of having their activity used to train AI models while keeping their search history intact. This reverses an earlier 2026 policy that required disabling search history entirely to block AI training.",
+   "whyMatters": [
+    "Responds to user privacy concerns about AI training data practices",
+    "Creates practical separation between personal data retention and AI model training participation, giving users more granular control"
+   ]
+  },
+  {
+   "title": "ty 1.0",
+   "link": "https://simonwillison.net/2026/Dec/1/ty/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-01T21:53:09+00:00",
+   "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Astral's ty type checker for Python has reached version 1.0 and is now recommended for production use. It is already the default type checker at OpenAI, providing coverage for millions of lines of code and delivering a 24x median speedup and 73% memory reduction compared to previous tools.",
+   "whyMatters": [
+    "Significant infrastructure improvement for Python development at scale, affecting major AI labs' engineering practices",
+    "Production-ready tooling reduces friction in AI systems development and codebases"
    ]
   },
   {
@@ -166,8 +264,28 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How Google DeepMind Post-Trains Gemini 4 — Melvin Johnson & Omar Sanseviero",
-   "link": "https://latent.space/p/how_google_deepmind_post-trains_gemini_4_melvin_johnson_omar_sanseviero/",
+   "title": "OpenAI Says the Future Must Stay in Human Hands",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/OpenAI-Says-the-Future-Must-Stay-in-Human-Hands-e3tc8o4",
+   "source": "The AI Daily Brief",
+   "category": "podcast",
+   "date": "2026-12-01T20:40:31+00:00",
+   "summary": "Four years after ChatGPT launched, Sam Altman argues that even a perfectly aligned AI could become too smart for humans to control. He and Anthropic’s Dario Amodei agree that people should decide how far AI goes. The harder question is who can tell a lab to wait before using its most powerful model to build the next one, especially if a rival keeps going. In the headlines: AI shopping on Black Fri",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/130474180/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F438127050-44100-2-9bb14fe71d8b78.mp3",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Sam Altman argues that even a perfectly aligned AI system could become too powerful for humans to control, and both he and Anthropic's Dario Amodei contend that humans should retain decision-making authority over how far AI development proceeds. The piece highlights the challenge of coordinating safety measures when competing labs face pressure to deploy more powerful models.",
+   "whyMatters": [
+    "Raises governance and safety concerns at the intersection of AI capability advancement and human oversight",
+    "Addresses coordination problem among AI labs—if one company exercises restraint while competitors do not, strategic incentives undermine safety commitments"
+   ]
+  },
+  {
+   "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+   "link": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
    "source": "Latent Space",
    "category": "podcast",
    "date": "2026-12-01T20:18:12+00:00",
@@ -177,10 +295,10 @@ window.NEWS_DATA = {
    "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23329-d529-7187-b6a0-53461ed9b728/01a23329-d924-790d-8ad6-7ea6efa93fac.mp3",
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818",
    "themes": [],
-   "aiSummary": "Google DeepMind researchers Melvin Johnson and Omar Sanseviero presented at AI Engineer CODE on how Gemini 4 learns to perform engineering tasks through post-training, with technical demos and slides available. This covers training methods for large models applied to specialized work.",
+   "aiSummary": "Google DeepMind researchers Melvin Johnson and Omar Sanseviero presented Gemini 4 at the AI Engineer CODE conference, explaining how the model has been trained to perform real engineering work. The presentation included video demonstrations and technical slides available on YouTube.",
    "whyMatters": [
-    "Advances understanding of how modern AI models acquire domain-specific capabilities beyond initial training",
-    "Relevant to educators training AI for professional and technical applications"
+    "Demonstrates frontier AI capability reaching practical engineering applications",
+    "Reinforces Google DeepMind's position in advancing large-scale multimodal AI systems"
    ]
   },
   {
@@ -346,12 +464,12 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Designing AI from a Sikh’s perspective: Incorporating four key tenets of Sikhism into AI Regulatory Principles",
+   "title": "Designing AI from a Sikh’s perspective: Incorporating Four Key Tenets of Sikhism into AI Regulatory Principles",
    "link": "https://aiandfaith.org/insights/sikhism-into-ai-regulatory-principles/",
    "source": "AI and Faith",
    "category": "religion",
    "date": "2026-12-01T15:04:48+00:00",
-   "summary": "There is no excerpt because this is a protected post.",
+   "summary": "Introduction Artificial Intelligence (AI) systems have become increasingly more complex and powerful in recent years, eliciting a transformative impact in a variety of fields. Most notably, AlphaFold, an AI system,",
    "religionScore": 5,
    "religionHits": [],
    "audio": "",
@@ -814,24 +932,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Highlights the business model pressures on independent tech journalism outlets as they compete in the AI era",
     "Demonstrates ongoing interest in AI security and device integrity issues in mainstream tech coverage"
-   ]
-  },
-  {
-   "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-   "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-11-30T15:15:41+00:00",
-   "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Apple announced licensing deals with news publishers to improve Siri's ability to provide accurate, real-time information in its AI responses, following similar moves by Meta, Anthropic, and OpenAI.",
-   "whyMatters": [
-    "Shows major tech companies addressing factual accuracy in AI assistants through direct publisher partnerships rather than relying solely on web scraping",
-    "Creates new revenue streams for news organizations while intensifying competition among AI assistants on information quality"
    ]
   },
   {
@@ -1888,24 +1988,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Ladybird's first alpha release",
-   "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-23T21:46:35+00:00",
-   "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and SQLite for the things you do with SQLite. Everything else is part of Ladybird, ",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/ladybird-ffmpeg.webp",
-   "themes": [],
-   "aiSummary": "Ladybird released its first alpha as an independent browser engine built from scratch, implementing HTML parsing, CSS, layout, JavaScript, and WebAssembly internally while reusing some external components like HarfBuzz, Skia, ffmpeg, and SQLite.",
-   "whyMatters": [
-    "Represents ambitious effort to reduce dependency on Chromium and WebKit browser monoculture",
-    "Demonstrates that comprehensive software projects can still be built with significant custom engineering"
-   ]
-  },
-  {
    "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
    "link": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
    "source": "Ars Technica · AI",
@@ -1939,26 +2021,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates collaboration between AI and infrastructure companies on practical security tools",
     "Reflects growing focus on maintaining system security during the AI transition"
-   ]
-  },
-  {
-   "title": "llm-glm 0.1",
-   "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-23T20:19:15+00:00",
-   "summary": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "A new release of llm-glm version 0.1 has been published, following coverage of GLM 5.4.",
-   "whyMatters": [
-    "Reflects ongoing development of large language models from Chinese AI efforts",
-    "Part of the broader landscape of diverse LLM projects competing globally"
    ]
   },
   {
@@ -2089,25 +2151,6 @@ window.NEWS_DATA = {
    "aiSummary": "Richpanel uses OpenAI's latest models to automate customer support, claiming companies can automate 50% of support interactions within 30 days using AI agents with built-in tools and conversation capabilities.",
    "whyMatters": [
     "Demonstrates rapid deployment of AI in customer service, with significant labor displacement potential"
-   ]
-  },
-  {
-   "title": "datasette-charts 0.1a0",
-   "link": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-23T00:37:20+00:00",
-   "summary": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin. You can try it out in Datasette Lite here . It looks like this: The new charts plugin works against any table or arbitrary SQL query in Datasette. It defines several dif",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/datasette-charts-0.1a0.webp",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Simon Willison released datasette-charts, a plugin built using Claude that generates charts from SQL queries or database tables.",
-   "whyMatters": [
-    "Shows practical developer tooling emerging from AI code generation capabilities"
    ]
   },
   {
@@ -2730,24 +2773,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "[AINews] Perplexity hits a $1B revenue run rate, up 4x in 2026",
-   "link": "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-11-17T09:24:56+00:00",
-   "summary": "November 16, 2026 — Computer gets Teammates, Perplexity ships Monitor API, and a new research lab launches.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Perplexity, an AI search company, reached a $1 billion annual revenue run rate in 2026, representing a 4x increase from the previous year. The company also shipped new products including Teammates and a Monitor API.",
-   "whyMatters": [
-    "Signals major market validation and rapid scaling of AI-powered search as alternative to traditional search engines",
-    "Demonstrates sustained commercial momentum in the generative AI sector"
-   ]
-  },
-  {
    "title": "5 Questions That Could Reshape AI",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/5-Questions-That-Could-Reshape-AI-e3sgjh5",
    "source": "The AI Daily Brief",
@@ -3217,24 +3242,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Accelerates pharmaceutical research by automating complex molecular design tasks",
     "Potential to reduce time and cost in bringing new drugs to discovery phase"
-   ]
-  },
-  {
-   "title": "How to Deslopify Your AI",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-to-Deslopify-Your-AI-e3rjbqk",
-   "source": "The AI Daily Brief",
-   "category": "podcast",
-   "date": "2026-11-02T17:00:00+00:00",
-   "summary": "AI slop shifts the burden of thinking from the person producing the work to whoever receives it. In this Operators’ Cut, Nufar Gaspar joins NLW to share practical habits for creating better work with AI, from developing your own point of view and teaching models your taste to building effective review checkpoints. NLW also breaks down how he uses AI to produce How We Got Here while keeping control",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/128609556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F435656622-44100-2-b076fe7f9adb1.mp3",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "themes": [],
-   "aiSummary": "The AI Daily Brief discusses 'AI slop'—low-quality AI-generated work that shifts cognitive burden to the reader—and practical habits for maintaining quality control when using AI, including developing personal taste and checkpoint review.",
-   "whyMatters": [
-    "Addresses growing concern about degraded information quality as AI-generated content floods digital spaces",
-    "Relevant to educators and knowledge workers who must teach critical evaluation of AI outputs"
    ]
   },
   {
