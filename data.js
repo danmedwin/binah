@@ -1,35 +1,44 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-03T03:02:22.212025+00:00",
+ "generatedAt": "2026-12-03T13:11:11.208282+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-03T03:03:06.227748+00:00",
+  "generatedAt": "2026-12-03T13:11:27.975340+00:00",
   "bullets": [
    {
-    "text": "OpenAI drops Dots AI agents from $100 to $20/month, making autonomous task-handling assistants widely accessible as the company rapidly commoditizes agent pricing.",
+    "text": "Major US tech companies and NSA jointly urged immediate transition to post-quantum cryptography standards, citing AI-enabled cryptographic threats requiring urgent defense.",
+    "links": [
+     "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+     "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+     "https://openai.com/index/joint-statement-post-quantum-cryptography"
+    ]
+   },
+   {
+    "text": "Google rolled out Gemini 4 Live with three times faster voice responses and real-time video analysis; Amazon released open-weight Ergo model, now a leading US alternative.",
+    "links": [
+     "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+     "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+    ]
+   },
+   {
+    "text": "OpenAI slashed Dots AI agents pricing by $80/month to $20, expanding access to proactive assistants across ChatGPT Plus; Salesforce workflows now integrate directly into ChatGPT.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "https://openai.com/index/expanding-our-salesforce-partnership",
      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     ]
    },
    {
-    "text": "Amazon releases Ergo, a leading open-weight AI model, positioning itself as a U.S. alternative to proprietary and foreign systems while betting on AWS hosting revenue.",
+    "text": "Anthropic introduced a 14-day waiting period for AI training to address safety concerns about self-improvement cycles, acting as a deliberate development speed limit.",
     "links": [
-     "https://podcasters.spotify.com/pod/show/nlw/episodes/Bezos-Is-Back-With-Americas-Best-Open-AI-Model-e3tec1g",
-     "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-     "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+     "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
     ]
    },
    {
-    "text": "Google's Gemini 4 Live voice model responds three times faster and can initiate conversation by analyzing live video, advancing real-time multimodal AI interaction.",
+    "text": "Apple Watch AI features can record nearby conversations without awareness or consent, raising privacy questions about ambient surveillance in consumer wearables.",
     "links": [
-     "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-     "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-    ]
-   },
-   {
-    "text": "Meta expands AI content labeling to photorealistic images on Instagram and Facebook, preventing unlabeled AI-generated content from recommendation feeds as platforms tighten synthetic media disclosure.",
-    "links": [
-     "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+     "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
+     "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/"
     ]
    }
   ]
@@ -78,6 +87,96 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-03T10:28:30+00:00",
+   "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Eight major US tech companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle) issued a joint statement urging organizations to rapidly adopt advanced encryption standards, specifically backing US government guidance on post-quantum cryptography in response to security threats posed by AI capabilities.",
+   "whyMatters": [
+    "Reflects consensus among leading AI companies that quantum-capable systems pose genuine cryptographic risk, lending credibility to the urgency of this technical transition",
+    "Policy and infrastructure impact: accelerates timeline for industry-wide adoption of post-quantum standards, affecting how organizations protect sensitive data against future AI-enabled decryption threats"
+   ]
+  },
+  {
+   "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+   "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-03T10:00:00+00:00",
+   "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Additional details have emerged regarding alleged misconduct or impropriety involving Nvidia CEO Jensen Huang and the company while he is testifying before Congress on related matters.",
+   "whyMatters": [
+    "Corporate governance: developments during congressional testimony suggest potential regulatory or ethical concerns at a leading AI hardware provider",
+    "Investor and market confidence: complications in Nvidia's leadership during critical AI infrastructure expansion period"
+   ]
+  },
+  {
+   "title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
+   "link": "https://share.transistor.fm/s/1d32ae52",
+   "source": "Practical AI",
+   "category": "podcast",
+   "date": "2026-12-03T10:00:00+00:00",
+   "summary": "When Chris Benson wants to know what’s moving in his driveway, he can ask the house. It can tell him when deer are crossing the yard, recognize family members as they move from room to room, and turn down the heat when he asks. Frigate supplies the camera footage, Home Assistant connects the devices, and Chris gave the local AI a personality of its own. Nemotron is the house. How does a model with",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/1d32ae52/4ddda63f.mp3",
+   "image": "https://img.transistorcdn.com/jVxNWCqorJM2e8v4NFu-w8VHfufsVTfxjfVUFsP0T2s/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS8yODZl/ODlhMTIyODQ1ZGVk/ZjdhY2Q5ZTk5ZjA1/NzMzYi5wbmc.jpg",
+   "themes": [],
+   "aiSummary": "This article explains model quantization—a technique for reducing AI model size—using a practical home automation example where a local AI model (Nemotron) powers smart home tasks like object detection and voice control through open-source tools like Frigate and Home Assistant.",
+   "whyMatters": [
+    "Demonstrates practical accessibility of AI for educators and home users through open-source solutions and local deployment models",
+    "Shows quantization's real-world value in enabling edge AI without cloud dependency, relevant to privacy-conscious implementations"
+   ]
+  },
+  {
+   "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+   "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-03T06:03:43+00:00",
+   "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "The NSA and other government bodies, citing Private AI disclosures, have joined the alert issued by seven major tech companies urging immediate transition to post-quantum cryptography standards to defend against AI-enabled cryptographic threats.",
+   "whyMatters": [
+    "Government validation and urgency: NSA involvement signals official assessment that quantum-capable AI poses imminent decryption risks",
+    "Policy acceleration: government backing strengthens likelihood of rapid industry-wide compliance with new cryptographic standards"
+   ]
+  },
+  {
+   "title": "Quoting Matthew Prince",
+   "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-03T05:06:41+00:00",
+   "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on t",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Cloudflare CEO Matthew Prince emphasized in a statement that the joint post-quantum cryptography transition call represents an urgent, serious threat that companies should not dismiss, though full details of the underlying security concern cannot yet be disclosed.",
+   "whyMatters": [
+    "Leadership consensus: senior tech executives characterizing this as one of highest priority security concerns signals genuine threat assessment, not routine recommendation",
+    "Reframing context: Prince's language ('post-AI cryptography') suggests AI advancement itself—not just quantum computing—is the driving concern for cryptographic obsolescence"
+   ]
+  },
   {
    "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
    "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
@@ -396,24 +495,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-   "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-02T14:24:31+00:00",
-   "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Nvidia CEO Jensen Huang testified before Congress, stating in opening remarks that he \"made serious mistakes\" and did not believe Alice Huang was a Chinese spy during their interactions. Huang addressed national security concerns related to his relationship with former Megaspeed executive Alice Huang.",
-   "whyMatters": [
-    "Reflects heightened government scrutiny of AI industry leadership and national security vulnerabilities",
-    "Demonstrates intersection of AI industry prominence with political and diplomatic concerns"
-   ]
-  },
-  {
    "title": "OpenAI just dropped the cost of Dots by $80 a month",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
    "source": "The Verge · AI",
@@ -485,6 +566,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Presents local AI as a potential answer to privacy and security vulnerabilities endemic to centralized cloud AI systems",
     "Could influence how organizations, educators, and communities think about AI deployment—especially relevant for institutions concerned with data sovereignty and institutional control"
+   ]
+  },
+  {
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-02T08:00:00+00:00",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Eight major tech companies and the US government jointly called for accelerated adoption of NIST's post-quantum cryptography standards to secure systems against future threats.",
+   "whyMatters": [
+    "Industry standardization: NIST's post-quantum standards provide concrete technical pathway, reducing uncertainty in implementation approach",
+    "Coordinated response signals this is infrastructure-critical priority rather than speculative concern, likely to influence enterprise security investment and policy"
    ]
   },
   {
@@ -802,42 +901,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-12-01T17:01:46+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind introduced CellGemma, an AI system for predicting cell responses to accelerate cancer research. The tool helps researchers understand how cells react to treatments.",
-   "whyMatters": [
-    "Demonstrates AI application in medical research with potential to speed drug discovery and cancer treatment development",
-    "Raises ethical questions about algorithmic decision-making in healthcare that religious bioethicists and educators may examine"
-   ]
-  },
-  {
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-12-01T16:58:29+00:00",
-   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind announced Scientific Literature customizations to turn academic papers into datasets and verify manuscript citations using their Antigravity tool. This automates citation verification and data extraction from published research.",
-   "whyMatters": [
-    "Improves scientific reproducibility and integrity through automated verification of citations",
-    "Valuable for educators and researchers managing large-scale literature, especially in academic institutions"
-   ]
-  },
-  {
    "title": "OpenAI and AWS expand partnership at re:Invent",
    "link": "https://openai.com/index/openai-aws-reinvent-2026",
    "source": "OpenAI News",
@@ -999,24 +1062,6 @@ window.NEWS_DATA = {
    ],
    "aiSummary": "Blade Runner 2099 stars Hunter Schafer and Michelle Yeoh in what is positioned as refreshing sci-fi storytelling for the franchise.",
    "whyMatters": []
-  },
-  {
-   "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
-   "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-01T11:00:00+00:00",
-   "summary": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Blade Runner 2099's showrunner Silka Luisa created a 'sunshine noir' visual aesthetic for the new series without using AI, despite working in a field where AI tools are increasingly common.",
-   "whyMatters": [
-    "Explicit editorial choice to avoid AI in a major production signals ongoing cultural/artistic resistance to AI-generated content",
-    "Demonstrates that high-profile creatives are still opting for traditional methods"
-   ]
   },
   {
    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
@@ -2017,24 +2062,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-24T13:07:53+00:00",
-   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google's Mass Spec Skills tool helps scientists interpret tandem mass spectra for molecular identification using AI applied to spectroscopy data.",
-   "whyMatters": [
-    "AI applied to scientific research acceleration in chemistry and materials science",
-    "Demonstrates practical use case in lab automation and discovery workflows"
-   ]
-  },
-  {
    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
    "source": "OpenAI News",
@@ -2107,24 +2134,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "datasette-charts 0.2a0",
-   "link": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-24T04:24:29+00:00",
-   "summary": "Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday . Today it's gained integration with Datasette Agent , so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools. Here's a demo video, recorded on agent.datasette.io where you can sign in with GitHub to try the plugin yourself: Downl",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "datasette-charts version 0.2a0 was released with new integration into Datasette Agent, allowing users to request charts via chat which are then generated automatically. Users can try the plugin on agent.datasette.io.",
-   "whyMatters": [
-    "Demonstrates practical integration of AI assistants into data tools to reduce friction for creating visualizations",
-    "Part of a broader trend of embedding conversational AI into developer workflows"
-   ]
-  },
-  {
    "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
    "link": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
    "source": "Latent Space",
@@ -2143,20 +2152,21 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How Intentful uses dots to make more time for growth",
-   "link": "https://openai.com/business/customer-stories/intentful-dots",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "link": "https://openai.com/business/customer-stories/ifood",
    "source": "OpenAI News",
    "category": "ai",
    "date": "2026-11-24T00:00:00+00:00",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+   "summary": "",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
    "image": "",
    "themes": [],
-   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
+   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
    "whyMatters": [
-    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
+    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
+    "Shows practical application of AI to accelerate development velocity in large organizations"
    ]
   },
   {
@@ -2179,21 +2189,20 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "link": "https://openai.com/business/customer-stories/ifood",
+   "title": "How Intentful uses dots to make more time for growth",
+   "link": "https://openai.com/business/customer-stories/intentful-dots",
    "source": "OpenAI News",
    "category": "ai",
    "date": "2026-11-24T00:00:00+00:00",
-   "summary": "",
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
    "image": "",
    "themes": [],
-   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
+   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
    "whyMatters": [
-    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
-    "Shows practical application of AI to accelerate development velocity in large organizations"
+    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
    ]
   },
   {
@@ -2272,24 +2281,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Challenges corporate claims about AI consciousness and the ethical frameworks being proposed for major AI developers",
     "Relevant to educators and theologians considering how to teach about AI capabilities versus aspirational claims"
-   ]
-  },
-  {
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-23T16:59:40+00:00",
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google is using AI agent teams and formal verification techniques to discover and improve quantum algorithms for applications in fusion energy and chemistry.",
-   "whyMatters": [
-    "AI applied to quantum algorithm discovery, potentially accelerating quantum computing development",
-    "Combines symbolic reasoning with learning for scientific discovery"
    ]
   },
   {
@@ -2730,63 +2721,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "See PR scans in action",
-   "link": "https://openai.com/business/learn/pr-scans-demo",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-11-19T00:00:00+00:00",
-   "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "OpenAI is demonstrating PR scans, a feature that integrates AI security analysis into pull request workflows, allowing developers to review scan results directly in code review.",
-   "whyMatters": [
-    "Embeds AI security checks into standard developer workflows",
-    "Makes AI-assisted code security accessible to development teams without requiring separate tools or expertise"
-   ]
-  },
-  {
-   "title": "Introducing Gemini 4 Neon",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-18T21:35:43+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Gemini 4 Neon was introduced. No additional details provided.",
-   "whyMatters": [
-    "Insufficient information to assess impact"
-   ]
-  },
-  {
-   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-18T21:35:43+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Google DeepMind introduced Gemini 4 Live and Gemini 4 Live Translate, extending Google's large language model with real-time and translation capabilities.",
-   "whyMatters": [
-    "Adds real-time and multilingual conversation features to Gemini, potentially expanding accessibility and use cases for non-English speakers",
-    "Positions Google as competitive with real-time AI assistants in the emerging live-interaction AI space"
-   ]
-  },
-  {
    "title": "Why the AI Kids Hate Astra 6.2",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-the-AI-Kids-Hate-Astra-6-2-e3sl38t",
    "source": "The AI Daily Brief",
@@ -2802,41 +2736,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Shows tension between cost efficiency and user experience in AI model development",
     "Suggests OpenAI may be optimizing for mass-market productivity over developer satisfaction"
-   ]
-  },
-  {
-   "title": "Genie 4 is now available",
-   "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-18T18:13:42+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Genie 4 is now available. No additional details provided.",
-   "whyMatters": [
-    "Insufficient information to assess impact"
-   ]
-  },
-  {
-   "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
-   "link": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-11-18T10:19:04+00:00",
-   "summary": "November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "OpenAI released GPT-6.2 Astra and GPT-6.2 Sol, with Astra offering 20-600% lower benchmark costs than prior frontier models. Early user feedback on Astra's practical performance has been mixed, while Sol is positioning as the primary production workhorse.",
-   "whyMatters": [
-    "Significant cost reductions may democratize access to frontier-tier models for more users and organizations",
-    "Mixed reviews suggest performance gains don't translate uniformly across use cases, requiring careful model selection"
    ]
   },
   {
@@ -2973,26 +2872,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Introducing Gemini 4 Hydrogen",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-12T18:00:50+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Google DeepMind announced Gemini 4 Hydrogen, a new model in their Gemini lineup. No technical details were provided in the available information.",
-   "whyMatters": [
-    "Reflects ongoing competitive evolution in large language models",
-    "Part of Google's broader Gemini model family strategy"
-   ]
-  },
-  {
    "title": "Wall Street Has No Idea What Anthropic Is Worth",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Wall-Street-Has-No-Idea-What-Anthropic-Is-Worth-e3s7t73",
    "source": "The AI Daily Brief",
@@ -3014,24 +2893,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-11T15:00:15+00:00",
-   "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind released AlphaGenome 2, an AI system that predicts how DNA sequences and genetic variations affect specific human cell types and disease manifestation. The model advances understanding of genetic factors in disease.",
-   "whyMatters": [
-    "Accelerates biomedical research by automating complex genomic analysis",
-    "Bridges computational biology and medical discovery, with potential applications in personalized medicine and disease prevention"
-   ]
-  },
-  {
    "title": "Fable 5.2 Is the Best AI Ever. So Why Am I Not Switching Yet?",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Fable-5-2-Is-the-Best-AI-Ever--So-Why-Am-I-Not-Switching-Yet-e3s60fp",
    "source": "The AI Daily Brief",
@@ -3049,83 +2910,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Benchmark performance alone doesn't predict real-world adoption—practical usability and workflow integration matter more for actual users",
     "Model competition is entering a phase where marginal improvements in capability don't automatically drive user switching behavior"
-   ]
-  },
-  {
-   "title": "Gemini 4 Carbon is now available",
-   "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-10T16:03:47+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates",
-    "environment"
-   ],
-   "aiSummary": "Google DeepMind made Gemini 4 Carbon available to users. This represents a release of an updated model in the Gemini 4 family.",
-   "whyMatters": [
-    "Expands access to advanced AI capabilities for broader user base",
-    "Continues Google's model deployment strategy"
-   ]
-  },
-  {
-   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-10T12:02:28+00:00",
-   "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind introduced AlphaProof Code, an AI agent system that automatically verified complex software by generating three million lines of formal proofs in Lean, specifically verifying Signal's core encryption protocols.",
-   "whyMatters": [
-    "Demonstrates AI capability to handle formal verification at scale, improving security assurance",
-    "Critical for high-stakes systems like encryption where correctness is non-negotiable; reduces human verification bottleneck"
-   ]
-  },
-  {
-   "title": "Opening the datasets behind our AI weather models",
-   "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-10T11:13:04+00:00",
-   "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind released foundational datasets from its AI weather models, including precipitation and geostationary satellite observations. These datasets enable clearer understanding of planetary conditions.",
-   "whyMatters": [
-    "Open data approach accelerates climate science and weather modeling research community-wide",
-    "Strengthens public research capacity for environmental monitoring and climate adaptation"
-   ]
-  },
-  {
-   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-   "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-09T19:51:47+00:00",
-   "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "robots"
-   ],
-   "aiSummary": "Google DeepMind released Gemini Robotics 2.5, an improved vision-language-action model that enhances robotic dexterity, operational reliability, and safety. The system combines visual understanding with physical task execution.",
-   "whyMatters": [
-    "Advances practical robotics by improving real-world task performance and reducing failures",
-    "Pushes toward more capable autonomous systems in physical environments"
    ]
   },
   {
@@ -3240,24 +3024,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-   "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-05T17:05:16+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind announced Gemini Omni 1.2 Flash, a faster and more cost-effective variant of their multimodal model with support for longer video and audio clips.",
-   "whyMatters": [
-    "Improves accessibility by reducing computational cost and latency",
-    "Enables more practical applications in multimodal AI through efficiency gains"
-   ]
-  },
-  {
    "title": "Abundant Intelligence at the Midwest AI Summit Part 2",
    "link": "https://share.transistor.fm/s/1b301bdc",
    "source": "Practical AI",
@@ -3291,42 +3057,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Election results signal political shift toward AI accountability and local community interests",
     "May restructure AI buildout economics rather than halt expansion entirely"
-   ]
-  },
-  {
-   "title": "Agentic cheminformatics with Google Antigravity",
-   "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-03T17:01:49+00:00",
-   "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind introduced Google Antigravity, an agentic AI system for cheminformatics that automates drug discovery workflows, compound searching, and design of novel rigidified macrocycle molecules.",
-   "whyMatters": [
-    "Accelerates pharmaceutical research by automating complex molecular design tasks",
-    "Potential to reduce time and cost in bringing new drugs to discovery phase"
-   ]
-  },
-  {
-   "title": "Speeding up planning decisions with AI",
-   "link": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-10-30T14:18:30+00:00",
-   "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind partnered with the UK government to deploy AI for reducing planning assessment times in the government's decision-making process. The collaboration aims to speed up administrative planning approvals.",
-   "whyMatters": [
-    "Demonstrates AI application in public sector efficiency and governance",
-    "Potential model for how governments can use AI to reduce bureaucratic delays, though raises questions about decision quality and oversight"
    ]
   },
   {
@@ -3408,62 +3138,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates emerging best practices for responsible AI adoption in organizations, emphasizing participation over imposition",
     "Relevant to educators and community leaders considering how to responsibly integrate AI into their work with proper stakeholder engagement"
-   ]
-  },
-  {
-   "title": "Gemini 4 Carbon: Our next frontier model",
-   "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-10-28T17:00:58+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "environment"
-   ],
-   "aiSummary": "Google DeepMind released Gemini 4 Carbon as a frontier model. This appears to be a major model release in their Gemini 4 series.",
-   "whyMatters": [
-    "Represents significant capability advancement in Google's model hierarchy",
-    "Positions Google competitively in frontier AI model landscape"
-   ]
-  },
-  {
-   "title": "Genie 4: A new generation of world simulation",
-   "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-10-27T16:01:38+00:00",
-   "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind introduced Genie 4, a world model that generates realistic real-time simulations. The system creates detailed virtual environments with improved fidelity compared to previous versions.",
-   "whyMatters": [
-    "Advances simulation technology for training AI agents and testing scenarios",
-    "Applications span robotics training, game development, and planning systems where realistic simulation reduces real-world testing costs"
-   ]
-  },
-  {
-   "title": "Beyond tree cover: mapping the world’s forest types",
-   "link": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-10-22T14:30:24+00:00",
-   "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind created a global forest mapping system that categorizes every 10-meter patch of land on Earth into specific forest types. This high-resolution classification provides detailed planetary forest inventory.",
-   "whyMatters": [
-    "Enables unprecedented precision in forest monitoring and conservation planning",
-    "Supports climate science, biodiversity tracking, and environmental policy with granular global data"
    ]
   },
   {
