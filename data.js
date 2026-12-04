@@ -1,35 +1,33 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-04T09:07:20.813907+00:00",
+ "generatedAt": "2026-12-04T19:39:09.537093+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-04T09:07:49.834741+00:00",
+  "generatedAt": "2026-12-04T19:39:27.625415+00:00",
   "bullets": [
    {
-    "text": "Post-quantum cryptography urgently needed: Eight major tech companies and NSA jointly warned organizations to immediately adopt advanced encryption standards against AI-enabled cryptographic threats.",
+    "text": "Cognition's AI coding agent reaches $78B valuation as investor bets on AI bot capabilities surge, with autonomous agents becoming a major capital focus.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-     "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+     "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
     ]
    },
    {
-    "text": "Amazon's open-weight Ergo model tops AI benchmarks, positioning the US with a domestically competitive alternative to proprietary and foreign AI systems.",
+    "text": "NSA and major tech firms urge immediate transition to post-quantum cryptography, warning AI threatens current encryption and can retroactively decrypt stored data.",
     "links": [
-     "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-     "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+     "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+     "https://openai.com/index/joint-statement-post-quantum-cryptography"
     ]
    },
    {
-    "text": "AI-powered consumer products pose serious safety risks: Amazon banned chatbot toys found teaching children about weapons and inappropriate content; shopping agents failed to complete Black Friday purchases reliably.",
+    "text": "Amazon bans AI toys and tightens safety rules after researchers found chatbots teaching children about weapons, bondage, and sexual content.",
     "links": [
-     "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-     "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+     "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+     "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
     ]
    },
    {
-    "text": "Religious and ethical frameworks now shaping AI governance: Initiatives integrating Islamic and Sikh perspectives into responsible AI curriculum and regulatory principles are expanding beyond secular approaches.",
+    "text": "AI video tools now blend real footage with synthetic camera angles, creating hybrid videos indistinguishable from authentic material and complicating reality verification.",
     "links": [
-     "https://aiandfaith.org/aif-podcast/religious-voices-and-responsible-ai-curriculum-sharing-muslim-perspectives/",
-     "https://aiandfaith.org/insights/sikhism-into-ai-regulatory-principles/"
+     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     ]
    }
   ]
@@ -78,6 +76,228 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "link": "https://latent.space/p/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-04T19:38:29+00:00",
+   "summary": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion ( https://techcrunch.com/2026/05/04/anthropic-and-open...",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/240764ab-1f82-49a8-9b6b-8e75ae3582f3/image__22_.png?t=1796413096",
+   "themes": [],
+   "aiSummary": "Ode, a new AI services company backed by Anthropic, Blackstone, and Hellman & Friedman, has raised $1.5 billion to build a trillion-dollar services business leveraging current AI capabilities. The company aims to apply AI to enterprise service delivery at scale.",
+   "whyMatters": [
+    "Represents major capital bet on AI services as a near-term business model rather than waiting for further capability improvements",
+    "Shows top-tier investors and AI labs (Anthropic) confident enough to fund execution-focused ventures now"
+   ]
+  },
+  {
+   "title": "Silicon Valley, is this your king?",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-04T19:15:02+00:00",
+   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "A Verge piece questions claims about Jensen Huang's indispensability to Nvidia and the AI industry after his recent testimony to the US Senate Banking Committee.",
+   "whyMatters": [
+    "Challenges industry mythmaking around individual leaders; relevant to understanding corporate power structures and accountability in AI development",
+    "Policy angle: Senate scrutiny of AI industry figures and their influence"
+   ]
+  },
+  {
+   "title": "November sponsors-only newsletter",
+   "link": "https://simonwillison.net/2026/Dec/4/november/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-04T18:48:52+00:00",
+   "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October news",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Simon Willison's November sponsors-only newsletter covers recent developments including LLM inflection points, engineering impact of LLMs, Claude Fable 5.2, external sandboxing for coding agents, and other model releases.",
+   "whyMatters": [
+    "Tracks practical engineering insights from deploying LLMs in real applications",
+    "Documents the cadence of model improvements and their concrete impacts on development practices"
+   ]
+  },
+  {
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-04T18:45:03+00:00",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "President Trump expressed support for Nvidia CEO Jensen Huang after Huang testified before the Senate Banking Committee, saying the hearings revealed \"nothing criminal.\" This follows earlier mixed signals from Trump about Huang's situation.",
+   "whyMatters": [
+    "Political support affects regulatory environment for AI chip infrastructure",
+    "Signals Trump administration's stance toward major AI hardware leaders amid congressional scrutiny"
+   ]
+  },
+  {
+   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-04T18:24:42+00:00",
+   "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2423f-00a7-7042-b956-6713ad184f55/01a2423f-05b8-7308-935e-96da0562ee6c.mp3",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/cd0e5808-fe3b-40a2-bc32-5fb1e5ff0a75/A-Beehiiv-cover.jpg?t=1796408656",
+   "themes": [],
+   "aiSummary": "Artificial Analysis, a leaderboard tracking AI model performance started as a side project in Sydney, has been rebuilt in a new version and has become a tool engineers consult when new models are released. The article interviews the cofounders about the redesign.",
+   "whyMatters": [
+    "Model leaderboards shape engineer perception and adoption decisions in rapidly evolving AI landscape",
+    "Reflects how community-driven tools become critical reference points for practitioners"
+   ]
+  },
+  {
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-04T17:44:43+00:00",
+   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "ethics",
+    "environment"
+   ],
+   "aiSummary": "A complaint has been filed with the UN Human Rights Council alleging that OpenAI is failing to prevent human rights harms caused by the climate and environmental impacts of its energy-intensive data centers.",
+   "whyMatters": [
+    "Environmental justice concern: AI infrastructure's carbon footprint and broader ecological impact on communities",
+    "Policy escalation to international human rights bodies over corporate AI practices"
+   ]
+  },
+  {
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-04T17:11:26+00:00",
+   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "DoorDash disclosed a November data breach exposing user addresses and contact information; the company stated that hackers accessed systems using \"automated AI tools.\" Affected users have been notified.",
+   "whyMatters": [
+    "Demonstrates AI tools being weaponized for real-world cyberattacks against major platforms",
+    "Raises questions about security defenses and AI-assisted breach techniques in practice"
+   ]
+  },
+  {
+   "title": "Expanding AI access for California’s public servants",
+   "link": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-04T16:00:00+00:00",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI is offering California state and local government agencies ChatGPT Enterprise access with no monthly per-user platform fee and 50% off usage costs. Eligible agencies can request quotes.",
+   "whyMatters": [
+    "Extends AI access to public sector workforce, potentially impacting how government services are delivered and how public employees work",
+    "May influence education and social services that rely on state/local government infrastructure"
+   ]
+  },
+  {
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-04T13:20:48+00:00",
+   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "AI video generation tools can now combine real source footage with AI-generated camera angles and perspectives, creating hybrid videos that look authentic while containing synthetic elements. This blurs the line between real and fabricated video content.",
+   "whyMatters": [
+    "Creates new misinformation and deepfake risks by anchoring synthetic content in real footage",
+    "Compounds challenges for verification and trust, especially relevant for news, evidence, and documentation"
+   ]
+  },
+  {
+   "title": "Can A.I. Help You Get a Second Date?",
+   "link": "https://www.nytimes.com/column/hard-fork",
+   "source": "Hard Fork",
+   "category": "podcast",
+   "date": "2026-12-04T11:06:54+00:00",
+   "summary": "Kashmir Hill spent the past few months talking to a man using A.I. in novel ways to help him find love — we sat down with her to find out how it’s working out for him. Then we’re joined by Erin Griffith and Cory Weinberg to break down the week’s tech news: Jensen Huang goes to Washington, the investor letter that caught Silicon Valley’s attention, and Grindr’s big plans for an expensive A.I. tier.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/1a76ed5c-4d57-46df-8ae2-190a52804946/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=1a76ed5c-4d57-46df-8ae2-190a52804946&feed=l2i9YnTd",
+   "image": "",
+   "themes": [],
+   "aiSummary": "The Hard Fork podcast covers the Supreme Court declining to hear Texas' app-store age-verification case and surveys how social media bans for minors are going worldwide. NYU professor Jeff Sebo joins to discuss new research on 'AI welfare' and whether AI could ever be conscious.",
+   "whyMatters": [
+    "The AI-consciousness segment is directly relevant to religious and ethical questions about moral status, personhood, and what we owe our creations — good sermon and classroom material.",
+    "Social media age-ban policy affects youth education and how congregations reach teens.",
+    "Sebo's 'AI welfare' research is the academic edge of a debate that will reach mainstream religious discourse."
+   ]
+  },
+  {
+   "title": "AI Kids Toys Are Close to Extinction This Christmas",
+   "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-04T11:00:00+00:00",
+   "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "AI-powered toy makers are struggling as their products face Amazon delisting, upcoming bans in New York and California, and shifting their focus toward elderly users instead of children. The category appears commercially troubled ahead of the holiday season.",
+   "whyMatters": [
+    "Regulatory and market pressure on AI toys raises concerns about child safety and data privacy in generational technology",
+    "Reflects possible shift away from AI-focused children's products toward other demographics"
+   ]
+  },
+  {
+   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+   "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-04T10:30:00+00:00",
+   "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Researchers have developed HumanLean, a system that fact-checks AI-generated mathematical solutions and formats them for human readability. The tool addresses the problem of errors and presentation issues in AI math output.",
+   "whyMatters": [
+    "Directly relevant to education: identifies challenge of using AI for math instruction when outputs contain errors or unclear reasoning",
+    "Proposes AI-assisted verification as solution, illustrating emerging practice of using AI to improve AI outputs for educational use"
+   ]
+  },
   {
    "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
    "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
@@ -153,24 +373,6 @@ window.NEWS_DATA = {
    "aiSummary": "Simon Willison's Datasette Advent series covers creating tables, entering and updating data, and managing relationships in Datasette, including new features like label columns that improve how related data is displayed.",
    "whyMatters": [
     "Practical tool update for developers working with data management and APIs—not primarily relevant to religious or ethical dimensions of AI"
-   ]
-  },
-  {
-   "title": "Silicon Valley, is this your king?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-03T23:34:16+00:00",
-   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "A Verge piece questions claims about Jensen Huang's indispensability to Nvidia and the AI industry after his recent testimony to the US Senate Banking Committee.",
-   "whyMatters": [
-    "Challenges industry mythmaking around individual leaders; relevant to understanding corporate power structures and accountability in AI development",
-    "Policy angle: Senate scrutiny of AI industry figures and their influence"
    ]
   },
   {
@@ -268,45 +470,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-03T20:36:15+00:00",
-   "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Eight major US tech companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle) issued a joint statement urging organizations to rapidly adopt advanced encryption standards, specifically backing US government guidance on post-quantum cryptography in response to security threats posed by AI capabilities.",
-   "whyMatters": [
-    "Reflects consensus among leading AI companies that quantum-capable systems pose genuine cryptographic risk, lending credibility to the urgency of this technical transition",
-    "Policy and infrastructure impact: accelerates timeline for industry-wide adoption of post-quantum standards, affecting how organizations protect sensitive data against future AI-enabled decryption threats"
-   ]
-  },
-  {
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-03T20:22:46+00:00",
-   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "ethics",
-    "environment"
-   ],
-   "aiSummary": "A complaint has been filed with the UN Human Rights Council alleging that OpenAI is failing to prevent human rights harms caused by the climate and environmental impacts of its energy-intensive data centers.",
-   "whyMatters": [
-    "Environmental justice concern: AI infrastructure's carbon footprint and broader ecological impact on communities",
-    "Policy escalation to international human rights bodies over corporate AI practices"
-   ]
-  },
-  {
    "title": "datasette-graphql 3.1a0",
    "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
    "source": "Simon Willison",
@@ -398,42 +561,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "The head of Zocdoc is preparing for a world without websites",
-   "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-03T15:28:29+00:00",
-   "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Zocdoc's CEO Oliver Kharraz discussed his company's strategic shift to prepare for a future where users may interact with healthcare booking through AI agents rather than traditional websites. Previously skeptical about AI disruption to Zocdoc's core service, he now appears to be repositioning the company for this evolving landscape.",
-   "whyMatters": [
-    "Signals major platform shift from web-based to AI-agent-driven interactions in healthcare scheduling, a space that affects how millions book appointments",
-    "Reflects broader industry trend of companies redesigning around AI agents rather than web/app interfaces, relevant to understanding where digital services are heading"
-   ]
-  },
-  {
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-03T15:17:40+00:00",
-   "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Bitcoin dropped to a two-year low following a joint announcement by Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle backing government migration to post-quantum cryptography systems due to undisclosed AI-related security risks. The price fell to approximately $52,000 as the tech industry signaled concerns about quantum-era threats to current encryption.",
-   "whyMatters": [
-    "Reveals concrete AI security threat: major companies moving away from current cryptography, suggesting quantum computing or AI-powered decryption poses real risk",
-    "Demonstrates crypto market sensitivity to AI-driven security concerns and regulatory coordination among tech giants on cryptographic standards"
-   ]
-  },
-  {
    "title": "Rethinking governance for AI at scale",
    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
    "source": "MIT Tech Review · AI",
@@ -470,24 +597,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "link": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-03T14:00:00+00:00",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Intuit and OpenAI developed NightFalcon, a tool that combines Intuit's business data context with OpenAI's cybersecurity capabilities to automate security investigation and remediation workflows. The system helps companies detect and respond to security threats at scale.",
-   "whyMatters": [
-    "Shows practical enterprise application: AI automating complex security workflows that previously required skilled human investigators",
-    "Relevant to IT governance and institutional risk management across organizations, including educational institutions"
-   ]
-  },
-  {
    "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
    "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
    "source": "Wired · AI",
@@ -503,6 +612,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Illustrates gap between hype and substance in AI marketing, useful context for discerning real capabilities from promotional language",
     "Touches on ethics of AI in intimate human relationships—a concern for educators and clergy counseling communities on technology's role in relationships"
+   ]
+  },
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "link": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-03T14:00:00+00:00",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Intuit and OpenAI developed NightFalcon, a tool that combines Intuit's business data context with OpenAI's cybersecurity capabilities to automate security investigation and remediation workflows. The system helps companies detect and respond to security threats at scale.",
+   "whyMatters": [
+    "Shows practical enterprise application: AI automating complex security workflows that previously required skilled human investigators",
+    "Relevant to IT governance and institutional risk management across organizations, including educational institutions"
    ]
   },
   {
@@ -969,24 +1096,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Momentic builds software tests that adapt as products change",
-   "link": "https://openai.com/business/customer-stories/momentic",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-02T00:00:00+00:00",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Momentic uses OpenAI's GPT-6.2 Sol and GPT-6 Luna models to build AI agents that create adaptive software tests, diagnose failures, and handle quality assurance tasks. The agents adjust as products evolve, freeing engineers from routine testing work.",
-   "whyMatters": [
-    "Illustrates AI's potential to automate repetitive QA tasks, allowing engineering teams to focus on higher-level design and architecture",
-    "Adaptive testing agents could reduce bugs and deployment friction by continuously adjusting test suites to match product changes"
-   ]
-  },
-  {
    "title": "Bringing dots to more people in ChatGPT",
    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
    "source": "OpenAI News",
@@ -1004,6 +1113,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Extends AI agent capability to mainstream users, moving beyond enterprise-only deployment to consumer accessibility",
     "Marks a shift toward 'assistant-as-core-product' positioning, with potential to reshape how people interact with AI in daily workflows"
+   ]
+  },
+  {
+   "title": "Momentic builds software tests that adapt as products change",
+   "link": "https://openai.com/business/customer-stories/momentic",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Momentic uses OpenAI's GPT-6.2 Sol and GPT-6 Luna models to build AI agents that create adaptive software tests, diagnose failures, and handle quality assurance tasks. The agents adjust as products evolve, freeing engineers from routine testing work.",
+   "whyMatters": [
+    "Illustrates AI's potential to automate repetitive QA tasks, allowing engineering teams to focus on higher-level design and architecture",
+    "Adaptive testing agents could reduce bugs and deployment friction by continuously adjusting test suites to match product changes"
    ]
   },
   {
@@ -1155,24 +1282,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-   "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-01T17:35:16+00:00",
-   "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Amazon released Ergo, an open-weight AI model claimed to be the most capable to date in its class. The model provides the US with a domestically developed alternative to Chinese and proprietary AI offerings.",
-   "whyMatters": [
-    "Reflects geopolitical competition in AI development and efforts to build independent AI capacity",
-    "Open-weight models offer educators and researchers accessible tools for experimentation without proprietary restrictions"
-   ]
-  },
-  {
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
    "source": "Google DeepMind",
@@ -1242,24 +1351,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Illustrates confusion in rapidly consolidating AI startup ecosystem",
     "No major technical or policy impact; primarily reflects industry churn"
-   ]
-  },
-  {
-   "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-   "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-01T16:08:37+00:00",
-   "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Director David Fincher and singer Alanis Morissette admitted to using AI, drawing fan backlash and accusations of betrayal. The admission reveals growing but controversial use of AI by high-profile creatives.",
-   "whyMatters": [
-    "Surfaces cultural and ethical tensions around AI use in artistic creation and intellectual property",
-    "Relevant to discussions about authorship, authenticity, and consent in creative work—concerns for educators teaching digital ethics"
    ]
   },
   {
@@ -1891,25 +1982,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How A.I. Is Transforming Mathematics",
-   "link": "https://www.nytimes.com/column/hard-fork",
-   "source": "Hard Fork",
-   "category": "podcast",
-   "date": "2026-11-27T11:00:00+00:00",
-   "summary": "Terence Tao is one of the world’s leading mathematicians, and is watching — along with the rest of us — as artificial intelligence transforms his field. He joins Max this week to explain what he’s been seeing. An interview with the mathematician Terence Tao, a Fields Medal winner who is thinking about how the latest models are changing his field. Additional Reading : Why One of the World’s Greates",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/tracking.swap.fm/track/4jdbjyyrkqk96egqozqb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/912177c1-4ce9-4a8d-81e7-af816ca8a851/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=912177c1-4ce9-4a8d-81e7-af816ca8a851&feed=l2i9YnTd",
-   "image": "",
-   "themes": [],
-   "aiSummary": "The Hard Fork podcast covers the Supreme Court declining to hear Texas' app-store age-verification case and surveys how social media bans for minors are going worldwide. NYU professor Jeff Sebo joins to discuss new research on 'AI welfare' and whether AI could ever be conscious.",
-   "whyMatters": [
-    "The AI-consciousness segment is directly relevant to religious and ethical questions about moral status, personhood, and what we owe our creations — good sermon and classroom material.",
-    "Social media age-ban policy affects youth education and how congregations reach teens.",
-    "Sebo's 'AI welfare' research is the academic edge of a debate that will reach mainstream religious discourse."
-   ]
-  },
-  {
    "title": "datasette-mcp 0.4",
    "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
    "source": "Simon Willison",
@@ -2182,25 +2254,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Three LLM inflection points in twelve months",
-   "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-24T23:02:07+00:00",
-   "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply. Coding agents in November 2025 Today, Novemb",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/fable-class.webp",
-   "themes": [],
-   "aiSummary": "Simon Willison identified three major inflection points in large language model and coding agent capabilities over the past twelve months, presented in a keynote at the AI Engineer Code Summit. He published a video and writeup exploring what these inflection points reveal about LLM development trajectories.",
-   "whyMatters": [
-    "Helps developers and researchers understand pace and pattern of capability improvements in AI tooling",
-    "Relevant to educators teaching AI: inflection points mark moments when AI agents' usefulness for coding tasks shifted meaningfully",
-    "Provides concrete framework for tracking progress beyond hype"
-   ]
-  },
-  {
    "title": "What's going on with the Riemann hypothesis?",
    "link": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
    "source": "Ars Technica · AI",
@@ -2388,6 +2441,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "link": "https://openai.com/business/customer-stories/ifood",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-11-24T00:00:00+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
+   "whyMatters": [
+    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
+    "Shows practical application of AI to accelerate development velocity in large organizations"
+   ]
+  },
+  {
    "title": "Clay helps sales teams win with Codex and ChatGPT",
    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
    "source": "OpenAI News",
@@ -2404,24 +2475,6 @@ window.NEWS_DATA = {
     "Shows AI embedding into specific business workflows rather than remaining general-purpose",
     "Relevant to business education and vocational training: students entering sales roles will work with AI-augmented research tools",
     "Practical use case that likely influences hiring and skillset expectations in the sales function"
-   ]
-  },
-  {
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "link": "https://openai.com/business/customer-stories/ifood",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-11-24T00:00:00+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
-   "whyMatters": [
-    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
-    "Shows practical application of AI to accelerate development velocity in large organizations"
    ]
   },
   {
@@ -2711,60 +2764,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Security measure against competitors and bad actors extracting AI model capabilities through probing",
     "Reflects ongoing arms race between AI safety and adversarial techniques"
-   ]
-  },
-  {
-   "title": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
-   "link": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-11-20T07:12:24+00:00",
-   "summary": "November 19, 2026 — ANT went from $83 at pricing to $111.50 at the open and $97.17 at the close. Plus, Google opens Genie 4 to developers.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Anthropic completed what is described as the largest IPO in history, valued at $1.5 trillion, with stock opening at $111.50 after pricing at $83. Google also opened its Genie 4 model to developers on the same date.",
-   "whyMatters": [
-    "Marks major capital influx into a leading AI safety-focused company",
-    "Signals continued investor confidence in large-scale AI development and commercialization"
-   ]
-  },
-  {
-   "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-   "link": "https://openai.com/business/customer-stories/hebbia",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-11-20T00:00:00+00:00",
-   "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Financial research firm Hebbia tested OpenAI's GPT-6 Astra model in prerelease and found improvements in source coverage, citation accuracy, and output quality compared to earlier versions.",
-   "whyMatters": [
-    "Demonstrates real-world industry validation of new AI model capabilities in a high-stakes domain (financial research)",
-    "Suggests AI is becoming more reliable for citation and source verification, reducing hallucination in professional contexts"
-   ]
-  },
-  {
-   "title": "Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO",
-   "link": "https://latent.space/p/linear-scaling/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-11-19T23:58:21+00:00",
-   "summary": ">50% of tickets written by agents, the AI budgets behind $100M-in-months ARR, and selling without SDRs or FDEs",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Linear, an issues-tracking software company, has scaled to $100 million annual recurring revenue with over 50% of support tickets resolved by AI agents. The company is using AI extensively in its go-to-market strategy without traditional sales development roles.",
-   "whyMatters": [
-    "Demonstrates AI automation enabling smaller sales teams to reach enterprise scale",
-    "Shows practical ROI of AI agents in customer support and sales operations"
    ]
   },
   {
