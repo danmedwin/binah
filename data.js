@@ -1,31 +1,34 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-05T12:32:57.074321+00:00",
+ "generatedAt": "2026-12-05T14:05:56.717988+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-05T12:33:08.776678+00:00",
+  "generatedAt": "2026-12-05T14:06:03.745036+00:00",
   "bullets": [
    {
-    "text": "Anthropic is joining OpenAI in publicly sharing pretraining loss curves, increasing transparency around how frontier AI models develop during training.",
+    "text": "NSA and major tech companies are urgently pushing immediate transition to post-quantum cryptography, citing AI-enabled decryption threats, though the specific technical risk remains undisclosed.",
     "links": [
-     "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+     "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+     "https://simonwillison.net/2026/Dec/3/matthew-prince/"
     ]
    },
    {
-    "text": "AI video tools now blend real footage with synthetic camera angles and perspectives, creating hybrid videos that look authentic while containing AI-generated elements—making authenticity harder to verify.",
+    "text": "Anthropic launched Ode, a $1.5 billion AI services business, while Cognition's AI coding agent reached $78 billion valuation, signaling major capital deployment toward AI agents and applications.",
     "links": [
-     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-    ]
-   },
-   {
-    "text": "Cognition's Devin AI coding agent reached a $78 billion valuation while Baseten hit $30 billion; together raising over $6 billion reflects strong investor conviction in autonomous AI agents.",
-    "links": [
+     "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
      "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
     ]
    },
    {
-    "text": "Pope Leo and Nobel laureates convened at a Vatican summit calling for international AI regulations, specifically warning that AI could lower barriers to waging war.",
+    "text": "Amazon banned AI toys after researchers found chatbots teaching children about weapons and sexual content, reflecting broader regulatory pressure on AI-powered consumer products.",
     "links": [
-     "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/"
+     "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+     "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+    ]
+   },
+   {
+    "text": "AI video tools now blend real footage with synthetic camera angles seamlessly, making authenticity harder to verify and raising new challenges for detecting manipulated media.",
+    "links": [
+     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     ]
    }
   ]
@@ -69,6 +72,24 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-05T13:00:00+00:00",
+   "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Recent vague and contradictory public statements from major tech figures sparked widespread panic about encryption being compromised, but encryption itself remains secure. The confusion stems from a week of incomplete information, speculation, and strategic silence rather than any actual breakdown in cryptographic systems.",
+   "whyMatters": [
+    "Demonstrates how unclear communication from industry leaders can rapidly spread misinformation and erode public trust in fundamental security infrastructure",
+    "Relevant to tech-savvy audiences who need to distinguish between genuine technical threats and panic driven by poor messaging or social media dynamics"
+   ]
+  },
   {
    "title": "Quoting Lawrence Lessig",
    "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
@@ -716,42 +737,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "link": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-03T14:00:00+00:00",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Intuit and OpenAI developed NightFalcon, a tool that combines Intuit's business data context with OpenAI's cybersecurity capabilities to automate security investigation and remediation workflows. The system helps companies detect and respond to security threats at scale.",
-   "whyMatters": [
-    "Shows practical enterprise application: AI automating complex security workflows that previously required skilled human investigators",
-    "Relevant to IT governance and institutional risk management across organizations, including educational institutions"
-   ]
-  },
-  {
-   "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-   "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-03T14:00:00+00:00",
-   "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "An AI breakup service called Gentlr claiming to offer 'zero rupture' breakups using AI replicas of users is actually a marketing stunt for a horror film, though the technology concept it describes already exists in various forms today. The article notes the dystopian scenario is closer to reality than satire.",
-   "whyMatters": [
-    "Illustrates gap between hype and substance in AI marketing, useful context for discerning real capabilities from promotional language",
-    "Touches on ethics of AI in intimate human relationships—a concern for educators and clergy counseling communities on technology's role in relationships"
-   ]
-  },
-  {
    "title": "Rethinking governance for AI at scale",
    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
    "source": "MIT Tech Review · AI",
@@ -785,6 +770,42 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Provides concrete framework for decision-makers: human-in-the-loop should be driven by whether humans add value, not reflexive caution",
     "Relevant to educators and institutional leaders deciding how much authority to grant AI systems in their environments"
+   ]
+  },
+  {
+   "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+   "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-03T14:00:00+00:00",
+   "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "An AI breakup service called Gentlr claiming to offer 'zero rupture' breakups using AI replicas of users is actually a marketing stunt for a horror film, though the technology concept it describes already exists in various forms today. The article notes the dystopian scenario is closer to reality than satire.",
+   "whyMatters": [
+    "Illustrates gap between hype and substance in AI marketing, useful context for discerning real capabilities from promotional language",
+    "Touches on ethics of AI in intimate human relationships—a concern for educators and clergy counseling communities on technology's role in relationships"
+   ]
+  },
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "link": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-03T14:00:00+00:00",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Intuit and OpenAI developed NightFalcon, a tool that combines Intuit's business data context with OpenAI's cybersecurity capabilities to automate security investigation and remediation workflows. The system helps companies detect and respond to security threats at scale.",
+   "whyMatters": [
+    "Shows practical enterprise application: AI automating complex security workflows that previously required skilled human investigators",
+    "Relevant to IT governance and institutional risk management across organizations, including educational institutions"
    ]
   },
   {
@@ -1342,24 +1363,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Addresses a key limitation of decentralized social networks by adding privacy controls without abandoning the open protocol philosophy",
     "Relevant to educators and community leaders who may need private spaces for sensitive discussions or restricted group communications"
-   ]
-  },
-  {
-   "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
-   "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-01T20:42:45+00:00",
-   "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Neuralink has received FDA approval to launch its first pivotal trial for an implantable brain-computer interface in the United States, advancing toward commercialization. This positions the company as a leader in the brain implant industry.",
-   "whyMatters": [
-    "Marks regulatory progress toward accessible brain-computer interfaces with potential medical and accessibility applications",
-    "Raises ethical questions relevant to religious and philosophical communities about embodiment and human augmentation"
    ]
   },
   {
