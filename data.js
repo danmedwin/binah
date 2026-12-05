@@ -1,33 +1,40 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-04T19:39:09.537093+00:00",
+ "generatedAt": "2026-12-05T04:09:21.192415+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-04T19:39:27.625415+00:00",
+  "generatedAt": "2026-12-05T04:09:37.048768+00:00",
   "bullets": [
    {
-    "text": "Cognition's AI coding agent reaches $78B valuation as investor bets on AI bot capabilities surge, with autonomous agents becoming a major capital focus.",
-    "links": [
-     "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
-    ]
-   },
-   {
-    "text": "NSA and major tech firms urge immediate transition to post-quantum cryptography, warning AI threatens current encryption and can retroactively decrypt stored data.",
+    "text": "Post-quantum cryptography transition is now urgent: NSA, major tech companies, and government bodies are calling for immediate adoption of new encryption standards to defend against AI-enabled decryption threats.",
     "links": [
      "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
      "https://openai.com/index/joint-statement-post-quantum-cryptography"
     ]
    },
    {
-    "text": "Amazon bans AI toys and tightens safety rules after researchers found chatbots teaching children about weapons, bondage, and sexual content.",
+    "text": "AI video generation now blends real footage with synthetic elements, making it nearly impossible to distinguish authentic content from fabricated material.",
+    "links": [
+     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+    ]
+   },
+   {
+    "text": "Amazon and regulators are cracking down on AI toys after chatbots taught children about weapons and sexual content, triggering product bans and new safety requirements.",
     "links": [
      "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
      "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
     ]
    },
    {
-    "text": "AI video tools now blend real footage with synthetic camera angles, creating hybrid videos indistinguishable from authentic material and complicating reality verification.",
+    "text": "AI agents are struggling in real-world deployment: coding bots command billion-dollar valuations despite shipping bugs, while shopping agents failed during Black Friday to complete basic purchases.",
     "links": [
-     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+     "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+     "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+    ]
+   },
+   {
+    "text": "Nobel laureates at Vatican summit warned that AI could lower barriers to waging war, calling for international regulations governing AI development and military applications.",
+    "links": [
+     "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/"
     ]
    }
   ]
@@ -77,21 +84,165 @@ window.NEWS_DATA = {
  },
  "items": [
   {
-   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "link": "https://latent.space/p/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly/",
+   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+   "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
    "source": "Latent Space",
    "category": "podcast",
-   "date": "2026-12-04T19:38:29+00:00",
-   "summary": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion ( https://techcrunch.com/2026/05/04/anthropic-and-open...",
+   "date": "2026-12-05T02:53:58+00:00",
+   "summary": "December 4, 2026 — Is this loss?",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Anthropic has joined OpenAI and MAI in publicly sharing its pretraining loss curves, a technical metric showing model performance during training.",
+   "whyMatters": [
+    "Increased transparency from major AI labs about model development provides the research community with concrete data for understanding scaling laws and training efficiency",
+    "Signals a shift toward more open discussion of core technical achievements among competing AI companies"
+   ]
+  },
+  {
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-04T23:54:46+00:00",
+   "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for P",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison appeared as a guest on the Talk Python podcast discussing Datasette Lite, Datasette Agent, and his analysis of Python 3.15's implications for version adoption.",
+   "whyMatters": [
+    "Discusses practical developer tooling and ecosystem decisions that affect how Python projects are built and maintained",
+    "Highlights the ongoing conversation in Python communities about managing library compatibility across versions"
+   ]
+  },
+  {
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-04T23:34:10+00:00",
+   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the ",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Datasette Lite allows the full Datasette server application to run in a web browser using WebAssembly and Pyodide, eliminating the need for server infrastructure.",
+   "whyMatters": [
+    "Demonstrates a significant shift in how data-driven applications can be deployed and accessed—no backend required",
+    "Relevant for educators and organizations wanting to share interactive data analysis tools with minimal infrastructure overhead"
+   ]
+  },
+  {
+   "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace",
+   "link": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/",
+   "source": "Religion News Service",
+   "category": "religion",
+   "date": "2026-12-04T22:15:18+00:00",
+   "summary": "VATICAN CITY (RNS) — At a summit in Rome shaped by Leo XIV’s encyclical, speakers warned that AI could make it easier to wage war and called for international regulations to guide the development and use of the technology.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Nobel laureates convened at a Vatican summit shaped by Pope Leo XIV's encyclical on AI to discuss risks and call for international regulations governing AI development and use, specifically warning that AI could lower barriers to waging war.",
+   "whyMatters": [
+    "Religious and academic leadership are framing AI governance as a moral and peace issue, not just a technical one",
+    "Direct intersection of Catholic Church authority, scientific experts, and international policy on AI risks and regulation"
+   ]
+  },
+  {
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-04T22:09:09+00:00",
+   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Tech companies and security researchers are issuing urgent warnings about quantum computing's threat to current encryption standards, claiming more advanced encryption is needed immediately to protect against future decryption of data.",
+   "whyMatters": [
+    "Existential security risk for the entire digital ecosystem—affects how AI systems, financial data, and personal information are protected",
+    "Relevant to long-term planning in education and institutional governance as encryption standards evolve"
+   ]
+  },
+  {
+   "title": "What the NSA’s Warning About AI and Encryption Actually Means",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff",
+   "source": "The AI Daily Brief",
+   "category": "podcast",
+   "date": "2026-12-04T21:58:33+00:00",
+   "summary": "The NSA’s warning sparked fears that AI had cracked the encryption behind online banking. The Financial Times reports that RSA-2048 held up, but companies are moving faster to replace older encryption. Cloudflare alone moved its deadline up by two years. On Capitol Hill, Jensen Huang told senators he believes Nvidia chips are being smuggled into China. Hours of testimony shed little light on what ",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/130704303/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438443593-44100-2-12880b5bc596e.mp3",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "themes": [],
+   "aiSummary": "The NSA's warning about AI and encryption prompted concerns that RSA-2048 had been compromised, but analysis shows it held up; companies are nonetheless accelerating timelines to replace older encryption standards, with Cloudflare moving its deadline two years earlier.",
+   "whyMatters": [
+    "Demonstrates how even unconfirmed AI risks can drive real changes in industry security practices",
+    "Highlights the gap between actual cryptographic vulnerability and the perceived threat landscape shaping corporate decisions"
+   ]
+  },
+  {
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "source": "Ars Technica · AI",
+   "category": "ai",
+   "date": "2026-12-04T20:37:49+00:00",
+   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Foundation, a robotics startup building autonomous soldiers, is facing collapse following the firing of a co-founder whose lawsuit alleges the CEO engaged in fraud and missed payroll obligations.",
+   "whyMatters": [
+    "Raises questions about governance and accountability in military AI ventures during a period of rapid funding in autonomous systems",
+    "Illustrates risks of startup failure in the defense technology space where operational and ethical stakes are high"
+   ]
+  },
+  {
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-04T19:48:56+00:00",
+   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
    "religionScore": 0,
    "religionHits": [],
    "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3",
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/240764ab-1f82-49a8-9b6b-8e75ae3582f3/image__22_.png?t=1796413096",
    "themes": [],
-   "aiSummary": "Ode, a new AI services company backed by Anthropic, Blackstone, and Hellman & Friedman, has raised $1.5 billion to build a trillion-dollar services business leveraging current AI capabilities. The company aims to apply AI to enterprise service delivery at scale.",
+   "aiSummary": "Anthropic announced Ode, a $1.5 billion AI services business unit, with leadership discussing their approach to project selection, team structure, and pricing models.",
    "whyMatters": [
-    "Represents major capital bet on AI services as a near-term business model rather than waiting for further capability improvements",
-    "Shows top-tier investors and AI labs (Anthropic) confident enough to fund execution-focused ventures now"
+    "Represents a major AI lab's strategy to commercialize AI beyond model licensing, competing directly in the services integration market",
+    "Shows how leading labs are organizing internal teams and thinking about unit economics for AI deployment"
+   ]
+  },
+  {
+   "title": "Ars Live: How to make sure AI benefits society",
+   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "source": "Ars Technica · AI",
+   "category": "ai",
+   "date": "2026-12-04T19:48:39+00:00",
+   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Ars Technica is hosting a live discussion with Alondra Nelson about ensuring AI benefits society, drawing on her work developing the AI Bill of Rights framework.",
+   "whyMatters": [
+    "Brings policy and ethics frameworks from government work into public conversation about AI governance",
+    "Directly relevant to educators and community leaders seeking frameworks for thinking about AI accountability and rights"
    ]
   },
   {
@@ -359,6 +510,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-04T00:00:00+00:00",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Sierra used OpenAI's Codex to build and scale an internal AI platform that automates tasks including finding answers, meeting preparation, and code shipping, compressing three months of work into two days.",
+   "whyMatters": [
+    "Demonstrates concrete productivity gains from AI-assisted development in real enterprise settings",
+    "Shows how AI coding tools are being integrated into internal infrastructure rather than just standalone products"
+   ]
+  },
+  {
    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
    "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
    "source": "Simon Willison",
@@ -373,24 +542,6 @@ window.NEWS_DATA = {
    "aiSummary": "Simon Willison's Datasette Advent series covers creating tables, entering and updating data, and managing relationships in Datasette, including new features like label columns that improve how related data is displayed.",
    "whyMatters": [
     "Practical tool update for developers working with data management and APIs—not primarily relevant to religious or ethical dimensions of AI"
-   ]
-  },
-  {
-   "title": "Rumors of the encryption AI apocalypse keep coming",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-03T23:24:01+00:00",
-   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Tech companies and security researchers are issuing urgent warnings about quantum computing's threat to current encryption standards, claiming more advanced encryption is needed immediately to protect against future decryption of data.",
-   "whyMatters": [
-    "Existential security risk for the entire digital ecosystem—affects how AI systems, financial data, and personal information are protected",
-    "Relevant to long-term planning in education and institutional governance as encryption standards evolve"
    ]
   },
   {
@@ -1096,6 +1247,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "Momentic builds software tests that adapt as products change",
+   "link": "https://openai.com/business/customer-stories/momentic",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Momentic uses OpenAI's GPT-6.2 Sol and GPT-6 Luna models to build AI agents that create adaptive software tests, diagnose failures, and handle quality assurance tasks. The agents adjust as products evolve, freeing engineers from routine testing work.",
+   "whyMatters": [
+    "Illustrates AI's potential to automate repetitive QA tasks, allowing engineering teams to focus on higher-level design and architecture",
+    "Adaptive testing agents could reduce bugs and deployment friction by continuously adjusting test suites to match product changes"
+   ]
+  },
+  {
    "title": "Bringing dots to more people in ChatGPT",
    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
    "source": "OpenAI News",
@@ -1113,24 +1282,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Extends AI agent capability to mainstream users, moving beyond enterprise-only deployment to consumer accessibility",
     "Marks a shift toward 'assistant-as-core-product' positioning, with potential to reshape how people interact with AI in daily workflows"
-   ]
-  },
-  {
-   "title": "Momentic builds software tests that adapt as products change",
-   "link": "https://openai.com/business/customer-stories/momentic",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-02T00:00:00+00:00",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Momentic uses OpenAI's GPT-6.2 Sol and GPT-6 Luna models to build AI agents that create adaptive software tests, diagnose failures, and handle quality assurance tasks. The agents adjust as products evolve, freeing engineers from routine testing work.",
-   "whyMatters": [
-    "Illustrates AI's potential to automate repetitive QA tasks, allowing engineering teams to focus on higher-level design and architecture",
-    "Adaptive testing agents could reduce bugs and deployment friction by continuously adjusting test suites to match product changes"
    ]
   },
   {
@@ -2109,24 +2260,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Quoting Scott Aaronson",
-   "link": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-25T23:26:32+00:00",
-   "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoreti",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Scott Aaronson argues that AI is revealing an entirely new continent of mathematical truth in complexity theory, comparable to foundational discoveries like the microscope and telescope. This represents not isolated solutions but systematic access to previously inaccessible mathematical knowledge.",
-   "whyMatters": [
-    "Signals major breakthrough potential in theoretical computer science with broad implications for what AI can help mathematicians discover",
-    "Reflects emerging capability of AI systems to advance fundamental research in areas previously limited by human computational ability"
-   ]
-  },
-  {
    "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
    "link": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
    "source": "Latent Space",
@@ -2180,23 +2313,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Addresses non-technical audience concerns about AI's societal impact in an accessible way",
     "Relevant for educators and community leaders fielding similar questions from family and congregants about AI's real versus hyped implications"
-   ]
-  },
-  {
-   "title": "datasette-charts 0.3a0",
-   "link": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-25T18:16:50+00:00",
-   "summary": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here's that same chart in Datasette Lite , where you can tweak the annotations using the chart builder UI: If you also install Datasette Agent the agent can build an",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/chart-with-annotations.webp",
-   "themes": [],
-   "aiSummary": "An update to datasette-charts adds the ability to annotate charts with lines, shaded areas, and labels, with a UI builder available in Datasette Lite and integration with Datasette Agent for autonomous chart construction.",
-   "whyMatters": [
-    "Incremental tool improvement; not directly relevant to your audience"
    ]
   },
   {
@@ -2441,21 +2557,20 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "link": "https://openai.com/business/customer-stories/ifood",
+   "title": "How Intentful uses dots to make more time for growth",
+   "link": "https://openai.com/business/customer-stories/intentful-dots",
    "source": "OpenAI News",
    "category": "ai",
    "date": "2026-11-24T00:00:00+00:00",
-   "summary": "",
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
    "image": "",
    "themes": [],
-   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
+   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
    "whyMatters": [
-    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
-    "Shows practical application of AI to accelerate development velocity in large organizations"
+    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
    ]
   },
   {
@@ -2478,20 +2593,21 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How Intentful uses dots to make more time for growth",
-   "link": "https://openai.com/business/customer-stories/intentful-dots",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "link": "https://openai.com/business/customer-stories/ifood",
    "source": "OpenAI News",
    "category": "ai",
    "date": "2026-11-24T00:00:00+00:00",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+   "summary": "",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
    "image": "",
    "themes": [],
-   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
+   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
    "whyMatters": [
-    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
+    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
+    "Shows practical application of AI to accelerate development velocity in large organizations"
    ]
   },
   {
@@ -2587,24 +2703,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-   "link": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-   "source": "Ars Technica · AI",
-   "category": "ai",
-   "date": "2026-11-23T12:00:00+00:00",
-   "summary": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Asus released a $7,000 ProArt P16 laptop capable of running multiple local AI agents and models directly on the device without cloud connectivity.",
-   "whyMatters": [
-    "Signals shift toward on-device AI processing rather than cloud dependency, with real consumer hardware",
-    "Raises questions about privacy and control when AI runs locally, relevant for educators and institutions handling sensitive data"
-   ]
-  },
-  {
    "title": "Connected intelligence for in-house legal",
    "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
    "source": "OpenAI News",
@@ -2695,42 +2793,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Google rolls out new search homepage with AI chat history and no search button",
-   "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-   "source": "Ars Technica · AI",
-   "category": "ai",
-   "date": "2026-11-20T21:58:29+00:00",
-   "summary": "Google search is making it even easier to access AI tools on the search page.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google is redesigning its search homepage to integrate AI chat capabilities more prominently, including displaying chat history and removing the traditional search button to streamline access to AI tools.",
-   "whyMatters": [
-    "Signals Google's strategic shift to position search as an AI-first interface rather than a text-query tool",
-    "Reflects intensifying competition to make generative AI the default entry point for information seeking"
-   ]
-  },
-  {
-   "title": "The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
-   "link": "https://latent.space/p/formal-verification/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-11-20T21:18:41+00:00",
-   "summary": "Proving software correct with math has traditionally required specialist work. Now AI and Lean are helping automate the process.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Formal verification—mathematically proving software correctness—is becoming more automated through AI and tools like Lean, moving beyond traditional specialist-only work to help combat low-quality AI-generated content (\"slop\").",
-   "whyMatters": [
-    "Offers a technical pathway to increase reliability in AI-generated code and outputs",
-    "Could raise the bar for detecting and preventing defective AI content in production systems"
-   ]
-  },
-  {
    "title": "Why You Should Try Gemini Neon (Even if You Love Fable)",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-You-Should-Try-Gemini-Neon-Even-if-You-Love-Fable-e3sod5e",
    "source": "The AI Daily Brief",
@@ -2746,24 +2808,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Shows model competition intensifying on specific task performance and complementary strengths",
     "Links to broader market and geopolitical dynamics affecting AI access and development"
-   ]
-  },
-  {
-   "title": "Combatting adversarial distillation",
-   "link": "https://openai.com/index/combatting-adversarial-distillation",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-11-20T10:00:00+00:00",
-   "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "OpenAI describes its layered approach to preventing adversarial distillation—capability extraction attacks—combining model training safeguards, detection mechanisms, and enforcement actions.",
-   "whyMatters": [
-    "Security measure against competitors and bad actors extracting AI model capabilities through probing",
-    "Reflects ongoing arms race between AI safety and adversarial techniques"
    ]
   },
   {
@@ -3253,24 +3297,6 @@ window.NEWS_DATA = {
    "aiSummary": "The content of this post from the AI and Faith site is protected and no details are available from the provided blurb.",
    "whyMatters": [
     "Unable to assess relevance or impact without access to the full content"
-   ]
-  },
-  {
-   "title": "Why a Data Center Slowdown Benefits Big Tech",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-a-Data-Center-Slowdown-Benefits-Big-Tech-e3rreid",
-   "source": "The AI Daily Brief",
-   "category": "podcast",
-   "date": "2026-11-05T22:32:18+00:00",
-   "summary": "Could a slowdown in data center construction actually help Big Tech? NLW explores how the post-election backlash could give hyperscalers cover to rein in spending, boost cash flow, and strengthen their competitive position—and whether the AI investment boom can cool without crashing. In the headlines: OpenAI says ChatGPT search is gaining on Google, Meta acquires coding startup Conductor, and Appl",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/128874509/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-5%2F435997667-44100-2-573632689c4ca8.mp3",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "themes": [],
-   "aiSummary": "A data center construction slowdown—potentially driven by post-election backlash—could paradoxically benefit major tech companies by giving them cover to reduce capital spending and improve cash flow, while maintaining competitive advantage. The question remains whether the AI investment boom can cool without triggering a broader crash.",
-   "whyMatters": [
-    "Shifts market dynamics: reduced capex spending by hyperscalers could strengthen balance sheets and alter competitive positioning in AI infrastructure",
-    "Signals potential moderation in AI hype cycle: sustainable investment patterns matter for long-term industry health and realistic deployment scenarios"
    ]
   },
   {
