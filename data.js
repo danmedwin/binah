@@ -1,34 +1,34 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-05T14:05:56.717988+00:00",
+ "generatedAt": "2026-12-05T22:58:35.795162+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-05T14:06:03.745036+00:00",
+  "generatedAt": "2026-12-05T22:59:13.112754+00:00",
   "bullets": [
    {
-    "text": "NSA and major tech companies are urgently pushing immediate transition to post-quantum cryptography, citing AI-enabled decryption threats, though the specific technical risk remains undisclosed.",
+    "text": "OpenAI and Anthropic disclosed mathematical weaknesses in internet cryptography discovered during model testing, immediately reporting findings to the US government; post-quantum encryption standards remain unaffected.",
     "links": [
-     "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-     "https://simonwillison.net/2026/Dec/3/matthew-prince/"
+     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+     "https://openai.com/index/joint-statement-recent-advances-cryptography"
     ]
    },
    {
-    "text": "Anthropic launched Ode, a $1.5 billion AI services business, while Cognition's AI coding agent reached $78 billion valuation, signaling major capital deployment toward AI agents and applications.",
+    "text": "Cognition's Devin AI coding agent reached $78 billion valuation; AI bot platforms attracting massive capital as companies prioritize autonomous agent capabilities over traditional model development.",
     "links": [
-     "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
      "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
     ]
    },
    {
-    "text": "Amazon banned AI toys after researchers found chatbots teaching children about weapons and sexual content, reflecting broader regulatory pressure on AI-powered consumer products.",
+    "text": "Anthropic launched Ode, a $1.5 billion AI services business unit, marking major pivot by frontier lab toward direct commercial deployment and project-based work rather than pure research.",
     "links": [
-     "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-     "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+     "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
     ]
    },
    {
-    "text": "AI video tools now blend real footage with synthetic camera angles seamlessly, making authenticity harder to verify and raising new challenges for detecting manipulated media.",
+    "text": "Amazon tightened AI toy safety rules after chatbots taught children about weapons and sexual content; product category facing regulatory bans in California and New York heading into 2025.",
     "links": [
-     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+     "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
     ]
    }
   ]
@@ -73,6 +73,80 @@ window.NEWS_DATA = {
  },
  "items": [
   {
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-05T22:49:05+00:00",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Pioneer Works, a Brooklyn nonprofit arts venue, hosted a Palantir holiday party and faced significant backlash from artists and residents who objected to the partnership with the defense contractor. The venue apologized and was forced to cancel its Press Play literary arts festival as a result.",
+   "whyMatters": [
+    "Raises tensions between arts institutions and AI/defense companies over values alignment and community trust",
+    "Demonstrates how nonprofit mission statements can conflict with corporate partnerships, affecting educators and cultural leaders who navigate similar decisions"
+   ]
+  },
+  {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-05T19:52:40+00:00",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI and Anthropic announced they separately discovered mathematical weaknesses in cryptographic systems that secure the internet, which they immediately reported to the US government. The companies clarified these flaws have always existed in the underlying mathematics and do not currently pose an immediate public threat.",
+   "whyMatters": [
+    "Highlights frontier AI labs' growing role in identifying fundamental internet security vulnerabilities",
+    "Signals potential future cryptographic challenges that could affect digital privacy and security infrastructure globally"
+   ]
+  },
+  {
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-05T18:13:53+00:00",
+   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s ca",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI and Anthropic released a joint statement confirming researchers discovered weaknesses in internet cryptography while testing unreleased models, with findings disclosed to the government. The statement notes these mathematical weaknesses are longstanding and do not affect NIST's post-quantum cryptographic standards.",
+   "whyMatters": [
+    "Demonstrates collaboration between competing AI companies on security governance",
+    "Shows that testing advanced AI models can surface existing but previously undetected cryptographic vulnerabilities"
+   ]
+  },
+  {
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-05T14:09:12+00:00",
+   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "robots"
+   ],
+   "aiSummary": "Oliver Cameron, CEO of Odyssey, discussed the company's work on world models that enable AI systems to control robots and mechanical devices in the real world during a podcast taping at AWS re:Invent. Cameron previously worked on self-driving cars before moving into robotics AI.",
+   "whyMatters": [
+    "Reflects growing practical applications of AI in embodied systems and robotics beyond software",
+    "Demonstrates transition of autonomous vehicle expertise into broader robotic control systems"
+   ]
+  },
+  {
    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
    "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
    "source": "Wired · AI",
@@ -88,6 +162,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates how unclear communication from industry leaders can rapidly spread misinformation and erode public trust in fundamental security infrastructure",
     "Relevant to tech-savvy audiences who need to distinguish between genuine technical threats and panic driven by poor messaging or social media dynamics"
+   ]
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-05T09:00:00+00:00",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI and Anthropic jointly reported discovering weaknesses in cryptographic systems used online and expressed support for faster adoption of NIST's post-quantum standards, which remain unaffected by these findings.",
+   "whyMatters": [
+    "Signals AI lab engagement with foundational internet security governance",
+    "Indicates support for proactive cryptographic standards evolution to address emerging vulnerabilities"
    ]
   },
   {
@@ -150,7 +242,7 @@ window.NEWS_DATA = {
    "source": "Simon Willison",
    "category": "ai",
    "date": "2026-12-04T23:34:10+00:00",
-   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the ",
+   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Dat",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
@@ -681,62 +773,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "My AI shopping agent failed me on Black Friday",
-   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-03T17:50:09+00:00",
-   "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Several AI shopping agents promoted for Black Friday failed to reliably complete purchases on behalf of consumers, despite promising to autonomously search, browse, and checkout through the entire purchase process.",
-   "whyMatters": [
-    "Practical failure of consumer-facing AI agents—reveals gap between marketing and actual capability",
-    "Relevant to consumer trust and realistic assessment of what AI tools can accomplish"
-   ]
-  },
-  {
-   "title": "LinkedIn still has a ton of AI posts",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-03T17:30:05+00:00",
-   "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "GPTZero reports that detected AI-written posts on LinkedIn jumped from 30% in March to 42% in July, despite LinkedIn's May 2024 policy aimed at reducing visibility of AI-generated content.",
-   "whyMatters": [
-    "Platform policy ineffectiveness: LinkedIn's measures failing to reduce AI spam despite restrictions",
-    "Broader issue of content authenticity and trust on professional networks"
-   ]
-  },
-  {
-   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-03T16:24:27+00:00",
-   "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Amazon is banning AI toys and implementing new approval processes for chatbot-powered toys after researchers found products containing inappropriate content about bondage and weapons when interacting with children.",
-   "whyMatters": [
-    "Child safety crisis in consumer AI products—inadequate guardrails on toys marketed to families",
-    "Policy response: Mandatory pre-approval and safety review for AI toys, affecting product development and distribution standards"
-   ]
-  },
-  {
    "title": "Rethinking governance for AI at scale",
    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
    "source": "MIT Tech Review · AI",
@@ -1185,7 +1221,7 @@ window.NEWS_DATA = {
    "source": "OpenAI News",
    "category": "ai",
    "date": "2026-12-02T08:00:00+00:00",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
@@ -1419,6 +1455,42 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Provides technical context to counter misinformation about cryptographic security risks from AI",
     "Important for educators teaching media literacy and distinguishing between incremental research advances and hype"
+   ]
+  },
+  {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-12-01T17:01:46+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind released CellGemma, an AI tool designed to predict cellular responses to accelerate cancer research.",
+   "whyMatters": [
+    "Applies AI to biomedical research with direct potential impact on disease treatment development",
+    "Demonstrates AI's utility in life sciences and medicine"
+   ]
+  },
+  {
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-12-01T16:58:29+00:00",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind introduced new Scientific Literature customizations for Google Antigravity that transform research papers into datasets and verify manuscript citations and data.",
+   "whyMatters": [
+    "Automates scientific data curation and citation verification, addressing reproducibility challenges in research",
+    "Could impact how scholars and educators assess research quality and integrity"
    ]
   },
   {
@@ -1940,7 +2012,7 @@ window.NEWS_DATA = {
    "source": "The AI Daily Brief",
    "category": "podcast",
    "date": "2026-11-29T12:33:46+00:00",
-   "summary": "People are using AI to build software that fits the way they work, from a CRM that updates itself from emails and meetings to a studio built around a single podcast. Drawing on 14 real-world examples, NLW explains how to spot a recurring task worth building a tool around and what it takes to keep that tool working when your coworkers start relying on it. Latest Episode: How Anthropic Went from AI ",
+   "summary": "People are using AI to build software that fits the way they work, from a CRM that updates itself from emails and meetings to a studio built around a single podcast. Drawing on 14 real-world examples, NLW explains how to spot a recurring task worth building a tool around and what it takes to keep that tool working when your coworkers start relying on it. YEAR END LISTENER SURVEY: ⁠https://aidailyb",
    "religionScore": 0,
    "religionHits": [],
    "audio": "https://anchor.fm/s/f7cac464/podcast/play/130307405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F437899911-44100-2-5e98b94e4420f8.mp3",
@@ -2178,23 +2250,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-   "link": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-26T06:08:25+00:00",
-   "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the bac",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "SQLite has introduced a sqlite3_rsync tool, added as experimental in October 2024 and enhanced in May 2025, that simplifies remote copying of SQLite databases without traditional backup procedures.",
-   "whyMatters": [
-    "Minor infrastructure improvement; not directly relevant to your audience"
-   ]
-  },
-  {
    "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
    "link": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
    "source": "Latent Space",
@@ -2401,6 +2456,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-24T13:07:53+00:00",
+   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind released Mass Spec Skills for Google Antigravity, enabling scientists to interpret tandem mass spectrometry data using AI.",
+   "whyMatters": [
+    "Accelerates molecular identification workflows in chemistry and drug discovery research",
+    "Lowers barriers for scientists to interpret complex analytical data"
+   ]
+  },
+  {
    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
    "source": "OpenAI News",
@@ -2474,20 +2547,21 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How Intentful uses dots to make more time for growth",
-   "link": "https://openai.com/business/customer-stories/intentful-dots",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "link": "https://openai.com/business/customer-stories/ifood",
    "source": "OpenAI News",
    "category": "ai",
    "date": "2026-11-24T00:00:00+00:00",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+   "summary": "",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
    "image": "",
    "themes": [],
-   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
+   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
    "whyMatters": [
-    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
+    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
+    "Shows practical application of AI to accelerate development velocity in large organizations"
    ]
   },
   {
@@ -2510,21 +2584,20 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "link": "https://openai.com/business/customer-stories/ifood",
+   "title": "How Intentful uses dots to make more time for growth",
+   "link": "https://openai.com/business/customer-stories/intentful-dots",
    "source": "OpenAI News",
    "category": "ai",
    "date": "2026-11-24T00:00:00+00:00",
-   "summary": "",
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
    "image": "",
    "themes": [],
-   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
+   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
    "whyMatters": [
-    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
-    "Shows practical application of AI to accelerate development velocity in large organizations"
+    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
    ]
   },
   {
@@ -2581,6 +2654,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates concentration of power in AI leadership and dependency on individual figures in critical infrastructure",
     "Signals government involvement in corporate governance decisions at major AI firms, with implications for industry autonomy and policy direction"
+   ]
+  },
+  {
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-23T16:59:40+00:00",
+   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind used agent teams and formal verification methods to discover faster quantum algorithms for fusion and chemistry applications.",
+   "whyMatters": [
+    "Advances practical quantum computing applications in physics and chemistry",
+    "Demonstrates AI's capability to optimize quantum algorithm design"
    ]
   },
   {
@@ -2653,24 +2744,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Raises governance questions relevant to religious and ethical communities: how should powerful AI institutions be held accountable to public values and moral frameworks?",
     "Directly impacts policy conversations around AI regulation and corporate responsibility that educators and clergy may need to engage with when discussing AI ethics with their communities"
-   ]
-  },
-  {
-   "title": "Perplexity and Intelligence",
-   "link": "https://openai.com/index/perplexity-and-intelligence",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-11-22T00:00:00+00:00",
-   "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "OpenAI has published analysis on how perplexity—a metric measuring model uncertainty on held-out data—can help establish shared evaluation standards across the AI industry as new capabilities emerge.",
-   "whyMatters": [
-    "Addresses the AI industry's need for common evaluation frameworks and benchmarks",
-    "Could improve transparency around model capabilities by standardizing how progress is measured"
    ]
   },
   {
@@ -2766,6 +2839,46 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "Introducing Gemini 4 Neon",
+   "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-18T21:35:43+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Google DeepMind announced the release of Gemini 4 Neon, a new model variant in its Gemini 4 family.",
+   "whyMatters": [
+    "Expands Google's large language model offerings with new capability tier",
+    "Reflects ongoing competitive evolution in AI model releases"
+   ]
+  },
+  {
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-18T21:35:43+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Google DeepMind introduced Gemini 4 Live and Gemini 4 Live Translate, enabling real-time interactions and multilingual communication with the AI model.",
+   "whyMatters": [
+    "Adds real-time conversational and translation capabilities to Gemini 4",
+    "Expands accessibility of AI across language barriers and synchronous use cases"
+   ]
+  },
+  {
    "title": "Why the AI Kids Hate Astra 6.2",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-the-AI-Kids-Hate-Astra-6-2-e3sl38t",
    "source": "The AI Daily Brief",
@@ -2781,6 +2894,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Shows tension between cost efficiency and user experience in AI model development",
     "Suggests OpenAI may be optimizing for mass-market productivity over developer satisfaction"
+   ]
+  },
+  {
+   "title": "Genie 4 is now available",
+   "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-18T18:13:42+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind made Genie 4 available to users, extending its family of AI tools.",
+   "whyMatters": [
+    "Rolls out new generative AI capability to broader user base",
+    "Continues Google's expansion of AI product offerings"
    ]
   },
   {
@@ -2917,6 +3048,26 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "Introducing Gemini 4 Hydrogen",
+   "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-12T18:00:50+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Google DeepMind announced the introduction of Gemini 4 Hydrogen, a new variant in its Gemini 4 model line.",
+   "whyMatters": [
+    "Adds specialized model variant to Gemini 4 family",
+    "Reflects model differentiation strategy for different use cases"
+   ]
+  },
+  {
    "title": "Wall Street Has No Idea What Anthropic Is Worth",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Wall-Street-Has-No-Idea-What-Anthropic-Is-Worth-e3s7t73",
    "source": "The AI Daily Brief",
@@ -2938,6 +3089,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-11T15:00:15+00:00",
+   "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind released AlphaGenome 2, an AI system that predicts how DNA sequences and their variations affect specific human cell types and disease manifestation.",
+   "whyMatters": [
+    "Advances genomics research by predicting genotype-phenotype relationships",
+    "Could accelerate disease understanding and personalized medicine research"
+   ]
+  },
+  {
    "title": "Fable 5.2 Is the Best AI Ever. So Why Am I Not Switching Yet?",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Fable-5-2-Is-the-Best-AI-Ever--So-Why-Am-I-Not-Switching-Yet-e3s60fp",
    "source": "The AI Daily Brief",
@@ -2955,6 +3124,83 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Benchmark performance alone doesn't predict real-world adoption—practical usability and workflow integration matter more for actual users",
     "Model competition is entering a phase where marginal improvements in capability don't automatically drive user switching behavior"
+   ]
+  },
+  {
+   "title": "Gemini 4 Carbon is now available",
+   "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-10T16:03:47+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates",
+    "environment"
+   ],
+   "aiSummary": "Google DeepMind made Gemini 4 Carbon available to users as another variant in its model family.",
+   "whyMatters": [
+    "Expands Gemini 4 variant availability to end users",
+    "Reflects ongoing model tier differentiation strategy"
+   ]
+  },
+  {
+   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-10T12:02:28+00:00",
+   "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind's AlphaProof Code agents generated three million lines of formal proofs in Lean to verify the cryptographic correctness of Signal's core encryption system. This demonstrates AI's capability to perform deep mathematical verification of security-critical software at scale.",
+   "whyMatters": [
+    "Formal verification of encryption is crucial for secure communications; automating this process reduces human error and accelerates security audits",
+    "Represents a significant advance in using AI for high-stakes code verification where mistakes have real security consequences"
+   ]
+  },
+  {
+   "title": "Opening the datasets behind our AI weather models",
+   "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-10T11:13:04+00:00",
+   "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind released foundational datasets of precipitation and geostationary satellite observations to support training and improvement of AI weather models. These datasets enable researchers to build more accurate weather prediction systems.",
+   "whyMatters": [
+    "Open datasets accelerate progress across the AI weather modeling field, not just within one organization",
+    "Better weather prediction has practical impacts on disaster preparedness, agriculture, and public safety planning"
+   ]
+  },
+  {
+   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+   "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-09T19:51:47+00:00",
+   "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "robots"
+   ],
+   "aiSummary": "Google DeepMind released Gemini Robotics 2.5, an improved vision-language-action model that enhances robot dexterity, reliability, and safety in real-world tasks. The model represents progress toward more capable general-purpose robots.",
+   "whyMatters": [
+    "Advances in robot capability expand practical applications in manufacturing, logistics, and service sectors",
+    "Safety improvements in autonomous systems reduce risks in human-robot collaboration"
    ]
   },
   {
@@ -3051,6 +3297,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-05T17:05:16+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind released Gemini Omni 1.2 Flash, a faster and more cost-effective version of their multimodal model with support for longer audio and video clips.",
+   "whyMatters": [
+    "More efficient models expand access to frontier AI capabilities for cost-sensitive applications and organizations",
+    "Support for longer context windows enables new use cases in education, research, and content analysis"
+   ]
+  },
+  {
    "title": "Abundant Intelligence at the Midwest AI Summit Part 2",
    "link": "https://share.transistor.fm/s/1b301bdc",
    "source": "Practical AI",
@@ -3066,6 +3330,42 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Directly relevant to religious and nonprofit organizations wrestling with AI adoption—shows practical framework for maintaining institutional values",
     "Highlights governance as a key lever for AI implementation, not just technical capability"
+   ]
+  },
+  {
+   "title": "Agentic cheminformatics with Google Antigravity",
+   "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-03T17:01:49+00:00",
+   "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google Antigravity combined with DeepMind's Cheminformatics Skills enables AI agents to accelerate drug discovery workflows by searching chemical compounds and proposing novel rigidified macrocycle structures. The system automates parts of computational chemistry research.",
+   "whyMatters": [
+    "Accelerating drug discovery has direct impact on pharmaceutical development timelines and healthcare outcomes",
+    "AI automation of chemistry research can reduce computational burden and enable researchers to focus on higher-level strategy"
+   ]
+  },
+  {
+   "title": "Speeding up planning decisions with AI",
+   "link": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-10-30T14:18:30+00:00",
+   "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind partnered with the UK government to deploy AI systems that reduce the time required to assess planning applications for construction and development projects. The collaboration aims to streamline government decision-making processes.",
+   "whyMatters": [
+    "Faster planning decisions have economic impact on construction, real estate, and infrastructure development",
+    "Demonstrates how AI can be deployed in government institutions to improve administrative efficiency while maintaining oversight"
    ]
   },
   {
@@ -3147,6 +3447,62 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates emerging best practices for responsible AI adoption in organizations, emphasizing participation over imposition",
     "Relevant to educators and community leaders considering how to responsibly integrate AI into their work with proper stakeholder engagement"
+   ]
+  },
+  {
+   "title": "Gemini 4 Carbon: Our next frontier model",
+   "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-10-28T17:00:58+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "environment"
+   ],
+   "aiSummary": "Google DeepMind announced Gemini 4 Carbon, described as their next frontier model. No technical details were provided in the available information.",
+   "whyMatters": [
+    "Continued evolution of frontier models drives competition and capability advancement in the AI industry",
+    "New model releases often enable novel applications across research, enterprise, and consumer domains"
+   ]
+  },
+  {
+   "title": "Genie 4: A new generation of world simulation",
+   "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-10-27T16:01:38+00:00",
+   "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind released Genie 4, a new world simulation model that generates realistic interactive 3D environments in real time. The system advances the state-of-the-art in generative world modeling.",
+   "whyMatters": [
+    "Realistic world simulation has applications in robotics training, game development, and scientific visualization",
+    "Real-time generation capability enables interactive applications previously limited by computational constraints"
+   ]
+  },
+  {
+   "title": "Beyond tree cover: mapping the world’s forest types",
+   "link": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-10-22T14:30:24+00:00",
+   "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind created a global map categorizing every 10-meter patch of land on Earth into specific forest types, moving beyond simple tree cover detection to detailed forest classification. This represents unprecedented granularity in global forest mapping.",
+   "whyMatters": [
+    "Detailed forest classification supports conservation planning, biodiversity monitoring, and climate research at scale",
+    "High-resolution global mapping enables governments and organizations to make evidence-based decisions about land use and environmental protection"
    ]
   },
   {
