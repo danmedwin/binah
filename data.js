@@ -1,39 +1,33 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-06T14:15:34.412393+00:00",
+ "generatedAt": "2026-12-06T23:07:08.531754+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-06T14:15:39.950398+00:00",
+  "generatedAt": "2026-12-06T23:07:21.901734+00:00",
   "bullets": [
    {
-    "text": "OpenAI and Anthropic discovered mathematical weaknesses in internet cryptography while testing unreleased models; they disclosed findings to the US government, though encryption remains secure despite industry speculation.",
+    "text": "Streaming platforms are removing AI-generated music en masse: YouTube demonetizing AI tracks, Tidal delisting 29 million songs, and implementing detection for voice cloning to protect human artists.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-     "https://openai.com/index/joint-statement-recent-advances-cryptography"
-    ]
-   },
-   {
-    "text": "Cognition's Devin AI coding agent reached a $78 billion valuation amid investor enthusiasm for AI-powered bot companies and agent-based AI services.",
-    "links": [
-     "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
-    ]
-   },
-   {
-    "text": "Tidal removed 29 million AI-generated songs and banned future AI uploads to protect human artists and preserve streaming quality amid broader industry concerns about synthetic content.",
-    "links": [
+     "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
      "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
     ]
    },
    {
-    "text": "AI video tools now blend real footage with synthetic camera angles, making hybrid videos harder to distinguish from authentic content and raising authenticity verification challenges.",
+    "text": "OpenAI and Anthropic disclosed mathematical weaknesses in widely-used cryptographic systems to U.S. government; encryption remains secure but companies are accelerating migration to post-quantum standards.",
     "links": [
-     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "https://openai.com/index/joint-statement-recent-advances-cryptography"
     ]
    },
    {
-    "text": "Nobel laureates at a Vatican summit called for international AI regulations, warning that artificial intelligence could lower barriers to waging war and amplify global security risks.",
+    "text": "Apple is exploring a dedicated marketplace for AI agents as part of efforts to make Siri more agentic and integrate third-party services.",
     "links": [
-     "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/"
+     "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    ]
+   },
+   {
+    "text": "AI video generation now blends real footage with synthetic camera angles and perspectives, making fabricated content harder to distinguish from authentic video.",
+    "links": [
+     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     ]
    }
   ]
@@ -80,6 +74,98 @@ window.NEWS_DATA = {
  },
  "items": [
   {
+   "title": "The Case for AI Systems Engineering",
+   "link": "https://latent.space/p/aisys/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-06T21:52:58+00:00",
+   "summary": "A systems thinking approach to AI Engineering",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Latent Space publishes an article advocating for systems thinking approaches in AI engineering, moving beyond isolated model work to consider broader system design and integration.",
+   "whyMatters": [
+    "Reflects growing maturity in AI industry thinking—moving from model-centric to production-system concerns",
+    "Relevant to practitioners building real AI applications who need frameworks for thinking about reliability, scalability, and integration challenges"
+   ]
+  },
+  {
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-06T21:40:29+00:00",
+   "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more ",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison demonstrates Datasette Apps, a feature allowing developers to build custom HTML and JavaScript interfaces that can query databases through Datasette with sandboxed access, using iNaturalist data as an example.",
+   "whyMatters": [
+    "Lowers barrier for creating data-driven dashboards and tools without full application infrastructure",
+    "Useful for educators and researchers who want to build interactive data exploration tools quickly"
+   ]
+  },
+  {
+   "title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-06T19:11:59+00:00",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Apple is reportedly exploring creating a dedicated App Store section or marketplace specifically for AI agent applications as part of its broader effort to make Siri more agentic and integrate third-party services.",
+   "whyMatters": [
+    "Signals major platform shift: treating AI agents as a distinct app category alongside traditional software",
+    "Will shape how AI tools reach users and compete, with significant implications for AI developer business models"
+   ]
+  },
+  {
+   "title": "YouTube is demonetizing AI music",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-06T16:21:15+00:00",
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "YouTube is removing monetization from AI-generated music and launching detection tools to identify instances where AI has imitated specific artists' voices, following similar moves by Tidal and Deezer.",
+   "whyMatters": [
+    "Protects human musicians' economic interests and voice rights in an era of synthetic media",
+    "Establishes precedent for platform policies on synthetic content; affects AI music startups and raises questions about AI training on copyrighted material"
+   ]
+  },
+  {
+   "title": "15 Ways to Do More With AI Right Now",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-Ways-to-Do-More-With-AI-Right-Now-e3tlprq",
+   "source": "The AI Daily Brief",
+   "category": "podcast",
+   "date": "2026-12-06T14:23:06+00:00",
+   "summary": "A task you gave up on two model releases ago might be worth another shot today. NLW shares 15 ways to get more out of AI at work, from checking what your agent actually knows about your projects to turning a year-end report into an interactive website. He also shares what it takes to turn a How We Got Here transcript into a 6,000-word companion essay he’s willing to publish. YEAR END LISTENER SURV",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/130786618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F438557751-44100-2-b977877432cd28.mp3",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "An advice piece suggesting that tasks previously considered infeasible with older AI models may now be viable with current capabilities, covering 15 practical applications from agent systems to document processing to interactive content generation.",
+   "whyMatters": [
+    "Reminder that AI capabilities improve rapidly—practitioners should continuously reassess what's possible",
+    "Addresses the practical gap between AI capability headlines and actual workflow integration"
+   ]
+  },
+  {
    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
    "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
    "source": "Wired · AI",
@@ -98,30 +184,30 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
-   "link": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
    "source": "Latent Space",
    "category": "podcast",
    "date": "2026-12-06T05:37:01+00:00",
-   "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+   "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
    "religionScore": 0,
    "religionHits": [],
    "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
    "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/a0f14566-21a5-4cb4-9c1e-7103f775e802/cover.jpg?t=1796535913",
    "themes": [],
-   "aiSummary": "Latent Space published a curated list of the top 100 AI research papers from 2026, selected by five experts, with particular emphasis on recursive language models. The list is indexed and accessible through their 2026 Paper Index.",
+   "aiSummary": "Latent Space reports on noteworthy papers from NeurIPS 2026 research trends, highlighting work on recursive agents, self-distillation techniques, and inference optimization methods.",
    "whyMatters": [
-    "Provides a practical guide for researchers and practitioners to focus on high-impact AI developments rather than navigating the full conference output",
-    "Recursive language models emerged as a priority research direction, potentially indicating significant progress in reasoning or long-context capabilities"
+    "Tracks cutting-edge research directions shaping near-term AI development",
+    "Self-distillation and inference efficiency are core to making AI systems practical and deployable at scale"
    ]
   },
   {
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
    "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
    "source": "Simon Willison",
    "category": "ai",
    "date": "2026-12-05T23:57:34+00:00",
-   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
+   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
@@ -518,27 +604,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-04T17:44:43+00:00",
-   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "ethics",
-    "environment"
-   ],
-   "aiSummary": "A complaint has been filed with the UN Human Rights Council alleging that OpenAI is failing to prevent human rights harms caused by the climate and environmental impacts of its energy-intensive data centers.",
-   "whyMatters": [
-    "Environmental justice concern: AI infrastructure's carbon footprint and broader ecological impact on communities",
-    "Policy escalation to international human rights bodies over corporate AI practices"
-   ]
-  },
-  {
    "title": "DoorDash systems were hacked using ‘automated AI tools’",
    "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
    "source": "The Verge · AI",
@@ -779,26 +844,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-03T21:08:06+00:00",
-   "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Google is releasing Pillowfort, an experimental game-making tool powered by Gemini 4 that enables co-creation with AI for building, iterating, and publishing 2D and 3D games, with studios like Ustwo already involved.",
-   "whyMatters": [
-    "Creative tools expanding AI's role in game development and collaborative design",
-    "Relevant to educators exploring how AI can facilitate creative expression and learning in interactive media"
-   ]
-  },
-  {
    "title": "Why OpenAI and Anthropic Must Release Their Secret Models",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-OpenAI-and-Anthropic-Must-Release-Their-Secret-Models-e3tgsvg",
    "source": "The AI Daily Brief",
@@ -854,6 +899,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+   "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-03T14:00:00+00:00",
+   "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "An AI breakup service called Gentlr claiming to offer 'zero rupture' breakups using AI replicas of users is actually a marketing stunt for a horror film, though the technology concept it describes already exists in various forms today. The article notes the dystopian scenario is closer to reality than satire.",
+   "whyMatters": [
+    "Illustrates gap between hype and substance in AI marketing, useful context for discerning real capabilities from promotional language",
+    "Touches on ethics of AI in intimate human relationships—a concern for educators and clergy counseling communities on technology's role in relationships"
+   ]
+  },
+  {
    "title": "Rethinking governance for AI at scale",
    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
    "source": "MIT Tech Review · AI",
@@ -887,24 +950,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Provides concrete framework for decision-makers: human-in-the-loop should be driven by whether humans add value, not reflexive caution",
     "Relevant to educators and institutional leaders deciding how much authority to grant AI systems in their environments"
-   ]
-  },
-  {
-   "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-   "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-03T14:00:00+00:00",
-   "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "An AI breakup service called Gentlr claiming to offer 'zero rupture' breakups using AI replicas of users is actually a marketing stunt for a horror film, though the technology concept it describes already exists in various forms today. The article notes the dystopian scenario is closer to reality than satire.",
-   "whyMatters": [
-    "Illustrates gap between hype and substance in AI marketing, useful context for discerning real capabilities from promotional language",
-    "Touches on ethics of AI in intimate human relationships—a concern for educators and clergy counseling communities on technology's role in relationships"
    ]
   },
   {
@@ -2109,26 +2154,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "datasette-charts 0.4a0",
-   "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-27T23:57:17+00:00",
-   "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart p",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/datasette-charts-gallery.webp",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Simon Willison released datasette-charts 0.4a0, a plugin update that improves the plugin hook system for defining new chart types. The update addresses friction points discovered when Claude Opus built an experimental plugin to test the hook.",
-   "whyMatters": [
-    "Improves developer experience for extending datasette functionality with custom visualization types",
-    "Demonstrates practical use of AI assistance in identifying and fixing API design problems in open-source tools"
-   ]
-  },
-  {
    "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
    "link": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
    "source": "Latent Space",
@@ -2479,24 +2504,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Shows AI accessibility enabling citizen science and enabling non-specialists to conduct scientific analysis",
     "Demonstrates practical value of AI tools for researchers and educators working with large datasets"
-   ]
-  },
-  {
-   "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
-   "link": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-11-24T04:14:16+00:00",
-   "summary": "November 23, 2026 — Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Nvidia reinstated Jensen Huang as CEO, and OpenAI published its internal loss curves and proposed a shared training limit framework, with Microsoft joining the effort. These moves signal significant developments in AI leadership and industry cooperation on training standards.",
-   "whyMatters": [
-    "Huang's reinstatement marks a major leadership shift at a critical AI hardware company",
-    "OpenAI's transparency on training data could influence industry norms around model development and resource sharing"
    ]
   },
   {
@@ -2981,25 +2988,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Marks a significant capability expansion in AI agents—moving from text/code to video production, lowering the barrier to professional video creation",
     "Could reshape workflows in education and corporate communication where video content creation has traditionally required specialized skills"
-   ]
-  },
-  {
-   "title": "Companies Are Spending 5x More on AI Now",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Companies-Are-Spending-5x-More-on-AI-Now-e3rteiq",
-   "source": "The AI Daily Brief",
-   "category": "podcast",
-   "date": "2026-11-07T00:24:27+00:00",
-   "summary": "Companies are spending nearly five times more on AI than last year, and agents are driving the surge. NLW breaks down Menlo Ventures’ latest enterprise AI report, exploring why spending is blowing past budgets, how Anthropic and OpenAI are capturing the market, and what the shift from seats to tokens means for businesses. In the headlines: a massive market selloff, uncertainty around Anthropic’s I",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/128940058/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F436080818-44100-2-1aad56ffe7cd3.mp3",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "themes": [],
-   "aiSummary": "Enterprise companies are increasing AI spending roughly fivefold compared to the prior year, with agentic AI systems driving much of the growth. The spending surge reflects a market shift from per-seat pricing models to token-based consumption, with OpenAI and Anthropic capturing significant share.",
-   "whyMatters": [
-    "Enterprise AI adoption is accelerating rapidly, signaling genuine commercial demand beyond hype",
-    "The token-based pricing model represents a structural change in how AI becomes embedded in business operations",
-    "Budget overruns suggest companies are discovering use cases faster than they can plan for them"
    ]
   },
   {
