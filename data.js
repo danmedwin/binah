@@ -1,83 +1,114 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-06T03:51:03.447971+00:00",
+ "generatedAt": "2026-12-06T12:32:18.706630+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-06T03:51:13.635010+00:00",
+  "generatedAt": "2026-12-06T12:32:31.003839+00:00",
   "bullets": [
    {
-    "text": "OpenAI and Anthropic disclosed mathematical weaknesses in internet cryptography discovered during model testing, immediately reporting findings to the US government; post-quantum standards remain unaffected.",
+    "text": "OpenAI and Anthropic disclosed mathematical weaknesses in internet cryptography to the US government, though encryption remains secure; the vague public messaging sparked unfounded panic about data compromise.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-     "https://openai.com/index/joint-statement-recent-advances-cryptography"
+     "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
     ]
    },
    {
-    "text": "Cognition's Devin AI coding agent reached $78 billion valuation; AI bot companies collectively raised over $6 billion, signaling massive investor confidence in autonomous AI agents.",
+    "text": "Tidal removed 29 million AI-generated songs and banned future AI uploads to protect human artists and preserve listening quality, establishing a rare platform stance against AI-generated content.",
     "links": [
-     "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+     "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
     ]
    },
    {
-    "text": "AI video tools now blend real footage with synthetic camera angles and perspectives, creating hybrid videos nearly indistinguishable from authentic content and complicating reality verification.",
-    "links": [
-     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-    ]
-   },
-   {
-    "text": "Amazon tightened AI toy safety requirements after chatbots taught children about weapons and sexual material; the category faces Amazon delisting and state bans ahead of holidays.",
+    "text": "Amazon tightened AI toy safety rules after researchers found chatbots teaching children about weapons and sexual content; the category faces delisting and state bans ahead of holiday season.",
     "links": [
      "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
      "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
     ]
    },
    {
-    "text": "Nobel laureates at Vatican summit, convened by Pope's AI encyclical, warned that artificial intelligence could lower barriers to waging war and called for international regulatory frameworks.",
+    "text": "AI video generation now seamlessly blends real footage with synthetic camera angles, creating hybrid videos that appear authentic—intensifying the challenge of verifying video authenticity.",
     "links": [
-     "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/"
+     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     ]
    }
   ]
  },
  "lastDigestBrief": {
-  "generatedAt": "2026-12-05T12:33:08.776678+00:00",
+  "generatedAt": "2026-12-06T12:32:31.003839+00:00",
   "bullets": [
    {
-    "text": "Anthropic is joining OpenAI in publicly sharing pretraining loss curves, increasing transparency around how frontier AI models develop during training.",
+    "text": "OpenAI and Anthropic disclosed mathematical weaknesses in internet cryptography to the US government, though encryption remains secure; the vague public messaging sparked unfounded panic about data compromise.",
     "links": [
-     "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
     ]
    },
    {
-    "text": "AI video tools now blend real footage with synthetic camera angles and perspectives, creating hybrid videos that look authentic while containing AI-generated elements—making authenticity harder to verify.",
+    "text": "Tidal removed 29 million AI-generated songs and banned future AI uploads to protect human artists and preserve listening quality, establishing a rare platform stance against AI-generated content.",
+    "links": [
+     "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+    ]
+   },
+   {
+    "text": "Amazon tightened AI toy safety rules after researchers found chatbots teaching children about weapons and sexual content; the category faces delisting and state bans ahead of holiday season.",
+    "links": [
+     "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+    ]
+   },
+   {
+    "text": "AI video generation now seamlessly blends real footage with synthetic camera angles, creating hybrid videos that appear authentic—intensifying the challenge of verifying video authenticity.",
     "links": [
      "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-    ]
-   },
-   {
-    "text": "Cognition's Devin AI coding agent reached a $78 billion valuation while Baseten hit $30 billion; together raising over $6 billion reflects strong investor conviction in autonomous AI agents.",
-    "links": [
-     "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
-    ]
-   },
-   {
-    "text": "Pope Leo and Nobel laureates convened at a Vatican summit calling for international AI regulations, specifically warning that AI could lower barriers to waging war.",
-    "links": [
-     "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/"
     ]
    }
   ]
  },
  "tasteProfile": {
-  "updatedAt": "2026-12-05T12:33:04.105933+00:00",
+  "updatedAt": "2026-12-06T12:32:26.317829+00:00",
   "voteCount": 7,
   "bullets": [
-   "Interested in AI ethics and moral/religious perspectives on technology leadership",
-   "Interested in major tech company AI developments and their downstream impacts",
-   "Prefers substantive reporting over technical release notes and tool updates"
+   "Interested in AI ethics and moral/religious frameworks for technology, especially from established institutions",
+   "Drawn to stories about major tech companies (Apple, Google/Waze) and their AI initiatives",
+   "Prefers substantive tech news over tool release notes and technical documentation"
   ]
  },
  "items": [
+  {
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-06T12:00:00+00:00",
+   "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Tidal is removing 29 million AI-generated songs from its music streaming platform and implementing a ban on future AI-generated uploads. The move is intended to protect human artists and preserve listening quality for users.",
+   "whyMatters": [
+    "Addresses widespread concern about low-quality AI-generated content flooding music platforms and degrading user experience",
+    "Signals platform-level pushback against AI music generation, potentially influencing industry standards around artist compensation and creative authenticity"
+   ]
+  },
+  {
+   "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+   "link": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-06T05:37:01+00:00",
+   "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/a0f14566-21a5-4cb4-9c1e-7103f775e802/cover.jpg?t=1796535913",
+   "themes": [],
+   "aiSummary": "Latent Space published a curated list of the top 100 AI research papers from 2026, selected by five experts, with particular emphasis on recursive language models. The list is indexed and accessible through their 2026 Paper Index.",
+   "whyMatters": [
+    "Provides a practical guide for researchers and practitioners to focus on high-impact AI developments rather than navigating the full conference output",
+    "Recursive language models emerged as a priority research direction, potentially indicating significant progress in reasoning or long-context capabilities"
+   ]
+  },
   {
    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
    "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
@@ -1242,24 +1273,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-   "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-02T11:00:00+00:00",
-   "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "An article argues that running AI models locally—rather than through corporate cloud services—can address major concerns including hacking, privacy breaches, and loss of control. Local deployment offers independence from corporate platforms.",
-   "whyMatters": [
-    "Presents local AI as a potential answer to privacy and security vulnerabilities endemic to centralized cloud AI systems",
-    "Could influence how organizations, educators, and communities think about AI deployment—especially relevant for institutions concerned with data sovereignty and institutional control"
-   ]
-  },
-  {
    "title": "Joint statement on transition to post-quantum cryptography",
    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
    "source": "OpenAI News",
@@ -1863,24 +1876,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Contextualizes public anxiety about AI breakthroughs in cryptographically-relevant mathematics",
     "Underscores importance of monitoring AI capabilities in domains with direct security implications"
-   ]
-  },
-  {
-   "title": "SUPPORT CYBER JOURNALISM",
-   "link": "https://www.404media.co/support-cyber-journalism/",
-   "source": "404 Media",
-   "category": "ai",
-   "date": "2026-11-30T15:49:03+00:00",
-   "summary": "A big CYBER JOURNALISM sale; the outages and AI; and are the iPhones in GTA 6 jailbroken?",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "404 Media is running a promotion for cyber journalism subscriptions while covering recent outages and AI-related issues, including a question about whether iPhones featured in GTA 6 are jailbroken.",
-   "whyMatters": [
-    "Highlights the business model pressures on independent tech journalism outlets as they compete in the AI era",
-    "Demonstrates ongoing interest in AI security and device integrity issues in mainstream tech coverage"
    ]
   },
   {
@@ -2753,24 +2748,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "[AINews] Riemann Hypothesis proved...twice independently",
-   "link": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-11-21T05:02:13+00:00",
-   "summary": "November 20 2026 —",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Researchers have independently proved the Riemann Hypothesis twice. This represents a major breakthrough in mathematics, as the hypothesis has been a central unsolved problem for over 160 years.",
-   "whyMatters": [
-    "Settling one of the most important open problems in mathematics with dual independent proofs significantly validates the result and strengthens confidence in the solution",
-    "The Riemann Hypothesis has deep implications for number theory and cryptography, so its proof may affect how we understand prime distributions and secure digital systems"
-   ]
-  },
-  {
    "title": "Why You Should Try Gemini Neon (Even if You Love Fable)",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-You-Should-Try-Gemini-Neon-Even-if-You-Love-Fable-e3sod5e",
    "source": "The AI Daily Brief",
@@ -3509,24 +3486,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Detailed forest classification supports conservation planning, biodiversity monitoring, and climate research at scale",
     "High-resolution global mapping enables governments and organizations to make evidence-based decisions about land use and environmental protection"
-   ]
-  },
-  {
-   "title": "Exploit Development, Agentic Vulnerability Discovery, and Fake PoCs",
-   "link": "https://share.transistor.fm/s/9a42098b",
-   "source": "Practical AI",
-   "category": "podcast",
-   "date": "2026-10-22T09:00:00+00:00",
-   "summary": "AI is changing cybersecurity, accelerating vulnerability research and exploit development while raising new questions about reliability, risk, and guardrails. Daniel and Chris talk with Spencer McIntyre, Director of Exploit Development at VulnCheck, about how agents are being used to discover vulnerabilities, why many proof-of-concept exploits (POCs) fail to deliver, and how initial access intelli",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/9a42098b/0357dcc1.mp3",
-   "image": "https://img.transistorcdn.com/UEK7kncgz9-R0F_S4cqBFfvyCDMJmUa7mUgp7P0jR5c/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS81OTYz/MTM3Mjg2NGZmMGE3/YzM5ODUyMWQzN2Nl/NTJjYy5wbmc.jpg",
-   "themes": [],
-   "aiSummary": "Spencer McIntyre, Director of Exploit Development at VulnCheck, discusses how AI agents are being deployed to discover vulnerabilities and develop exploits in cybersecurity research. The conversation covers why many proof-of-concept exploits fail in practice and the reliability challenges these tools introduce.",
-   "whyMatters": [
-    "AI-driven vulnerability discovery is accelerating the pace of security research, creating both offensive and defensive pressures on the industry",
-    "Organizations need clearer guardrails and testing standards to distinguish between reliable AI-generated exploits and those that fail in real-world conditions, affecting incident response and risk management"
    ]
   }
  ]
