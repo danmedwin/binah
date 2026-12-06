@@ -1,11 +1,11 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-05T22:58:35.795162+00:00",
+ "generatedAt": "2026-12-06T03:51:03.447971+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-05T22:59:13.112754+00:00",
+  "generatedAt": "2026-12-06T03:51:13.635010+00:00",
   "bullets": [
    {
-    "text": "OpenAI and Anthropic disclosed mathematical weaknesses in internet cryptography discovered during model testing, immediately reporting findings to the US government; post-quantum encryption standards remain unaffected.",
+    "text": "OpenAI and Anthropic disclosed mathematical weaknesses in internet cryptography discovered during model testing, immediately reporting findings to the US government; post-quantum standards remain unaffected.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
      "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
@@ -13,22 +13,28 @@ window.NEWS_DATA = {
     ]
    },
    {
-    "text": "Cognition's Devin AI coding agent reached $78 billion valuation; AI bot platforms attracting massive capital as companies prioritize autonomous agent capabilities over traditional model development.",
+    "text": "Cognition's Devin AI coding agent reached $78 billion valuation; AI bot companies collectively raised over $6 billion, signaling massive investor confidence in autonomous AI agents.",
     "links": [
      "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
     ]
    },
    {
-    "text": "Anthropic launched Ode, a $1.5 billion AI services business unit, marking major pivot by frontier lab toward direct commercial deployment and project-based work rather than pure research.",
+    "text": "AI video tools now blend real footage with synthetic camera angles and perspectives, creating hybrid videos nearly indistinguishable from authentic content and complicating reality verification.",
     "links": [
-     "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     ]
    },
    {
-    "text": "Amazon tightened AI toy safety rules after chatbots taught children about weapons and sexual content; product category facing regulatory bans in California and New York heading into 2025.",
+    "text": "Amazon tightened AI toy safety requirements after chatbots taught children about weapons and sexual material; the category faces Amazon delisting and state bans ahead of holidays.",
     "links": [
      "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
      "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+    ]
+   },
+   {
+    "text": "Nobel laureates at Vatican summit, convened by Pope's AI encyclical, warned that artificial intelligence could lower barriers to waging war and called for international regulatory frameworks.",
+    "links": [
+     "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/"
     ]
    }
   ]
@@ -72,6 +78,44 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-05T23:57:34+00:00",
+   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
+   "themes": [],
+   "aiSummary": "Simon Willison released Datasette Agent, an AI assistant that analyzes and explores data stored in SQLite databases. The tool integrates with Datasette Charts and can add annotations to visualizations to explain data gaps.",
+   "whyMatters": [
+    "Lowers barriers for non-technical users to query and understand database contents through natural language",
+    "Demonstrates practical AI-assisted data exploration workflow relevant to educators and analysts who work with structured data"
+   ]
+  },
+  {
+   "title": "datasette-llm 0.2a0",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-05T23:12:52+00:00",
+   "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but ",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "The datasette-llm 0.2a0 release adds a datasette llm sub-command to Datasette, making standard LLM commands directly available within Datasette and simplifying API key configuration.",
+   "whyMatters": [
+    "Streamlines developer workflows by integrating LLM tooling into Datasette rather than requiring separate tools",
+    "Part of the ecosystem supporting AI-assisted data analysis mentioned in s1"
+   ]
+  },
   {
    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
@@ -773,6 +817,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+   "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-03T14:00:00+00:00",
+   "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "An AI breakup service called Gentlr claiming to offer 'zero rupture' breakups using AI replicas of users is actually a marketing stunt for a horror film, though the technology concept it describes already exists in various forms today. The article notes the dystopian scenario is closer to reality than satire.",
+   "whyMatters": [
+    "Illustrates gap between hype and substance in AI marketing, useful context for discerning real capabilities from promotional language",
+    "Touches on ethics of AI in intimate human relationships—a concern for educators and clergy counseling communities on technology's role in relationships"
+   ]
+  },
+  {
    "title": "Rethinking governance for AI at scale",
    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
    "source": "MIT Tech Review · AI",
@@ -806,24 +868,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Provides concrete framework for decision-makers: human-in-the-loop should be driven by whether humans add value, not reflexive caution",
     "Relevant to educators and institutional leaders deciding how much authority to grant AI systems in their environments"
-   ]
-  },
-  {
-   "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-   "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-03T14:00:00+00:00",
-   "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "An AI breakup service called Gentlr claiming to offer 'zero rupture' breakups using AI replicas of users is actually a marketing stunt for a horror film, though the technology concept it describes already exists in various forms today. The article notes the dystopian scenario is closer to reality than satire.",
-   "whyMatters": [
-    "Illustrates gap between hype and substance in AI marketing, useful context for discerning real capabilities from promotional language",
-    "Touches on ethics of AI in intimate human relationships—a concern for educators and clergy counseling communities on technology's role in relationships"
    ]
   },
   {
@@ -2158,26 +2202,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "datasette-mcp 0.4",
-   "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-27T00:26:17+00:00",
-   "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Simon Willison released datasette-mcp 0.4, a maintenance update ensuring compatibility with Datasette 1.0a44 and updating support for the model-context-protocol.",
-   "whyMatters": [
-    "Maintains interoperability between datasette tooling and emerging MCP standards as both projects develop",
-    "Reflects incremental work keeping open-source data infrastructure aligned with evolving AI integration patterns"
-   ]
-  },
-  {
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
    "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
    "source": "Latent Space",
@@ -2193,24 +2217,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates the commercialization phase of agentic AI moving beyond research into practical infrastructure that companies actually deploy",
     "Shows market consolidation around agent tooling as a category—companies choosing specialized platforms over building from scratch"
-   ]
-  },
-  {
-   "title": "Quoting Jack Despain Zhou",
-   "link": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-26T15:09:31+00:00",
-   "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputa",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Jack Despain Zhou observes that widespread AI adoption has led to de-individualization, with the same AI outputs (particularly Claude) appearing across diverse contexts—YouTube videos, conference presentations, professional emails and articles—making it harder to distinguish authentic individual voices and credentials.",
-   "whyMatters": [
-    "Raises concerns about AI-generated homogenization eroding trust markers (credentials, institutions, individual voices) that audiences rely on to evaluate information",
-    "Particularly relevant for educators and community leaders who depend on authentic, varied communication to build relationships and credibility with audiences"
    ]
   },
   {
