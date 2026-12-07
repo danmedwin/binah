@@ -1,78 +1,130 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-06T23:07:08.531754+00:00",
+ "generatedAt": "2026-12-07T14:07:45.031213+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-06T23:07:21.901734+00:00",
+  "generatedAt": "2026-12-07T14:07:59.571181+00:00",
   "bullets": [
    {
-    "text": "Streaming platforms are removing AI-generated music en masse: YouTube demonetizing AI tracks, Tidal delisting 29 million songs, and implementing detection for voice cloning to protect human artists.",
+    "text": "OpenAI's chief scientist warned of dangerous AI arms race dynamics and called for establishing development boundaries to prevent systems with unintended risks.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-     "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
     ]
    },
    {
-    "text": "OpenAI and Anthropic disclosed mathematical weaknesses in widely-used cryptographic systems to U.S. government; encryption remains secure but companies are accelerating migration to post-quantum standards.",
+    "text": "YouTube is demonetizing AI-generated music and deploying detection tools to identify AI imitations of artists' voices, joining Tidal and Deezer in platform-level protections.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "https://openai.com/index/joint-statement-recent-advances-cryptography"
+     "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
     ]
    },
    {
-    "text": "Apple is exploring a dedicated marketplace for AI agents as part of efforts to make Siri more agentic and integrate third-party services.",
+    "text": "Apple is reportedly exploring a dedicated AI agent marketplace within its App Store as part of efforts to make Siri more agentic.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     ]
    },
    {
-    "text": "AI video generation now blends real footage with synthetic camera angles and perspectives, making fabricated content harder to distinguish from authentic video.",
+    "text": "Hackers breached DoorDash using automated AI tools, exposing user addresses and contact information in a November incident.",
     "links": [
-     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+     "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
     ]
    }
   ]
  },
  "lastDigestBrief": {
-  "generatedAt": "2026-12-06T12:32:31.003839+00:00",
+  "generatedAt": "2026-12-07T14:07:59.571181+00:00",
   "bullets": [
    {
-    "text": "OpenAI and Anthropic disclosed mathematical weaknesses in internet cryptography to the US government, though encryption remains secure; the vague public messaging sparked unfounded panic about data compromise.",
+    "text": "OpenAI's chief scientist warned of dangerous AI arms race dynamics and called for establishing development boundaries to prevent systems with unintended risks.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
     ]
    },
    {
-    "text": "Tidal removed 29 million AI-generated songs and banned future AI uploads to protect human artists and preserve listening quality, establishing a rare platform stance against AI-generated content.",
+    "text": "YouTube is demonetizing AI-generated music and deploying detection tools to identify AI imitations of artists' voices, joining Tidal and Deezer in platform-level protections.",
     "links": [
-     "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+     "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
     ]
    },
    {
-    "text": "Amazon tightened AI toy safety rules after researchers found chatbots teaching children about weapons and sexual content; the category faces delisting and state bans ahead of holiday season.",
+    "text": "Apple is reportedly exploring a dedicated AI agent marketplace within its App Store as part of efforts to make Siri more agentic.",
     "links": [
-     "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-     "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+     "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     ]
    },
    {
-    "text": "AI video generation now seamlessly blends real footage with synthetic camera angles, creating hybrid videos that appear authentic—intensifying the challenge of verifying video authenticity.",
+    "text": "Hackers breached DoorDash using automated AI tools, exposing user addresses and contact information in a November incident.",
     "links": [
-     "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+     "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
     ]
    }
   ]
  },
  "tasteProfile": {
-  "updatedAt": "2026-12-06T12:32:26.317829+00:00",
+  "updatedAt": "2026-12-07T14:07:55.495204+00:00",
   "voteCount": 7,
   "bullets": [
-   "Interested in AI ethics and moral/religious frameworks for technology, especially from established institutions",
-   "Drawn to stories about major tech companies (Apple, Google/Waze) and their AI initiatives",
-   "Prefers substantive tech news over tool release notes and technical documentation"
+   "Interested in AI ethics and moral/religious perspectives on technology",
+   "Drawn to stories about major tech companies (Apple, Google) and their AI initiatives",
+   "Prefers substantive tech news over technical release notes and development tools"
   ]
  },
  "items": [
+  {
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-07T13:52:25+00:00",
+   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "robots"
+   ],
+   "aiSummary": "Oliver Cameron, CEO of Odyssey, discussed the company's work on world models that enable AI systems to control robots and mechanical devices in the real world during a podcast taping at AWS re:Invent. Cameron previously worked on self-driving cars before moving into robotics AI.",
+   "whyMatters": [
+    "Reflects growing practical applications of AI in embodied systems and robotics beyond software",
+    "Demonstrates transition of autonomous vehicle expertise into broader robotic control systems"
+   ]
+  },
+  {
+   "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source": "MIT Tech Review · AI",
+   "category": "ai",
+   "date": "2026-12-07T11:21:08+00:00",
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI's chief scientist Jakub Pachocki expressed concern about an AI arms race and the dangers of unchecked development, warning that competitive pressure could lead to systems with unintended risks. He emphasized the need to establish a stopping point in AI development to prevent worst-case scenarios.",
+   "whyMatters": [
+    "Reflects growing internal concern at a leading AI lab about how competitive dynamics and commercial pressure may override safety considerations",
+    "Raises questions about whether industry self-governance or policy intervention will be needed to manage AI development risks"
+   ]
+  },
+  {
+   "title": "LLM UI Smells & How to Avoid Them",
+   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-07T05:33:18+00:00",
+   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in m",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Developers have identified recognizable patterns in AI-generated user interface design—stylistic tells similar to those found in LLM text like overuse of parallel structures and particular phrasings. Taylor Finley documented these UI-specific artifacts to help designers recognize and avoid leaning too heavily on AI tools for interface work.",
+   "whyMatters": [
+    "Practical concern for product design quality: AI-generated UIs may carry aesthetically or functionally recognizable weaknesses that harm user experience",
+    "Highlights the broader challenge of maintaining human judgment and craft in design workflows even as AI tools become more capable"
+   ]
+  },
   {
    "title": "The Case for AI Systems Engineering",
    "link": "https://latent.space/p/aisys/",
@@ -294,26 +346,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-05T14:09:12+00:00",
-   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "robots"
-   ],
-   "aiSummary": "Oliver Cameron, CEO of Odyssey, discussed the company's work on world models that enable AI systems to control robots and mechanical devices in the real world during a podcast taping at AWS re:Invent. Cameron previously worked on self-driving cars before moving into robotics AI.",
-   "whyMatters": [
-    "Reflects growing practical applications of AI in embodied systems and robotics beyond software",
-    "Demonstrates transition of autonomous vehicle expertise into broader robotic control systems"
-   ]
-  },
-  {
    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
    "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
    "source": "Wired · AI",
@@ -440,24 +472,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Rumors of the encryption AI apocalypse keep coming",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-04T22:09:09+00:00",
-   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Tech companies and security researchers are issuing urgent warnings about quantum computing's threat to current encryption standards, claiming more advanced encryption is needed immediately to protect against future decryption of data.",
-   "whyMatters": [
-    "Existential security risk for the entire digital ecosystem—affects how AI systems, financial data, and personal information are protected",
-    "Relevant to long-term planning in education and institutional governance as encryption standards evolve"
-   ]
-  },
-  {
    "title": "What the NSA’s Warning About AI and Encryption Actually Means",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff",
    "source": "The AI Daily Brief",
@@ -473,6 +487,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates how even unconfirmed AI risks can drive real changes in industry security practices",
     "Highlights the gap between actual cryptographic vulnerability and the perceived threat landscape shaping corporate decisions"
+   ]
+  },
+  {
+   "title": "Welcome to the age of AI paranoia",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-04T21:47:34+00:00",
+   "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Despite increased AI adoption in Hollywood, studios are hesitant to disclose their use of machine-generated assets because audiences are resistant to AI-created entertainment. This secrecy is creating a culture of suspicion where people suspect AI use even where it doesn't exist.",
+   "whyMatters": [
+    "Reveals friction between industry adoption and public acceptance of AI in creative work, forcing studios into non-transparent practices",
+    "Points to a credibility problem: lack of disclosure undermines trust and can actually amplify public concern rather than reduce it"
    ]
   },
   {
@@ -1951,24 +1983,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "AI learns from us. How can we learn from AI?",
-   "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-   "source": "MIT Tech Review · AI",
-   "category": "ai",
-   "date": "2026-11-30T10:00:00+00:00",
-   "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "MIT Tech Review published an excerpt from Grace Huckins' upcoming book \"The Prediction Revolution: AI and the Future of Science,\" which explores how AI is fundamentally changing scientific research and raises questions about whether data alone is sufficient for discovery.",
-   "whyMatters": [
-    "Examines epistemological shift: how AI as a tool changes what counts as scientific knowledge and evidence",
-    "Relevant to educators and researchers thinking about how to teach and conduct science in an AI-augmented era"
-   ]
-  },
-  {
    "title": "Netomi unlocks the agentic web for the enterprise",
    "link": "https://openai.com/business/customer-stories/netomi-2026",
    "source": "OpenAI News",
@@ -2133,24 +2147,6 @@ window.NEWS_DATA = {
     "Coding data has become a valuable commodity in AI development, affecting which companies can compete in frontier model training and raising questions about data sourcing practices and sustainability",
     "Access to quality coding data influences AI capabilities in software development, with implications for how AI tools will be built and deployed in professional and educational settings",
     "The market dynamics around data acquisition could affect pricing and availability of AI coding assistants used by developers and in computer science education programs"
-   ]
-  },
-  {
-   "title": "datasette-charts 0.5a0",
-   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-28T02:50:55+00:00",
-   "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/cors-allow/2026/calendar-heatmap-demo.webp",
-   "themes": [],
-   "aiSummary": "Datasette Charts released version 0.5a0 with three new visualization types: calendar heatmaps, box plots, and active-over-time charts for representing temporal and variance data.",
-   "whyMatters": [
-    "Expands charting capabilities for data analysis and visualization, useful for researchers and analysts working with temporal datasets",
-    "Incremental tool development; no major strategic implications"
    ]
   },
   {
