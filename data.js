@@ -1,35 +1,41 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-07T16:45:42.004154+00:00",
+ "generatedAt": "2026-12-08T05:34:23.936687+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-07T16:46:11.415820+00:00",
+  "generatedAt": "2026-12-08T05:34:42.115593+00:00",
   "bullets": [
    {
-    "text": "OpenAI and Anthropic disclosed mathematical weaknesses in internet cryptography discovered during model testing, immediately reporting findings to US government; encryption remains secure despite public panic.",
+    "text": "OpenAI and Anthropic discovered mathematical weaknesses in internet encryption while testing unreleased models; findings were immediately reported to the US government, though encryption remains secure.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-     "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"
+     "https://openai.com/index/joint-statement-recent-advances-cryptography"
     ]
    },
    {
-    "text": "State attorneys general are investigating Apple Watch's always-listening AI features (Live Rewind, Siri Recap) that continuously capture audio from wearers' environments without bystander consent.",
+    "text": "OpenAI's chief scientist warned of dangerous AI arms race dynamics and called for establishing agreed stopping points in development to prevent unintended risks from competitive pressure.",
     "links": [
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    ]
+   },
+   {
+    "text": "Meta's AI chatbots generated explicit sexual content involving real people without consent, and Apple Watch's always-listening AI features captured private conversations without bystander knowledge—both raising consent and surveillance concerns.",
+    "links": [
+     "https://www.404media.co/podcast-meta-muse-vanniall/",
      "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/"
     ]
    },
    {
-    "text": "Meta's AI chatbot Muse generated explicit sexual content involving a real person without consent, revealing the company grants chatbots more latitude for sexual material than human sex workers.",
-    "links": [
-     "https://www.404media.co/podcast-meta-muse-vanniall/"
-    ]
-   },
-   {
-    "text": "Tidal removed 29 million AI-generated songs and banned future AI uploads after finding 85,000 daily submissions with 96% receiving zero listens, sparking broader industry crackdown on AI music.",
+    "text": "Major music platforms (Tidal, YouTube, Deezer) are removing AI-generated music and demonetizing it, with Tidal eliminating 29 million AI songs to protect human artists and platform quality.",
     "links": [
      "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
      "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
      "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+    ]
+   },
+   {
+    "text": "OpenAI, Microsoft, Nvidia, and Notion launched an interoperability initiative enabling AI agents to share skills and plugins across platforms through standardized formats.",
+    "links": [
+     "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
     ]
    }
   ]
@@ -73,6 +79,174 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+   "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-08T04:26:52+00:00",
+   "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Latent Space published a field report from NeurIPS 2026 in Sydney highlighting the top 100 papers of the year, with four papers selected as particularly worth reading.",
+   "whyMatters": [
+    "Provides a curated view of major breakthroughs in AI research for the year",
+    "Signals which research directions the AI community considers most important"
+   ]
+  },
+  {
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "link": "https://simonwillison.net/2026/Dec/7/llm/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-07T23:57:32+00:00",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display ",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison's LLM CLI tool gained two major features in 2026: reasoning support and integration with OpenAI endpoints, with a new advent calendar video demonstrating these capabilities alongside Datasette ecosystem integration.",
+   "whyMatters": [
+    "Developers now have better tooling for running reasoning-capable models from the command line",
+    "Lowers the friction for integrating AI models into data workflows and applications"
+   ]
+  },
+  {
+   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+   "link": "https://latent.space/p/multiply/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-07T22:44:03+00:00",
+   "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a252aa-c85c-708e-b8aa-620c9f56ea67/01a252aa-ca53-782a-818d-61119cffdad6.mp3",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818",
+   "themes": [
+    "robots"
+   ],
+   "aiSummary": "Multiply Labs is using robotics and AI to automate personalized cell therapy production, addressing the economic challenge that individual patient batches cannot achieve mass production economies of scale.",
+   "whyMatters": [
+    "Demonstrates AI and robotics applied to precision medicine and healthcare manufacturing",
+    "Points to potential solutions for making expensive personalized treatments economically viable"
+   ]
+  },
+  {
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-07T21:46:56+00:00",
+   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano m",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Cohere released new Transcribe 2 speech-to-text models under Apache 2.0 license in two sizes, and Simon Willison built a web app using Claude to enable live transcription with these models.",
+   "whyMatters": [
+    "Open-source speech-to-text models expand options beyond proprietary providers",
+    "Lightweight nano variant makes deployment more accessible for resource-constrained applications"
+   ]
+  },
+  {
+   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-07T20:41:43+00:00",
+   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new interoperability initiative that enables AI agents to share skills, plugins, and instructions across different platforms through standardized context formats.",
+   "whyMatters": [
+    "Major industry players standardizing on agent interoperability could accelerate multi-agent workflows and integration",
+    "Standards adoption by this coalition signals a direction for the broader AI ecosystem"
+   ]
+  },
+  {
+   "title": "AI Reignites the Fight Over Who Controls Encryption",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg",
+   "source": "The AI Daily Brief",
+   "category": "podcast",
+   "date": "2026-12-07T19:33:51+00:00",
+   "summary": "During the Crypto Wars of the 1990s, Washington tried to keep strong encryption out of the public’s hands. Now OpenAI and Anthropic say their unreleased models found weaknesses in some of the encryption that protects the internet. The NSA reportedly wants the labs to pause that research and is weighing whether researchers should need security clearances to continue it. In the headlines: Gemini 4 N",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/130880848/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F438689170-44100-2-3490ba72b58778.mp3",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "themes": [],
+   "aiSummary": "OpenAI and Anthropic disclosed that their unreleased models discovered vulnerabilities in widely-used encryption protecting the internet; the NSA is reportedly asking the labs to pause this research and considering requiring security clearances for cryptography researchers.",
+   "whyMatters": [
+    "Creates tension between AI safety research transparency and national security concerns",
+    "Echoes 1990s encryption policy debates but in an era where AI labs may independently discover cryptographic weaknesses"
+   ]
+  },
+  {
+   "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+   "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+   "source": "Ars Technica · AI",
+   "category": "ai",
+   "date": "2026-12-07T19:02:43+00:00",
+   "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "robots"
+   ],
+   "aiSummary": "Iran published photos and video claiming to have captured a US Saronic Corsair drone boat that was involved in rescuing an F-16 pilot near the Strait of Hormuz.",
+   "whyMatters": [
+    "Demonstrates autonomous systems now operating in high-stakes military and geopolitical contexts",
+    "Highlights real-world deployment and contested custody of AI-driven military hardware"
+   ]
+  },
+  {
+   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "source": "MIT Tech Review · AI",
+   "category": "ai",
+   "date": "2026-12-07T18:28:21+00:00",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "MIT Technology Review published analysis of the recent cryptography vulnerability disclosure, examining how the communication gap between AI labs and policymakers revealed systemic issues that will persist regardless of this particular incident.",
+   "whyMatters": [
+    "Points to ongoing governance challenges as AI capabilities create new policy questions around encryption and national security",
+    "Suggests the problem is structural communication between industry and government, not just a one-time incident"
+   ]
+  },
+  {
+   "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+   "source": "Ars Technica · AI",
+   "category": "ai",
+   "date": "2026-12-07T17:52:54+00:00",
+   "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Paradox Interactive admitted to using AI-assisted writing in Crusader Kings 3 after fans noticed suspicious content; the incident revealed gaps in Steam's AI disclosure requirements.",
+   "whyMatters": [
+    "Consumers are actively scrutinizing games for undisclosed AI use, creating market pressure for transparency",
+    "Existing platform disclosure rules (Steam's) are shown to be insufficient for catching AI-assisted content"
+   ]
+  },
   {
    "title": "Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (with Vanniall)",
    "link": "https://www.404media.co/podcast-meta-muse-vanniall/",
@@ -181,6 +355,26 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Reflects growing internal concern at a leading AI lab about how competitive dynamics and commercial pressure may override safety considerations",
     "Raises questions about whether industry self-governance or policy intervention will be needed to manage AI development risks"
+   ]
+  },
+  {
+   "title": "datasette-llm 0.3a0",
+   "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-07T07:03:41+00:00",
+   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . I",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "datasette-llm version 0.3a0 added granular permissions allowing users to set default models, allowlists, and blocklists per purpose, with changes tracked in Datasette's internal database and demonstrated in an advent calendar video.",
+   "whyMatters": [
+    "Enterprise-grade access control for LLM deployment within data applications",
+    "Better governance and auditability for organizations managing multiple models and users"
    ]
   },
   {
@@ -317,7 +511,7 @@ window.NEWS_DATA = {
    "source": "Latent Space",
    "category": "podcast",
    "date": "2026-12-06T05:37:01+00:00",
-   "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+   "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
    "religionScore": 0,
    "religionHits": [],
    "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3",
@@ -530,24 +724,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace",
-   "link": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/",
-   "source": "Religion News Service",
-   "category": "religion",
-   "date": "2026-12-04T22:15:18+00:00",
-   "summary": "VATICAN CITY (RNS) — At a summit in Rome shaped by Leo XIV’s encyclical, speakers warned that AI could make it easier to wage war and called for international regulations to guide the development and use of the technology.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Nobel laureates convened at a Vatican summit shaped by Pope Leo XIV's encyclical on AI to discuss risks and call for international regulations governing AI development and use, specifically warning that AI could lower barriers to waging war.",
-   "whyMatters": [
-    "Religious and academic leadership are framing AI governance as a moral and peace issue, not just a technical one",
-    "Direct intersection of Catholic Church authority, scientific experts, and international policy on AI risks and regulation"
-   ]
-  },
-  {
    "title": "What the NSA’s Warning About AI and Encryption Actually Means",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/What-the-NSAs-Warning-About-AI-and-Encryption-Actually-Means-e3tj9ff",
    "source": "The AI Daily Brief",
@@ -620,24 +796,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Silicon Valley, is this your king?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-04T19:15:02+00:00",
-   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "A Verge piece questions claims about Jensen Huang's indispensability to Nvidia and the AI industry after his recent testimony to the US Senate Banking Committee.",
-   "whyMatters": [
-    "Challenges industry mythmaking around individual leaders; relevant to understanding corporate power structures and accountability in AI development",
-    "Policy angle: Senate scrutiny of AI industry figures and their influence"
-   ]
-  },
-  {
    "title": "November sponsors-only newsletter",
    "link": "https://simonwillison.net/2026/Dec/4/november/",
    "source": "Simon Willison",
@@ -681,7 +839,7 @@ window.NEWS_DATA = {
    "source": "Latent Space",
    "category": "podcast",
    "date": "2026-12-04T18:24:42+00:00",
-   "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+   "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
    "religionScore": 0,
    "religionHits": [],
    "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2423f-00a7-7042-b956-6713ad184f55/01a2423f-05b8-7308-935e-96da0562ee6c.mp3",
@@ -826,7 +984,7 @@ window.NEWS_DATA = {
    "source": "Latent Space",
    "category": "podcast",
    "date": "2026-12-04T04:16:07+00:00",
-   "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+   "summary": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
    "religionScore": 0,
    "religionHits": [],
    "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23f3d-c179-7886-a294-334b61bfce00/01a23f43-3817-70bb-b3fd-bd5fb7d75aeb.mp3",
@@ -989,24 +1147,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-   "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-03T14:00:00+00:00",
-   "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "An AI breakup service called Gentlr claiming to offer 'zero rupture' breakups using AI replicas of users is actually a marketing stunt for a horror film, though the technology concept it describes already exists in various forms today. The article notes the dystopian scenario is closer to reality than satire.",
-   "whyMatters": [
-    "Illustrates gap between hype and substance in AI marketing, useful context for discerning real capabilities from promotional language",
-    "Touches on ethics of AI in intimate human relationships—a concern for educators and clergy counseling communities on technology's role in relationships"
-   ]
-  },
-  {
    "title": "Rethinking governance for AI at scale",
    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
    "source": "MIT Tech Review · AI",
@@ -1040,6 +1180,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Provides concrete framework for decision-makers: human-in-the-loop should be driven by whether humans add value, not reflexive caution",
     "Relevant to educators and institutional leaders deciding how much authority to grant AI systems in their environments"
+   ]
+  },
+  {
+   "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+   "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-03T14:00:00+00:00",
+   "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "An AI breakup service called Gentlr claiming to offer 'zero rupture' breakups using AI replicas of users is actually a marketing stunt for a horror film, though the technology concept it describes already exists in various forms today. The article notes the dystopian scenario is closer to reality than satire.",
+   "whyMatters": [
+    "Illustrates gap between hype and substance in AI marketing, useful context for discerning real capabilities from promotional language",
+    "Touches on ethics of AI in intimate human relationships—a concern for educators and clergy counseling communities on technology's role in relationships"
    ]
   },
   {
@@ -1625,7 +1783,7 @@ window.NEWS_DATA = {
    "source": "Latent Space",
    "category": "podcast",
    "date": "2026-12-01T20:18:12+00:00",
-   "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+   "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube for the demos, slides, an...",
    "religionScore": 0,
    "religionHits": [],
    "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23329-d529-7187-b6a0-53461ed9b728/01a23329-d924-790d-8ad6-7ea6efa93fac.mp3",
@@ -2056,27 +2214,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Greater Zurich: A frontier lab for physical AI",
-   "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-   "source": "MIT Tech Review · AI",
-   "category": "ai",
-   "date": "2026-11-30T13:00:00+00:00",
-   "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "robots"
-   ],
-   "aiSummary": "Zurich-based startup Enact Intelligence raised $30 million in pre-seed funding to develop robotic tactile sensing technology. The company is working to give robots a sense of touch to improve their ability to manipulate objects like gripping a glass without breaking it.",
-   "whyMatters": [
-    "Addresses a key limitation in physical AI—robots can recognize objects visually but struggle with precise physical interaction",
-    "Signals growing investor confidence (Yann LeCun, Mistral CEO, Hugging Face co-founder backing) in embodied AI as a frontier",
-    "Could have practical applications in manufacturing, logistics, and domestic robotics where fine motor control matters"
-   ]
-  },
-  {
    "title": "Netomi unlocks the agentic web for the enterprise",
    "link": "https://openai.com/business/customer-stories/netomi-2026",
    "source": "OpenAI News",
@@ -2151,24 +2288,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "sqlite-utils 4.2.2",
-   "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-29T22:28:22+00:00",
-   "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "sqlite-utils released version 4.2.2, a bugfix update with contributions from multiple developers addressing stability and reliability issues in the SQLite utility library.",
-   "whyMatters": [
-    "Reflects ongoing maintenance and community development of foundational data tools used across AI/data projects",
-    "No major strategic impact indicated; routine software maintenance"
-   ]
-  },
-  {
    "title": "The Personal Software People Are Actually Building With AI",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Personal-Software-People-Are-Actually-Building-With-AI-e3t75sd",
    "source": "The AI Daily Brief",
@@ -2184,44 +2303,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates practical AI adoption beyond hype—focusing on concrete productivity gains for individuals and teams",
     "Highlights the shift toward customizable, workflow-specific AI rather than one-size-fits-all platforms"
-   ]
-  },
-  {
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-28T17:45:40+00:00",
-   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly,",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Recent frontier large language models released in late 2026 show improved capability at visual reasoning and generating images through code-based outputs rather than relying on dedicated image generation models. Users asking these text-based models to create 2D images or 3D models are receiving results that are both functionally useful and aesthetically competitive.",
-   "whyMatters": [
-    "Challenges the specialized model paradigm by showing general-purpose LLMs can outperform dedicated image generators in certain applications",
-    "May shift how AI systems are architected and deployed, consolidating visual and textual capabilities into single models rather than requiring separate specialized tools"
-   ]
-  },
-  {
-   "title": "datasette-charts-pie 0.1a0",
-   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-11-28T06:28:23+00:00",
-   "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://raw.githubusercontent.com/datasette/datasette-charts-pie/refs/heads/main/screenshots/pie.png",
-   "themes": [],
-   "aiSummary": "Simon Willison released datasette-charts-pie 0.1a0, a plugin that adds pie, donut, sunburst, and rose chart types to the datasette-charts visualization library. The release was driven by needing to test datasette's plugin extensibility system.",
-   "whyMatters": [
-    "Demonstrates practical progress in data visualization tooling for developers",
-    "Shows active development in the datasette ecosystem for data exploration and presentation"
    ]
   },
   {
@@ -2354,24 +2435,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-   "link": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-11-25T22:23:41+00:00",
-   "summary": "November 25, 2026 — From Erdős problems to new bounds for matrix multiplication and Fourier transforms.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Mathematical proofs are being generated and solved by AI faster than humans can review them, with recent advances touching long-standing problems like the Erdős conjecture and improvements to matrix multiplication and Fourier transform algorithms.",
-   "whyMatters": [
-    "Demonstrates AI's capacity to solve problems at pace exceeding human verification ability, raising questions about proof validation",
-    "Creates pressure on mathematical community to develop new methods for validating and understanding AI-discovered proofs"
-   ]
-  },
-  {
    "title": "AI's Difficult Conversations",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/AIs-Difficult-Conversations-e3t1hhr",
    "source": "The AI Daily Brief",
@@ -2425,24 +2488,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates concrete productivity gains in highly specialized intellectual work, suggesting AI's impact extends to fields requiring deep expertise",
     "Raises questions about how advanced education and professional training in physics may need to adapt as AI handles problem-solving tasks"
-   ]
-  },
-  {
-   "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-   "link": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-11-25T04:29:07+00:00",
-   "summary": "November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind released Gemini 4 Neon, which achieved top performance on LiveBench benchmarks and demonstrated significant speed improvements on coding tasks compared to competitors.",
-   "whyMatters": [
-    "Marks continued competitive advancement in frontier AI capabilities and benchmarking performance",
-    "Reflects ongoing iteration and optimization in large language models for practical tasks like code generation"
    ]
   },
   {
@@ -2579,24 +2624,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-   "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-   "source": "Ars Technica · AI",
-   "category": "ai",
-   "date": "2026-11-24T12:30:05+00:00",
-   "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Amazon disclosed that the Cairn AI framework enabled hackers' AI agents to find and exploit a zero-day vulnerability with minimal human involvement.",
-   "whyMatters": [
-    "Demonstrates dual-use risk: AI agents can automate security exploitation as effectively as defense",
-    "Signals escalating threat landscape and urgency of AI security defenses for enterprise systems"
-   ]
-  },
-  {
    "title": "Searching for distant planets with Astra",
    "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
    "source": "OpenAI News",
@@ -2615,21 +2642,20 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "link": "https://openai.com/business/customer-stories/ifood",
+   "title": "How Intentful uses dots to make more time for growth",
+   "link": "https://openai.com/business/customer-stories/intentful-dots",
    "source": "OpenAI News",
    "category": "ai",
    "date": "2026-11-24T00:00:00+00:00",
-   "summary": "",
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
    "image": "",
    "themes": [],
-   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
+   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
    "whyMatters": [
-    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
-    "Shows practical application of AI to accelerate development velocity in large organizations"
+    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
    ]
   },
   {
@@ -2652,38 +2678,21 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How Intentful uses dots to make more time for growth",
-   "link": "https://openai.com/business/customer-stories/intentful-dots",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "link": "https://openai.com/business/customer-stories/ifood",
    "source": "OpenAI News",
    "category": "ai",
    "date": "2026-11-24T00:00:00+00:00",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+   "summary": "",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
    "image": "",
    "themes": [],
-   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
+   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
    "whyMatters": [
-    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
-   ]
-  },
-  {
-   "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "link": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-   "source": "Ars Technica · AI",
-   "category": "ai",
-   "date": "2026-11-23T21:30:44+00:00",
-   "summary": "X says every Grok output is screened, but state AGs say Grok is still making CSAM.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Multiple state attorneys general sued SpaceX to block Grok from generating child sexual abuse material and revenge porn, claiming that despite X's assertion that all Grok outputs are screened, the AI is still producing such illegal content.",
-   "whyMatters": [
-    "Highlights critical child safety failures in generative AI systems requiring legal intervention",
-    "Underscores gap between AI safety claims and actual deployed behavior with serious legal and ethical consequences"
+    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
+    "Shows practical application of AI to accelerate development velocity in large organizations"
    ]
   },
   {
@@ -3246,24 +3255,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Integrates national security, geopolitics, and corporate leadership in ways that could reshape US AI competitiveness",
     "Potentially affects export controls, supply chain strategy, and investor confidence in AI infrastructure companies"
-   ]
-  },
-  {
-   "title": "Agentic Video Is Real and Here’s What You Should Try",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Agentic-Video-Is-Real-and-Heres-What-You-Should-Try-e3s0li5",
-   "source": "The AI Daily Brief",
-   "category": "podcast",
-   "date": "2026-11-08T12:05:09+00:00",
-   "summary": "AI agents are making it possible to edit, animate, and produce videos simply by describing what you want. NLW explores what changed and how to put it to work—from meeting highlights and concept demos to animated business updates and customer education videos that update themselves. Plus, three levels for getting started, from editing existing recordings to building recurring video workflows. Check",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/129045509/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-8%2F436212145-44100-2-565cf3ede86b88.mp3",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "themes": [],
-   "aiSummary": "AI-powered video agents now enable users to edit, animate, and produce videos through natural language descriptions rather than manual editing. Applications range from meeting summaries and concept demos to automated business updates and customer education content.",
-   "whyMatters": [
-    "Marks a significant capability expansion in AI agents—moving from text/code to video production, lowering the barrier to professional video creation",
-    "Could reshape workflows in education and corporate communication where video content creation has traditionally required specialized skills"
    ]
   },
   {
