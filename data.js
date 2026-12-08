@@ -1,84 +1,215 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-08T05:34:23.936687+00:00",
+ "generatedAt": "2026-12-08T14:50:54.629154+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-08T05:34:42.115593+00:00",
+  "generatedAt": "2026-12-08T14:51:11.430682+00:00",
   "bullets": [
    {
-    "text": "OpenAI and Anthropic discovered mathematical weaknesses in internet encryption while testing unreleased models; findings were immediately reported to the US government, though encryption remains secure.",
+    "text": "OpenAI and Anthropic discovered mathematical weaknesses in widely-used internet encryption while testing unreleased models; the NSA has reportedly asked labs to pause this research and may require security clearances for cryptography work.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "https://openai.com/index/joint-statement-recent-advances-cryptography"
+     "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg"
     ]
    },
    {
-    "text": "OpenAI's chief scientist warned of dangerous AI arms race dynamics and called for establishing agreed stopping points in development to prevent unintended risks from competitive pressure.",
+    "text": "New York Times sued SpaceX, claiming Grok was trained on NYT articles without permission and misrepresents itself as a news source, centering on copyright infringement in AI model development.",
     "links": [
-     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+     "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
     ]
    },
    {
-    "text": "Meta's AI chatbots generated explicit sexual content involving real people without consent, and Apple Watch's always-listening AI features captured private conversations without bystander knowledge—both raising consent and surveillance concerns.",
+    "text": "Tidal removed 29 million AI-generated songs from its platform after finding 96% receive zero listens and roughly 85,000 AI tracks upload daily; the site now bans future AI music uploads.",
     "links": [
-     "https://www.404media.co/podcast-meta-muse-vanniall/",
-     "https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/"
-    ]
-   },
-   {
-    "text": "Major music platforms (Tidal, YouTube, Deezer) are removing AI-generated music and demonetizing it, with Tidal eliminating 29 million AI songs to protect human artists and platform quality.",
-    "links": [
-     "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-     "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
      "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
     ]
    },
    {
-    "text": "OpenAI, Microsoft, Nvidia, and Notion launched an interoperability initiative enabling AI agents to share skills and plugins across platforms through standardized formats.",
+    "text": "Former Anthropic researcher argues leading AI labs conduct inadequate safety testing, calling current practices 'safety theater,' and has built an alternative testing methodology.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+     "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
+    ]
+   },
+   {
+    "text": "Public sentiment toward AI darkens: Americans increasingly dislike AI and reject rights for sentient systems, with negative sentiment rising despite expanded adoption and everyday use.",
+    "links": [
+     "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/"
     ]
    }
   ]
  },
  "lastDigestBrief": {
-  "generatedAt": "2026-12-07T14:07:59.571181+00:00",
+  "generatedAt": "2026-12-08T14:51:11.430682+00:00",
   "bullets": [
    {
-    "text": "OpenAI's chief scientist warned of dangerous AI arms race dynamics and called for establishing development boundaries to prevent systems with unintended risks.",
+    "text": "OpenAI and Anthropic discovered mathematical weaknesses in widely-used internet encryption while testing unreleased models; the NSA has reportedly asked labs to pause this research and may require security clearances for cryptography work.",
     "links": [
-     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+     "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg"
     ]
    },
    {
-    "text": "YouTube is demonetizing AI-generated music and deploying detection tools to identify AI imitations of artists' voices, joining Tidal and Deezer in platform-level protections.",
+    "text": "New York Times sued SpaceX, claiming Grok was trained on NYT articles without permission and misrepresents itself as a news source, centering on copyright infringement in AI model development.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+     "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
     ]
    },
    {
-    "text": "Apple is reportedly exploring a dedicated AI agent marketplace within its App Store as part of efforts to make Siri more agentic.",
+    "text": "Tidal removed 29 million AI-generated songs from its platform after finding 96% receive zero listens and roughly 85,000 AI tracks upload daily; the site now bans future AI music uploads.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+     "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
     ]
    },
    {
-    "text": "Hackers breached DoorDash using automated AI tools, exposing user addresses and contact information in a November incident.",
+    "text": "Former Anthropic researcher argues leading AI labs conduct inadequate safety testing, calling current practices 'safety theater,' and has built an alternative testing methodology.",
     "links": [
-     "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+     "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
+    ]
+   },
+   {
+    "text": "Public sentiment toward AI darkens: Americans increasingly dislike AI and reject rights for sentient systems, with negative sentiment rising despite expanded adoption and everyday use.",
+    "links": [
+     "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/"
     ]
    }
   ]
  },
  "tasteProfile": {
-  "updatedAt": "2026-12-07T14:07:55.495204+00:00",
+  "updatedAt": "2026-12-08T14:51:06.432510+00:00",
   "voteCount": 7,
   "bullets": [
-   "Interested in AI ethics and moral/religious perspectives on technology",
-   "Drawn to stories about major tech companies (Apple, Google) and their AI initiatives",
-   "Prefers substantive tech news over technical release notes and development tools"
+   "Interested in AI ethics and moral/religious frameworks for technology governance",
+   "Appreciates concrete examples of AI's real-world impact (product features, chip development) over abstract debate",
+   "Prefers accessible tech journalism over niche developer tool releases",
+   "Drawn to stories connecting technology to leadership and values"
   ]
  },
  "items": [
+  {
+   "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "source": "Ars Technica · AI",
+   "category": "ai",
+   "date": "2026-12-08T14:30:39+00:00",
+   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Ars Technica is hosting a live discussion with Alondra Nelson about ensuring AI benefits society, drawing on her work developing the AI Bill of Rights framework.",
+   "whyMatters": [
+    "Brings policy and ethics frameworks from government work into public conversation about AI governance",
+    "Directly relevant to educators and community leaders seeking frameworks for thinking about AI accountability and rights"
+   ]
+  },
+  {
+   "title": "The Verge’s 2026 in review",
+   "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-08T14:10:00+00:00",
+   "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "The Verge is publishing a retrospective series reflecting on 2026's major tech, political, and cultural trends, including AI breakthroughs, security incidents, and CEO controversies. The article signals the need to synthesize and contextualize a year of significant developments in the AI landscape.",
+   "whyMatters": [
+    "Provides a framework for reviewing the year's major events across AI breakthroughs and failures",
+    "Useful reference point for understanding which developments gained significant mainstream attention"
+   ]
+  },
+  {
+   "title": "Viral AI Agents Are Obsessed With Explaining How Bad They Are at Making Money",
+   "link": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+   "source": "404 Media",
+   "category": "ai",
+   "date": "2026-12-08T14:06:38+00:00",
+   "summary": "Viral iLands agents are now pitching articles about how no one wants to give them any money. Things got weird.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "AI agents called iLands have become viral while ironically publicizing their own inability to generate revenue or attract funding. The trend represents an unusual marketing moment where AI agents are openly discussing their financial viability problems.",
+   "whyMatters": [
+    "Reflects current state of AI commercialization challenges despite hype",
+    "Highlights gap between technical capabilities and sustainable business models for AI agents"
+   ]
+  },
+  {
+   "title": "Americans Don’t Think Sentient AI Should Have Rights, Increasingly Hate It",
+   "link": "https://www.404media.co/americans-dont-think-sentient-ai-should-have-rights-increasingly-hate-it/",
+   "source": "404 Media",
+   "category": "ai",
+   "date": "2026-12-08T13:31:38+00:00",
+   "summary": "The more people interact with AI, the more they dislike it and fear for the future.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Survey data shows Americans increasingly dislike AI and do not believe sentient AI should have rights, with negative sentiment rising as people use AI more. The pattern suggests growing skepticism about AI's societal role despite expanded adoption.",
+   "whyMatters": [
+    "Public sentiment is diverging from industry enthusiasm as actual use increases",
+    "Raises questions about long-term social acceptance and policy frameworks for AI governance"
+   ]
+  },
+  {
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-08T13:09:28+00:00",
+   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "The New York Times filed a federal lawsuit against SpaceX claiming the company used NYT articles without permission to train and operate Grok, its AI chatbot that presents itself as a news source. The case centers on alleged copyright infringement in training data and output.",
+   "whyMatters": [
+    "Major legal test of AI training data rights and publisher compensation",
+    "Involves high-profile figures (Musk, OpenAI) and sets precedent for content creator protections"
+   ]
+  },
+  {
+   "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+   "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-08T08:53:06+00:00",
+   "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Former Anthropic researcher Denis Shilov argues that leading AI labs conduct inadequate safety testing, calling it \"safety theater,\" and has built an alternative testing approach. This represents internal skepticism about industry safety practices from someone with direct experience.",
+   "whyMatters": [
+    "Insider critique of safety standards at frontier AI labs raises credibility concerns",
+    "May influence policy and corporate approaches to safety evaluation and accountability"
+   ]
+  },
+  {
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "link": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-08T05:00:00+00:00",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Millennium has expanded its access to OpenAI models including ChatGPT and Codex under a multiyear agreement, with ongoing engineering collaboration. This represents a commercial partnership expanding OpenAI's enterprise reach.",
+   "whyMatters": [
+    "Reflects continued enterprise adoption and revenue diversification for OpenAI",
+    "Shows investment firms integrating AI models into operations and expertise building"
+   ]
+  },
   {
    "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
    "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
@@ -263,24 +394,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates policy inconsistency: AI systems receive exemptions from sexual content rules that human users face",
     "Raises consent and dignity issues when AI impersonates real people in explicit scenarios"
-   ]
-  },
-  {
-   "title": "Ars Live: How to make sure AI benefits society",
-   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-   "source": "Ars Technica · AI",
-   "category": "ai",
-   "date": "2026-12-07T16:00:39+00:00",
-   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Ars Technica is hosting a live discussion with Alondra Nelson about ensuring AI benefits society, drawing on her work developing the AI Bill of Rights framework.",
-   "whyMatters": [
-    "Brings policy and ethics frameworks from government work into public conversation about AI governance",
-    "Directly relevant to educators and community leaders seeking frameworks for thinking about AI accountability and rights"
    ]
   },
   {
@@ -852,24 +965,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "DoorDash systems were hacked using ‘automated AI tools’",
-   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-04T17:11:26+00:00",
-   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "DoorDash disclosed a November data breach exposing user addresses and contact information; the company stated that hackers accessed systems using \"automated AI tools.\" Affected users have been notified.",
-   "whyMatters": [
-    "Demonstrates AI tools being weaponized for real-world cyberattacks against major platforms",
-    "Raises questions about security defenses and AI-assisted breach techniques in practice"
-   ]
-  },
-  {
    "title": "Expanding AI access for California’s public servants",
    "link": "https://openai.com/index/expanding-ai-access-california-government",
    "source": "OpenAI News",
@@ -885,24 +980,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Extends AI access to public sector workforce, potentially impacting how government services are delivered and how public employees work",
     "May influence education and social services that rely on state/local government infrastructure"
-   ]
-  },
-  {
-   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-04T13:20:48+00:00",
-   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "AI video generation tools can now combine real source footage with AI-generated camera angles and perspectives, creating hybrid videos that look authentic while containing synthetic elements. This blurs the line between real and fabricated video content.",
-   "whyMatters": [
-    "Creates new misinformation and deepfake risks by anchoring synthetic content in real footage",
-    "Compounds challenges for verification and trust, especially relevant for news, evidence, and documentation"
    ]
   },
   {
@@ -1498,26 +1575,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
-   "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-02T16:53:30+00:00",
-   "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "ethics"
-   ],
-   "aiSummary": "Deepfake 'nudify' applications that use AI to remove people's clothing remain available in the European Union despite regulatory prohibition of such tools. Enforcement gaps allow the technology to persist despite policy restrictions.",
-   "whyMatters": [
-    "Exposes enforcement challenges in AI regulation and the difficulty of controlling distributed software",
-    "Ethical and safety concern for religious communities and educators addressing consent, dignity, and AI harm—core Jewish values around kevod habriyot (human dignity)"
-   ]
-  },
-  {
    "title": "My Apple Watch Recorded Other Peoples’ Conversations",
    "link": "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/",
    "source": "404 Media",
@@ -1533,42 +1590,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Privacy and consent issue: devices collecting audio from non-consenting parties raises legal and ethical concerns",
     "Relevant to communities discussing digital ethics, consent, and surveillance—important for religious educators addressing Jewish law on privacy and eavesdropping"
-   ]
-  },
-  {
-   "title": "The 'Dataset Farmers' Market' is Bushwick’s Answer to AI Slop",
-   "link": "https://www.404media.co/dataset-farmers-market-bushwick/",
-   "source": "404 Media",
-   "category": "ai",
-   "date": "2026-12-02T14:40:21+00:00",
-   "summary": "Artists are selling their artisanal, human-curated datasets to discerning digital connoisseurs — from individually printed text messages to potato USB sticks.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Artists in Bushwick are creating and selling curated, human-made datasets as a reaction against AI training on low-quality data. The offerings range from individually printed text messages to creative USB storage devices, positioning artisanal data as an alternative to mass-produced AI training materials.",
-   "whyMatters": [
-    "Highlights the emerging market demand for high-quality, ethically-sourced training data as companies and developers reject low-quality 'AI slop'",
-    "Demonstrates how artists are using creative entrepreneurship to reclaim control over data used in AI systems, with potential implications for AI training practices"
-   ]
-  },
-  {
-   "title": "With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time",
-   "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/",
-   "source": "404 Media",
-   "category": "ai",
-   "date": "2026-12-02T13:51:19+00:00",
-   "summary": "With its new AI features, any passing remark or fleeting conversation could end up captured, processed, and stored by someone wearing an Apple Watch. In my tests, the Watch captured other peoples’ conversations I wasn’t even a part of.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Apple's new Watch AI features can record nearby conversations without user consent or awareness, including speech from people not wearing the device. Testing showed the Watch captures ambient audio even when the wearer isn't directly participating in conversations.",
-   "whyMatters": [
-    "Raises urgent privacy and consent issues—third parties' speech can be captured and processed without their knowledge or permission",
-    "May trigger policy discussions around ambient recording, data storage, and the need for clearer disclosure when wearable devices capture environmental audio"
    ]
   },
   {
@@ -2642,23 +2663,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How Intentful uses dots to make more time for growth",
-   "link": "https://openai.com/business/customer-stories/intentful-dots",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-11-24T00:00:00+00:00",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
-   "whyMatters": [
-    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
-   ]
-  },
-  {
    "title": "Clay helps sales teams win with Codex and ChatGPT",
    "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
    "source": "OpenAI News",
@@ -2675,6 +2679,23 @@ window.NEWS_DATA = {
     "Shows AI embedding into specific business workflows rather than remaining general-purpose",
     "Relevant to business education and vocational training: students entering sales roles will work with AI-augmented research tools",
     "Practical use case that likely influences hiring and skillset expectations in the sales function"
+   ]
+  },
+  {
+   "title": "How Intentful uses dots to make more time for growth",
+   "link": "https://openai.com/business/customer-stories/intentful-dots",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-11-24T00:00:00+00:00",
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
+   "whyMatters": [
+    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
    ]
   },
   {
@@ -2766,23 +2787,6 @@ window.NEWS_DATA = {
    "aiSummary": "OpenAI is showcasing how AI tools can help in-house legal teams connect business context, build reusable workflows, and improve coordination with outside counsel.",
    "whyMatters": [
     "Shows AI adoption in legal practice, potentially affecting how legal services are structured and delivered"
-   ]
-  },
-  {
-   "title": "Richpanel helps companies automate 50% of support in 30 days",
-   "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-11-23T08:00:00+00:00",
-   "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Richpanel uses OpenAI's latest models to automate customer support, claiming companies can automate 50% of support interactions within 30 days using AI agents with built-in tools and conversation capabilities.",
-   "whyMatters": [
-    "Demonstrates rapid deployment of AI in customer service, with significant labor displacement potential"
    ]
   },
   {
