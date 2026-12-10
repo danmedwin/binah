@@ -1,42 +1,36 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-09T17:17:05.784466+00:00",
+ "generatedAt": "2026-12-10T01:21:43.509648+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-09T17:17:27.665354+00:00",
+  "generatedAt": "2026-12-10T01:22:07.948421+00:00",
   "bullets": [
    {
-    "text": "Iran deployed AI-generated malware against over 100 U.S. water utilities, causing significant disruption with relatively simple code, signaling a shift toward AI-assisted cyberattacks on critical infrastructure.",
+    "text": "U.S. intelligence agencies are exerting direct control over AI research: NSA restricted cryptography work at OpenAI and Anthropic after discovering their unreleased models found encryption vulnerabilities, raising questions about government oversight versus innovation.",
     "links": [
-     "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
+     "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Quiet-Nationalization-of-AI-e3ttt7a",
+     "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg",
+     "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing"
     ]
    },
    {
-    "text": "OpenAI and Anthropic restricted Claude and unreleased models from cryptography research after discovering they could break encryption; Microsoft president warns humanity has lost collective control of AI and called for swift legislation.",
+    "text": "OpenAI and Anthropic are blocking their own models from cryptographic research following NSA pressure, while Anthropic separately prohibited Claude from breaking encryption—establishing precedent for state-directed AI safety restrictions.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-     "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg",
-     "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+     "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg"
     ]
    },
    {
-    "text": "AI image generation is approaching professional capability: Google's Nano Banana 3 supports transparency and layers for Photoshop-like editing, while Mazda uses OpenAI's Astra agents to simulate vehicle aerodynamics and crash testing.",
+    "text": "ChatGPT deployed new interventions against violence-related harm in conversations, achieving 43% reduction in harmful outputs through automated warnings and account pauses, marking measurable progress on critical safety challenges.",
     "links": [
-     "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-     "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-     "https://openai.com/index/mazda-openai-automotive-design-astra"
+     "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+     "https://openai.com/index/violence-interventions-in-chatgpt"
     ]
    },
    {
-    "text": "New York Governor Hochul announced over 500 regulatory reforms across state agencies using AI tools to reduce bureaucratic red tape, expanding an emerging pattern of government-led efficiency initiatives.",
+    "text": "Microsoft's president declared humanity has 'lost control' of AI collectively and urged legislative action, while OpenAI's chief scientist warned of an AI arms race requiring a 'stopping point'—signaling internal concern about unchecked development.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
-    ]
-   },
-   {
-    "text": "Nobel Peace laureate warns AI development repeats unchecked escalation patterns of the Manhattan Project; a former Anthropic researcher documented that industry safety testing amounts to 'safety theater' masking inadequate rigor.",
-    "links": [
-     "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-     "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
+     "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+     "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
     ]
    }
   ]
@@ -93,21 +87,261 @@ window.NEWS_DATA = {
  },
  "items": [
   {
-   "title": "The Verge’s 2026 in review",
-   "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-   "source": "The Verge · AI",
+   "title": "The Quiet Nationalization of AI",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Quiet-Nationalization-of-AI-e3ttt7a",
+   "source": "The AI Daily Brief",
+   "category": "podcast",
+   "date": "2026-12-10T01:06:17+00:00",
+   "summary": "Washington is gaining a say in what America’s AI labs study and when their models reach the public. The NSA reportedly asked OpenAI and Anthropic to limit cryptography research to small teams that coordinate with the agency. The CIA has begun sharing classified intelligence about China’s AI efforts with U.S. firms. In the headlines: Google brings precision image editing to Nano Banana 3, Meta cuts",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131052202/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438929606-44100-2-40ef21a7a67e48.mp3",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "themes": [],
+   "aiSummary": "The U.S. government is exerting growing control over AI development through intelligence coordination. The NSA has requested that OpenAI and Anthropic restrict cryptography research to small vetted teams, while the CIA is sharing classified intelligence about China's AI capabilities with American companies.",
+   "whyMatters": [
+    "Government oversight of AI research is now explicit and conditional, limiting researcher autonomy and creating potential conflicts between openness and national security",
+    "Raises questions about how government-directed constraints on AI research align with scientific norms and public trust"
+   ]
+  },
+  {
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "source": "Simon Willison",
    "category": "ai",
-   "date": "2026-12-09T16:45:18+00:00",
-   "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]",
+   "date": "2026-12-09T23:56:27+00:00",
+   "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explo",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
    "image": "",
    "themes": [],
-   "aiSummary": "The Verge is publishing a retrospective series reflecting on 2026's major tech, political, and cultural trends, including AI breakthroughs, security incidents, and CEO controversies. The article signals the need to synthesize and contextualize a year of significant developments in the AI landscape.",
+   "aiSummary": "Simon Willison released a new Datasette plugin that integrates local open-source LLMs (like Qwen) for data analysis and custom application building without requiring external API calls. The plugin leverages llama.cpp to serve GGUF models through an OpenAI-compatible interface.",
    "whyMatters": [
-    "Provides a framework for reviewing the year's major events across AI breakthroughs and failures",
-    "Useful reference point for understanding which developments gained significant mainstream attention"
+    "Enables organizations to run capable AI models locally on modest hardware, reducing dependence on cloud APIs and improving data privacy",
+    "Lowers barriers to AI-powered data tools for educators and researchers who want to analyze data without sending it to third parties"
+   ]
+  },
+  {
+   "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-09T23:19:04+00:00",
+   "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI announced new safety features in ChatGPT designed to intervene in conversations showing persistent interest in violence, including automated warnings, conversation termination, and account pausing. Testing showed a 43 percent reduction in harm-related messages on accounts with these protections enabled.",
+   "whyMatters": [
+    "Addresses real-world harm prevention directly in product, moving beyond content policy to behavioral intervention",
+    "Relevant to educators and community leaders considering ChatGPT's safety for students and congregants"
+   ]
+  },
+  {
+   "title": "datasette-llama-server-mac 1.1.1a0",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-09T22:58:54+00:00",
+   "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-server combination with a single command: uvx --with datasette-llama-server-mac \\ --with datasette-apps --with datasette-a",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Willison released datasette-llama-server-mac, a macOS plugin that bundles llama.cpp binaries to simplify running local language models within Datasette with a single command.",
+   "whyMatters": [
+    "Reduces friction for developers adopting local LLMs on macOS, making privacy-preserving AI tooling more accessible"
+   ]
+  },
+  {
+   "title": "datasette-llama-server 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-09T22:49:53+00:00",
+   "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugi",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "https://static.simonwillison.net/static/2026/datasette-llama-server.webp",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "The datasette-llama-server plugin enables Datasette to serve any GGUF model from Hugging Face with an OpenAI-compatible API, adding model loading and status-checking capabilities through HTTP endpoints.",
+   "whyMatters": [
+    "Creates an open ecosystem for data analysis with local models, avoiding vendor lock-in and proprietary APIs"
+   ]
+  },
+  {
+   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-09T22:45:59+00:00",
+   "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Nvidia disclosed in an earnings filing that government investigations are underway and the White House played a role in reinstating Jensen Huang as CEO, warning of potential financial consequences.",
+   "whyMatters": [
+    "Signals that AI hardware supply chains are now subject to executive-level government intervention",
+    "Raises corporate governance questions when political pressure shapes C-suite decisions"
+   ]
+  },
+  {
+   "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "source": "Ars Technica · AI",
+   "category": "ai",
+   "date": "2026-12-09T21:15:28+00:00",
+   "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Unsealed court documents reveal Alice Huang's alleged involvement in smuggling Nvidia chips to China, though the first prosecutions have largely sidestepped direct charges against Jensen Huang.",
+   "whyMatters": [
+    "Demonstrates enforcement pressure on AI chip export controls, a core strategic issue in U.S.-China technology competition"
+   ]
+  },
+  {
+   "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+   "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-09T21:00:00+00:00",
+   "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "environment"
+   ],
+   "aiSummary": "A new report quantifies the resource consumption (water and energy) per ChatGPT query from power users, but OpenAI has not disclosed total company-wide usage.",
+   "whyMatters": [
+    "Raises environmental accountability questions for AI companies and their users",
+    "Relevant for institutions and educators considering AI adoption at scale and their carbon footprint"
+   ]
+  },
+  {
+   "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+   "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-09T19:45:00+00:00",
+   "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "AI agents from Meta and OpenAI are now making autonomous purchases during the holiday season. Tom Gruber, the creator of Siri, is working on ensuring these agents prioritize user interests over vendor incentives in e-commerce.",
+   "whyMatters": [
+    "Autonomous AI agents handling real financial transactions create new fraud and manipulation risks",
+    "Educators and ethicists need frameworks for teaching AI literacy as agents become economic actors"
+   ]
+  },
+  {
+   "title": "Some Notes on AI and Faith at AAR 2026",
+   "link": "https://aiandfaith.org/insights/notes-on-ai-and-faith-at-aar-2026/",
+   "source": "AI and Faith",
+   "category": "religion",
+   "date": "2026-12-09T19:04:57+00:00",
+   "summary": "It was a festival of learning and hangout time in Denver at the annual conference of the American Academy of Religion. I was there with 6,699 of my closest friends.",
+   "religionScore": 6,
+   "religionHits": [
+    "faith",
+    "religio"
+   ],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "An AI and Faith researcher attended the American Academy of Religion's 2026 annual conference in Denver, with approximately 6,700 participants, to discuss AI's intersection with religious and theological topics.",
+   "whyMatters": [
+    "Religious scholars are actively engaging with AI policy and ethics, creating dialogue between tech and faith communities",
+    "Directly relevant to rabbis and Jewish educators integrating AI literacy into religious education"
+   ]
+  },
+  {
+   "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+   "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-09T18:20:18+00:00",
+   "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the threat of quantum computing seriously. Prince chimed […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Cloudflare CEO Matthew Prince made vague posts on X suggesting security flaws in Bitcoin in relation to quantum computing, sparking backlash from crypto advocates who questioned his motives and trustworthiness.",
+   "whyMatters": [
+    "Illustrates how AI and cryptography concerns can ignite trust crises and conspiracy narratives online"
+   ]
+  },
+  {
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-09T18:00:00+00:00",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "OpenAI and Moonshot announced a partnership to strengthen ChatGPT's safeguards against violence-related harm through in-chat warnings and temporary account pauses, emphasizing earlier intervention.",
+   "whyMatters": [
+    "Reflects industry collaboration on harm prevention, with explicit focus on violence as a category requiring specialized intervention",
+    "Relevant to educators and community leaders evaluating AI tools for youth and sensitive populations"
+   ]
+  },
+  {
+   "title": "Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
+   "link": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
+   "source": "404 Media",
+   "category": "ai",
+   "date": "2026-12-09T17:53:14+00:00",
+   "summary": "Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Cloudflare denied claims from crypto advocates that the company has been hacked or is controlled by the NSA, clarifying that it is operating normally following Prince's cryptic posts about quantum computing.",
+   "whyMatters": [
+    "Demonstrates how misinformation about AI, cryptography, and government surveillance can rapidly spread in online communities"
+   ]
+  },
+  {
+   "title": "The transition to post-quantum cryptography is urgent but confusing",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-09T17:34:17+00:00",
+   "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about secretive AI findings that underscore \"weaknesses in some […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "The transition to cryptography secure against quantum computers is urgent but poorly understood. The NSA has warned of the need to immediately shift to post-quantum cryptography, while tech giants cite undisclosed AI findings about cryptographic weaknesses.",
+   "whyMatters": [
+    "Quantum computing poses a genuine threat to current encryption standards, with unclear timelines and industry readiness",
+    "Creates confusion in public discourse when security warnings lack transparency, complicating informed policy and institutional planning"
    ]
   },
   {
@@ -239,12 +473,12 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+   "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
    "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
    "source": "Wired · AI",
    "category": "ai",
    "date": "2026-12-09T11:45:00+00:00",
-   "summary": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+   "summary": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
@@ -272,6 +506,26 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates government adoption of AI for policy analysis and regulatory streamlining at scale",
     "Shows AI being used in the machinery of governance for identifying and implementing reforms"
+   ]
+  },
+  {
+   "title": "How much water and electricity does AI use?",
+   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-09T09:00:00+00:00",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "environment"
+   ],
+   "aiSummary": "OpenAI released research estimating the energy, water, and emissions costs of individual ChatGPT and Codex queries, examining methodology and limitations of the findings.",
+   "whyMatters": [
+    "Provides transparency on AI's environmental footprint, essential for institutions making adoption decisions",
+    "Supports educators and organizations in teaching and understanding AI's true resource costs"
    ]
   },
   {
@@ -597,24 +851,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
-   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-08T17:31:25+00:00",
-   "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Nothing's Ear Note is an AI-powered meeting recorder built into headphones, joining other devices like Plaud, Pocket, and Notta that record and transcribe meetings or conversations to help users retain information.",
-   "whyMatters": [
-    "Emerging product category: wearable AI designed for life/meeting recording and summarization",
-    "Raises privacy and consent questions in workplace and social settings where recording occurs"
-   ]
-  },
-  {
    "title": "Canva’s new AI agent can design across its entire platform",
    "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
    "source": "The Verge · AI",
@@ -796,24 +1032,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Public sentiment is diverging from industry enthusiasm as actual use increases",
     "Raises questions about long-term social acceptance and policy frameworks for AI governance"
-   ]
-  },
-  {
-   "title": "New York Times sues SpaceX over Grok copyright infringement",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-08T13:09:28+00:00",
-   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "The New York Times filed a federal lawsuit against SpaceX claiming the company used NYT articles without permission to train and operate Grok, its AI chatbot that presents itself as a news source. The case centers on alleged copyright infringement in training data and output.",
-   "whyMatters": [
-    "Major legal test of AI training data rights and publisher compensation",
-    "Involves high-profile figures (Musk, OpenAI) and sets precedent for content creator protections"
    ]
   },
   {
@@ -1590,24 +1808,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-   "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-04T10:30:00+00:00",
-   "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Researchers have developed HumanLean, a system that fact-checks AI-generated mathematical solutions and formats them for human readability. The tool addresses the problem of errors and presentation issues in AI math output.",
-   "whyMatters": [
-    "Directly relevant to education: identifies challenge of using AI for math instruction when outputs contain errors or unclear reasoning",
-    "Proposes AI-assisted verification as solution, illustrating emerging practice of using AI to improve AI outputs for educational use"
-   ]
-  },
-  {
    "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
    "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
    "source": "Latent Space",
@@ -1700,24 +1900,6 @@ window.NEWS_DATA = {
    "aiSummary": "Simon Willison's Datasette Advent series covers creating tables, entering and updating data, and managing relationships in Datasette, including new features like label columns that improve how related data is displayed.",
    "whyMatters": [
     "Practical tool update for developers working with data management and APIs—not primarily relevant to religious or ethical dimensions of AI"
-   ]
-  },
-  {
-   "title": "Jensen Huang’s Story Keeps Changing",
-   "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-03T22:13:08+00:00",
-   "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Nvidia CEO Jensen Huang spent three hours testifying before US senators, responding to questions about his honesty and judgment regarding the company and AI industry.",
-   "whyMatters": [
-    "Policy and regulatory angle: Congressional scrutiny of AI industry leadership",
-    "Reflects growing government oversight of AI sector power and practices"
    ]
   },
   {
@@ -1827,24 +2009,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Provides concrete framework for decision-makers: human-in-the-loop should be driven by whether humans add value, not reflexive caution",
     "Relevant to educators and institutional leaders deciding how much authority to grant AI systems in their environments"
-   ]
-  },
-  {
-   "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-   "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-03T14:00:00+00:00",
-   "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "An AI breakup service called Gentlr claiming to offer 'zero rupture' breakups using AI replicas of users is actually a marketing stunt for a horror film, though the technology concept it describes already exists in various forms today. The article notes the dystopian scenario is closer to reality than satire.",
-   "whyMatters": [
-    "Illustrates gap between hype and substance in AI marketing, useful context for discerning real capabilities from promotional language",
-    "Touches on ethics of AI in intimate human relationships—a concern for educators and clergy counseling communities on technology's role in relationships"
    ]
   },
   {
@@ -1973,42 +2137,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Challenges assumptions about AI capability progression and what constitutes meaningful scientific competence",
     "Directly relevant to educators and researchers assessing what AI can and cannot reliably do in scientific contexts"
-   ]
-  },
-  {
-   "title": "Datasette Charts: Datasette Advent Day 2",
-   "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-02T23:59:03+00:00",
-   "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Simon Willison announced Datasette Charts, a new plugin that automatically suggests visualizations based on data structure. A demo video shows the tool creating maps, line charts, bar charts, and other visualizations from biological survey data.",
-   "whyMatters": [
-    "Practical developer tool that makes data exploration more accessible",
-    "Limited relevance to religion, ethics, or education policy beyond general data literacy"
-   ]
-  },
-  {
-   "title": "datasette 1.0a47",
-   "link": "https://simonwillison.net/2026/Dec/2/datasette/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-02T20:09:05+00:00",
-   "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the ",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Datasette released version 1.0a47 with improvements to how the tool represents many-to-one database relationships and allows users to reorder columns on table pages. This is a technical feature update.",
-   "whyMatters": [
-    "Developer-focused release with incremental tool improvements",
-    "Not relevant to religion, education, or AI policy"
    ]
   },
   {
@@ -2162,24 +2290,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Momentic builds software tests that adapt as products change",
-   "link": "https://openai.com/business/customer-stories/momentic",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-02T00:00:00+00:00",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Momentic uses OpenAI's GPT-6.2 Sol and GPT-6 Luna models to build AI agents that create adaptive software tests, diagnose failures, and handle quality assurance tasks. The agents adjust as products evolve, freeing engineers from routine testing work.",
-   "whyMatters": [
-    "Illustrates AI's potential to automate repetitive QA tasks, allowing engineering teams to focus on higher-level design and architecture",
-    "Adaptive testing agents could reduce bugs and deployment friction by continuously adjusting test suites to match product changes"
-   ]
-  },
-  {
    "title": "Bringing dots to more people in ChatGPT",
    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
    "source": "OpenAI News",
@@ -2200,21 +2310,21 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-   "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-   "source": "Simon Willison",
+   "title": "Momentic builds software tests that adapt as products change",
+   "link": "https://openai.com/business/customer-stories/momentic",
+   "source": "OpenAI News",
    "category": "ai",
-   "date": "2026-12-01T23:59:01+00:00",
-   "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. T",
+   "date": "2026-12-02T00:00:00+00:00",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
    "religionScore": 0,
    "religionHits": [],
    "audio": "",
    "image": "",
    "themes": [],
-   "aiSummary": "Simon Willison is launching a December advent calendar series showcasing new features in Datasette, his open-source data publication tool, starting with a video demonstration of large CSV import capabilities. The series will release a new feature explanation each day through Christmas.",
+   "aiSummary": "Momentic uses OpenAI's GPT-6.2 Sol and GPT-6 Luna models to build AI agents that create adaptive software tests, diagnose failures, and handle quality assurance tasks. The agents adjust as products evolve, freeing engineers from routine testing work.",
    "whyMatters": [
-    "Educational outreach approach to documenting open-source software for developers",
-    "Accumulation of features throughout the year warrants structured communication to existing and potential users"
+    "Illustrates AI's potential to automate repetitive QA tasks, allowing engineering teams to focus on higher-level design and architecture",
+    "Adaptive testing agents could reduce bugs and deployment friction by continuously adjusting test suites to match product changes"
    ]
   },
   {
@@ -2699,24 +2809,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
-   "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
-   "source": "Ars Technica · AI",
-   "category": "ai",
-   "date": "2026-11-25T16:47:14+00:00",
-   "summary": "Militaries have many reasons to target data centers and the cloud in wartime.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Military strategists are treating data centers as legitimate wartime targets with multiple operational motivations. Attacks on AI and cloud infrastructure are expected to continue as a military tactic.",
-   "whyMatters": [
-    "Highlights critical infrastructure vulnerability of AI systems and data centers to kinetic attacks",
-    "Underscores geopolitical dimensions of AI supply chain and deployment decisions"
-   ]
-  },
-  {
    "title": "AI Just Made History in the Middle of a Meltdown",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Just-Made-History-in-the-Middle-of-a-Meltdown-e3sv3tf",
    "source": "The AI Daily Brief",
@@ -2772,41 +2864,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Shows AI accessibility enabling citizen science and enabling non-specialists to conduct scientific analysis",
     "Demonstrates practical value of AI tools for researchers and educators working with large datasets"
-   ]
-  },
-  {
-   "title": "How Intentful uses dots to make more time for growth",
-   "link": "https://openai.com/business/customer-stories/intentful-dots",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-11-24T00:00:00+00:00",
-   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Intentful's Marina Petrova uses an AI dot called Aria to help research websites and build proposals while proactively managing messages and resolving issues. The tool is designed to free up time for higher-value growth work.",
-   "whyMatters": [
-    "Example of enterprise AI assistants handling routine administrative tasks to increase productivity"
-   ]
-  },
-  {
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "link": "https://openai.com/business/customer-stories/ifood",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-11-24T00:00:00+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "iFood has deployed coding agents across 15,000 repositories, enabling automated code work at significant scale across their codebase.",
-   "whyMatters": [
-    "Demonstrates enterprise adoption of AI coding agents for massive internal engineering efforts",
-    "Shows practical application of AI to accelerate development velocity in large organizations"
    ]
   },
   {
@@ -3093,26 +3150,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Anthropic's IPO signals consolidation in AI commercialization and capital allocation at scale",
     "Outcome will influence investor confidence in the entire AI sector amid valuation volatility"
-   ]
-  },
-  {
-   "title": "Fable 5.2 Is the Best AI Ever. So Why Am I Not Switching Yet?",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Fable-5-2-Is-the-Best-AI-Ever--So-Why-Am-I-Not-Switching-Yet-e3s60fp",
-   "source": "The AI Daily Brief",
-   "category": "podcast",
-   "date": "2026-11-10T21:38:24+00:00",
-   "summary": "Anthropic’s Fable 5.2 is breaking benchmarks and powering ambitious demos, so why isn’t it an obvious upgrade for everyday work? NLW examines early reviews and his own experiments to explore where the model outperforms Opus 5.5, where it still falls short, and why its biggest opportunities may require rethinking what we ask AI to do. Check out How We Got Here Ep. 3 - How Gambling on Everything Fro",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/129220537/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-10%2F436438429-44100-2-c6f55ce15027c.mp3",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Anthropic's Claude 5.2 is achieving strong benchmark results and impressive demos, but early adopters question whether it justifies switching from existing models like Opus 5.5. The review examines specific performance gaps and suggests meaningful adoption may depend on reconceptualizing how we deploy AI systems.",
-   "whyMatters": [
-    "Benchmark performance alone doesn't predict real-world adoption—practical usability and workflow integration matter more for actual users",
-    "Model competition is entering a phase where marginal improvements in capability don't automatically drive user switching behavior"
    ]
   },
   {
