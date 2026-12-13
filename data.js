@@ -1,30 +1,31 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-13T18:21:52.333537+00:00",
+ "generatedAt": "2026-12-13T19:47:22.616607+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-13T18:22:25.733175+00:00",
+  "generatedAt": "2026-12-13T19:47:26.871172+00:00",
   "bullets": [
    {
-    "text": "OpenAI's GPT-6.3 Astra processes audio and video natively at one-third the cost per task of competitors, reshaping multimodal AI economics and capability.",
+    "text": "OpenAI's GPT-6.3 Astra cuts inference costs by 66% while adding native audio and video processing, reshaping the economics of enterprise AI deployment.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-     "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+     "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
     ]
    },
    {
-    "text": "A widening AI value gap has emerged: leading companies extract returns from AI agents while most organizations see stalled investments due to workflow, security, and cost barriers.",
+    "text": "AI-generated content increasingly mimics reality—Google's image editing and detection systems now struggle to distinguish edited photos from authentic ones, raising verification challenges.",
     "links": [
-     "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant"
+     "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+     "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
     ]
    },
    {
-    "text": "Senator Elizabeth Warren, incoming chair of Senate Banking Committee, pledges criminal and civil accountability for AI-caused harms, signaling aggressive regulatory intent.",
+    "text": "A meaningful AI pause has moved from theoretical debate to concrete policy proposals from leading labs, with shifting attitudes among Silicon Valley's accelerationist faction.",
     "links": [
-     "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+     "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98"
     ]
    },
    {
-    "text": "Nvidia is shifting from outright sales to oversight-based service models for advanced AI systems sold to certain customers, a strategic restructuring in response to government pressure.",
+    "text": "Nvidia is shifting from selling advanced chips outright to maintaining operational oversight of customer systems—a structural business change driven by U.S. government pressure.",
     "links": [
      "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
     ]
@@ -421,26 +422,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Easing power grid congestion",
-   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-12-11T14:59:34+00:00",
-   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "environment"
-   ],
-   "aiSummary": "Google DeepMind developed CANOS-PST and CANOS-Switch, AI tools that help power grid operators resolve electrical congestion in milliseconds. These systems provide real-time solutions for grid stability challenges.",
-   "whyMatters": [
-    "Advances AI application in critical infrastructure; faster grid management can reduce outages and improve energy distribution efficiency",
-    "Demonstrates concrete value of AI in addressing operational bottlenecks in real-world systems"
-   ]
-  },
-  {
    "title": "Podcast: The New Apple Watch Will Record Everyone, All the Time",
    "link": "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
    "source": "404 Media",
@@ -826,24 +807,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Accurate, robust transcription for real-world audio",
-   "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-12-10T17:06:40+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind introduced a new transcription system designed to handle real-world audio conditions with high accuracy. The system is built to perform reliably outside controlled laboratory settings.",
-   "whyMatters": [
-    "Improves accessibility and documentation across education, healthcare, law, and other sectors relying on accurate audio transcription",
-    "Practical tool for educators and community organizations needing reliable speech-to-text capabilities"
-   ]
-  },
-  {
    "title": "Investing in San Francisco",
    "link": "https://openai.com/index/investing-in-san-francisco-housing",
    "source": "OpenAI News",
@@ -939,24 +902,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "AI security benchmarking: testing reveals practical differences in how well different models resist prompt injection and privilege escalation attacks",
     "Enterprise adoption: security performance data helps organizations choose which AI systems to trust in sensitive workflows where tool access matters"
-   ]
-  },
-  {
-   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-12-10T13:59:25+00:00",
-   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "AlphaFold Kinome uses 3D protein structure prediction to map cellular signaling pathways across six species. The tool reveals how cells transmit signals internally at the protein level.",
-   "whyMatters": [
-    "Accelerates biological research by providing structural maps of signaling mechanisms fundamental to cell biology and disease",
-    "Useful for pharmaceutical development, cancer research, and understanding cellular dysfunction across species"
    ]
   },
   {
@@ -1702,24 +1647,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Brings policy and ethics frameworks from government work into public conversation about AI governance",
     "Directly relevant to educators and community leaders seeking frameworks for thinking about AI accountability and rights"
-   ]
-  },
-  {
-   "title": "Nano Banana 3 brings precise creative control to your images",
-   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-12-08T14:20:38+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Nano Banana 3 offers users precise creative control over image editing, including adjustments to lighting, layer separation, and text modification. The tool is positioned as enabling high-precision creative work.",
-   "whyMatters": [
-    "Democratizes advanced image editing capabilities previously requiring manual expertise or specialized software",
-    "Raises questions about authenticity and provenance of images in professional and journalistic contexts"
    ]
   },
   {
@@ -2725,42 +2652,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-12-01T17:01:46+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "CellGemma is an AI tool designed to predict how cells respond to stimuli, with application to cancer research acceleration. It enables computational modeling of cellular behavior.",
-   "whyMatters": [
-    "Could accelerate drug discovery and cancer treatment development by reducing time needed for cellular response predictions",
-    "Supports biomedical research institutions in hypothesis testing and experimental prioritization"
-   ]
-  },
-  {
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-12-01T16:58:29+00:00",
-   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google Antigravity now includes customizations for scientific literature, allowing researchers to convert published papers into structured datasets and verify citations. The tool addresses data extraction and citation accuracy from scientific manuscripts.",
-   "whyMatters": [
-    "Improves rigor in scientific research by automating citation verification and reducing errors in literature review",
-    "Saves researchers significant time on data curation and helps identify inconsistencies or misattributions in published work"
-   ]
-  },
-  {
    "title": "Designing AI from a Sikh’s perspective: Incorporating Four Key Tenets of Sikhism into AI Regulatory Principles",
    "link": "https://aiandfaith.org/insights/sikhism-into-ai-regulatory-principles/",
    "source": "AI and Faith",
@@ -3006,24 +2897,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-   "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-24T13:07:53+00:00",
-   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Mass Spec Skills, a module within Google Antigravity, helps scientists interpret mass spectrometry data by analyzing tandem mass spectra. The tool automates a core analytical task in chemistry research.",
-   "whyMatters": [
-    "Speeds up molecular identification and characterization in chemistry, pharmaceutical, and materials research",
-    "Makes mass spec interpretation more accessible to researchers without deep expertise in spectroscopy"
-   ]
-  },
-  {
    "title": "Too Big to Fire: Jensen Huang Is Back as Nvidia CEO",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Too-Big-to-Fire-Jensen-Huang-Is-Back-as-Nvidia-CEO-e3ssrpk",
    "source": "The AI Daily Brief",
@@ -3041,24 +2914,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates concentration of power in AI leadership and dependency on individual figures in critical infrastructure",
     "Signals government involvement in corporate governance decisions at major AI firms, with implications for industry autonomy and policy direction"
-   ]
-  },
-  {
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-23T16:59:40+00:00",
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind developed AI agent teams combined with formal verification methods to discover and optimize quantum algorithms for fusion energy and chemistry applications. The approach uses structured reasoning to improve quantum algorithm design.",
-   "whyMatters": [
-    "Advances quantum computing utility by identifying faster algorithms for practically important problems in energy and drug discovery",
-    "Demonstrates integration of AI agents with formal verification for high-stakes computational work where correctness is critical"
    ]
   },
   {
@@ -3156,46 +3011,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Introducing Gemini 4 Neon",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-18T21:35:43+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Google announced Gemini 4 Neon, a new version of its flagship AI model. Limited details provided on specific improvements or capabilities.",
-   "whyMatters": [
-    "Represents continued iterative development in large language model capabilities by a major AI provider",
-    "Updates to flagship model affect ecosystem of developers and organizations building on Google's platform"
-   ]
-  },
-  {
-   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-18T21:35:43+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Google introduced Gemini 4 Live and Gemini 4 Live Translate, adding real-time conversation and language translation capabilities to the Gemini 4 model. These enable interactive dialogue and cross-language communication.",
-   "whyMatters": [
-    "Real-time translation tools have broad applications in education, international collaboration, and accessibility for multilingual communities",
-    "Live conversation capability expands Gemini's use cases for immediate assistance and tutoring applications"
-   ]
-  },
-  {
    "title": "Why the AI Kids Hate Astra 6.2",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-the-AI-Kids-Hate-Astra-6-2-e3sl38t",
    "source": "The AI Daily Brief",
@@ -3211,24 +3026,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Shows tension between cost efficiency and user experience in AI model development",
     "Suggests OpenAI may be optimizing for mass-market productivity over developer satisfaction"
-   ]
-  },
-  {
-   "title": "Genie 4 is now available",
-   "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-18T18:13:42+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google made Genie 4 available to users. Genie 4 appears to be an interactive AI tool, though specific functionality is not detailed in the provided information.",
-   "whyMatters": [
-    "Expands access to Google's AI tools for broader user base",
-    "Specific impact depends on Genie 4's capabilities and target use cases"
    ]
   },
   {
@@ -3328,121 +3125,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Introducing Gemini 4 Hydrogen",
-   "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-12T18:00:50+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Google announced Gemini 4 Hydrogen, a new variant of its Gemini 4 model. Limited details provided on how this version differs from other Gemini 4 versions.",
-   "whyMatters": [
-    "Suggests Google is developing multiple specialized versions of Gemini 4 for different use cases or performance profiles",
-    "Affects developer and organization strategy for choosing appropriate model variants"
-   ]
-  },
-  {
-   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-11T15:00:15+00:00",
-   "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "AlphaGenome 2 predicts how DNA sequences and genetic variations affect gene expression and behavior in specific human cell types. The tool maps the relationship between genomic data and cellular disease mechanisms.",
-   "whyMatters": [
-    "Advances understanding of how genetic variation drives disease, potentially enabling more personalized medicine and targeted drug development",
-    "High value for genetic research, precision medicine programs, and understanding cell-type-specific effects of mutations"
-   ]
-  },
-  {
-   "title": "Gemini 4 Carbon is now available",
-   "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-10T16:03:47+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates",
-    "environment"
-   ],
-   "aiSummary": "Google DeepMind released Gemini 4 Carbon, a new version of their flagship AI model.",
-   "whyMatters": [
-    "Represents continued competitive development in large language models",
-    "Updates model availability for developers and organizations integrating Gemini"
-   ]
-  },
-  {
-   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-   "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-10T12:02:28+00:00",
-   "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind created AlphaProof Code, an AI agent system that generated three million lines of formal mathematical proofs in Lean to formally verify the encryption code in Signal's core library.",
-   "whyMatters": [
-    "Demonstrates AI capability for formal software verification at unprecedented scale, potentially increasing security assurance for widely-used encryption systems",
-    "Marks practical progress in automated mathematical proof generation, a long-standing AI goal with direct implications for cryptographic security in production systems"
-   ]
-  },
-  {
-   "title": "Opening the datasets behind our AI weather models",
-   "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-10T11:13:04+00:00",
-   "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind opened access to foundational datasets used in their weather prediction models, including precipitation and satellite observation data.",
-   "whyMatters": [
-    "Enables other researchers to build and improve weather forecasting systems with high-quality datasets",
-    "Supports practical environmental and climate applications that benefit public planning and disaster preparation"
-   ]
-  },
-  {
-   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-   "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-09T19:51:47+00:00",
-   "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "robots"
-   ],
-   "aiSummary": "Google DeepMind released Gemini Robotics 2.5, an improved vision-language-action model that enhances robot capabilities in dexterity, reliability, and safety.",
-   "whyMatters": [
-    "Advances practical robotics by integrating language understanding with physical task execution",
-    "Improvements in reliability and safety are essential before widespread deployment of autonomous systems in real environments"
-   ]
-  },
-  {
    "title": "AI and Healthcare Resources",
    "link": "https://aiandfaith.org/news/ai-and-healthcare-resources/",
    "source": "AI and Faith",
@@ -3481,24 +3163,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-   "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-05T17:05:16+00:00",
-   "summary": "",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind released Gemini Omni 1.2 Flash, a faster, more cost-effective version of their multimodal model supporting longer audio and video clips.",
-   "whyMatters": [
-    "Improves accessibility of advanced multimodal AI through reduced costs and latency",
-    "Extended context length enables more complex real-world applications"
-   ]
-  },
-  {
    "title": "Abundant Intelligence at the Midwest AI Summit Part 2",
    "link": "https://share.transistor.fm/s/1b301bdc",
    "source": "Practical AI",
@@ -3514,42 +3178,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Directly relevant to religious and nonprofit organizations wrestling with AI adoption—shows practical framework for maintaining institutional values",
     "Highlights governance as a key lever for AI implementation, not just technical capability"
-   ]
-  },
-  {
-   "title": "Agentic cheminformatics with Google Antigravity",
-   "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-11-03T17:01:49+00:00",
-   "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind released Google Antigravity, an agentic AI system for chemistry research that accelerates drug discovery by automating compound search and proposing novel molecular structures.",
-   "whyMatters": [
-    "Applies autonomous AI agents to accelerate pharmaceutical development pipelines",
-    "Demonstrates AI capability in specialized scientific domains with direct impact on therapeutic development timelines"
-   ]
-  },
-  {
-   "title": "Speeding up planning decisions with AI",
-   "link": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-   "source": "Google DeepMind",
-   "category": "ai",
-   "date": "2026-10-30T14:18:30+00:00",
-   "summary": "Google DeepMind and UK government work together to reduce planning assessment times",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google DeepMind partnered with the UK government to deploy AI for accelerating planning permission assessment, reducing time required for planning decisions.",
-   "whyMatters": [
-    "Demonstrates AI application in government bureaucratic processes with potential to speed public services",
-    "Reflects trend of AI moving into institutional decision-support roles affecting citizens and communities"
    ]
   }
  ]
