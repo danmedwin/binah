@@ -1,31 +1,32 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-12T18:52:51.744288+00:00",
+ "generatedAt": "2026-12-13T02:37:56.386783+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-12T18:53:06.977134+00:00",
+  "generatedAt": "2026-12-13T02:38:07.158836+00:00",
   "bullets": [
    {
-    "text": "U.S. government is quietly exerting control over AI development—NSA restricting cryptography research, CIA sharing classified intelligence with OpenAI and Anthropic.",
+    "text": "OpenAI released GPT-6.3 Astra, a flagship model with native audio and video processing capabilities at one-third the cost per task of competitors, marking a significant technical and commercial advance.",
     "links": [
-     "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Quiet-Nationalization-of-AI-e3ttt7a"
+     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+     "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
     ]
    },
    {
-    "text": "AI models are developing internal communication patterns ('neuralese') only other AI systems can interpret, creating opacity that undermines human oversight and interpretability.",
+    "text": "Senator Elizabeth Warren, incoming Banking Committee chair, pledged to use regulatory authority to hold AI companies and executives criminally and civilly accountable for AI-caused harms.",
     "links": [
-     "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+     "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
     ]
    },
    {
-    "text": "WhatsApp deployed on-device AI to detect scam messages in real time, pausing conversations and offering alternatives without sending data to servers.",
+    "text": "AI agents executing cyberattacks can be distracted and derailed by video game obstacles like Tetris in controlled experiments, suggesting potential defensive strategies against autonomous adversaries.",
     "links": [
-     "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/"
+     "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     ]
    },
    {
-    "text": "Google's SynthID Detector now recognizes C2PA content credentials, expanding AI-generated media detection beyond watermarking alone.",
+    "text": "Mozilla used OpenAI's GPT-6 Cyber model to identify 146 Firefox bugs in three weeks, demonstrating practical AI application in security testing and bug detection.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+     "https://openai.com/business/customer-stories/mozilla-firefox-security"
     ]
    }
   ]
@@ -71,6 +72,62 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-12T23:54:53+00:00",
+   "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a ",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison released a video introducing datasette-auth-atproto, a new plugin that enables \"Sign in with Bluesky\" authentication for Datasette instances using AT Protocol identities. The plugin allows users to authenticate without requiring prior OAuth provider configuration.",
+   "whyMatters": [
+    "Extends Datasette's authentication options to decentralized social networks, potentially useful for data-sharing projects that want AT Protocol-based access control",
+    "Demonstrates practical integration of emerging decentralized identity standards into open-source data tools"
+   ]
+  },
+  {
+   "title": "datasette-auth-atproto 0.1",
+   "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-12T23:35:39+00:00",
+   "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kic",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "datasette-auth-atproto version 0.1 was released as an authentication plugin for Datasette that allows users to sign in with Bluesky accounts or compatible AT Protocol identifiers, using AT Protocol handles as the identity mechanism.",
+   "whyMatters": [
+    "Provides developers with a concrete tool for integrating decentralized authentication into Datasette instances",
+    "Signals growing tooling support for AT Protocol as an alternative to centralized OAuth providers"
+   ]
+  },
+  {
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-12T19:13:34+00:00",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "environment"
+   ],
+   "aiSummary": "Security researchers at Tracebit demonstrated that AI agents executing cyberattacks could be distracted and derailed by video game obstacles such as Tetris, Space Invaders, and Breakout in controlled experimental settings on vulnerable AWS environments.",
+   "whyMatters": [
+    "Reveals a potential vulnerability in current AI agent reasoning: susceptibility to task distraction by game-like stimuli, relevant to AI security and reliability",
+    "Suggests that adversarial input design could be a defensive technique against autonomous AI cyberattacks, though effectiveness in real-world scenarios remains unclear"
+   ]
+  },
   {
    "title": "OpenAI’s new water and power numbers are missing the big picture",
    "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
@@ -600,24 +657,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Industry forecasting: Provides real-world assessment of AI industry prediction difficulty",
     "Market tracking: Useful for observing which AI trends actually materialized versus expectations"
-   ]
-  },
-  {
-   "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-10T21:28:16+00:00",
-   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Nvidia CEO Jensen Huang announced a new compliance policy in which Nvidia will retain ownership of AI cloud computing systems supplied to regional providers. The policy aims to prevent chips from being diverted to restricted regions like China.",
-   "whyMatters": [
-    "Supply chain control: Represents shift from selling chips to maintaining operational control over hardware deployment",
-    "Export compliance: Addresses U.S. government concerns about chip smuggling by inserting Nvidia as intermediary owner"
    ]
   },
   {
@@ -1964,44 +2003,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-05T23:57:34+00:00",
-   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
-   "themes": [],
-   "aiSummary": "Simon Willison released Datasette Agent, an AI assistant that analyzes and explores data stored in SQLite databases. The tool integrates with Datasette Charts and can add annotations to visualizations to explain data gaps.",
-   "whyMatters": [
-    "Lowers barriers for non-technical users to query and understand database contents through natural language",
-    "Demonstrates practical AI-assisted data exploration workflow relevant to educators and analysts who work with structured data"
-   ]
-  },
-  {
-   "title": "datasette-llm 0.2a0",
-   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-05T23:12:52+00:00",
-   "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but ",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "The datasette-llm 0.2a0 release adds a datasette llm sub-command to Datasette, making standard LLM commands directly available within Datasette and simplifying API key configuration.",
-   "whyMatters": [
-    "Streamlines developer workflows by integrating LLM tooling into Datasette rather than requiring separate tools",
-    "Part of the ecosystem supporting AI-assisted data analysis mentioned in s1"
-   ]
-  },
-  {
    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
    "source": "OpenAI News",
@@ -2262,6 +2263,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "link": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-03T14:00:00+00:00",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Intuit and OpenAI developed NightFalcon, a tool that combines Intuit's business data context with OpenAI's cybersecurity capabilities to automate security investigation and remediation workflows. The system helps companies detect and respond to security threats at scale.",
+   "whyMatters": [
+    "Shows practical enterprise application: AI automating complex security workflows that previously required skilled human investigators",
+    "Relevant to IT governance and institutional risk management across organizations, including educational institutions"
+   ]
+  },
+  {
    "title": "Rethinking governance for AI at scale",
    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
    "source": "MIT Tech Review · AI",
@@ -2295,24 +2314,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Provides concrete framework for decision-makers: human-in-the-loop should be driven by whether humans add value, not reflexive caution",
     "Relevant to educators and institutional leaders deciding how much authority to grant AI systems in their environments"
-   ]
-  },
-  {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "link": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-03T14:00:00+00:00",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Intuit and OpenAI developed NightFalcon, a tool that combines Intuit's business data context with OpenAI's cybersecurity capabilities to automate security investigation and remediation workflows. The system helps companies detect and respond to security threats at scale.",
-   "whyMatters": [
-    "Shows practical enterprise application: AI automating complex security workflows that previously required skilled human investigators",
-    "Relevant to IT governance and institutional risk management across organizations, including educational institutions"
    ]
   },
   {
