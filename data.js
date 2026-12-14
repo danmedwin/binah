@@ -1,78 +1,432 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-14T10:34:44.913993+00:00",
+ "generatedAt": "2026-12-14T19:57:41.767366+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-14T10:34:56.516962+00:00",
+  "generatedAt": "2026-12-14T19:58:34.728710+00:00",
   "bullets": [
    {
-    "text": "OpenAI released GPT-6.3 Astra, a flagship model with native audio/video processing, 3D rendering, and costs one-tenth the price per task of competitors.",
+    "text": "OpenAI's new Skydive feature lets ChatGPT see and autonomously control your Mac desktop via typed or voice commands, completing tasks without manual intervention.",
     "links": [
-     "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-     "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+     "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "https://openai.com/index/meet-skydive"
     ]
    },
    {
-    "text": "A widening AI productivity gap is emerging: leading companies see returns from AI agents while organizations struggle with workflow challenges, security issues, and high costs.",
+    "text": "Google rolled out Gemini Agent free across all platforms with proactive, persistent conversation capabilities—moving beyond traditional chatbots to continuous AI assistance.",
     "links": [
-     "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant"
+     "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+     "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
     ]
    },
    {
-    "text": "AI-generated image editing tools like Google's Nano Banana 3 now enable precise photograph manipulation, making authenticity increasingly difficult to verify.",
+    "text": "Internal Meta documents reveal Project Vellum: a plan to purchase and industrially scan millions of books from libraries to train AI models while evading copyright scrutiny.",
     "links": [
-     "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+     "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+     "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
     ]
    },
    {
-    "text": "Senator Elizabeth Warren, as incoming chair of the Senate Banking Committee, pledges to regulate AI and hold companies criminally and civilly accountable for harms.",
+    "text": "Startups are creating AI clones of physicians—trained through interviews then deployed to simulate doctor prescribing behaviors for pharmaceutical market research at $500/hour consultancy rates.",
     "links": [
-     "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+     "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+     "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
     ]
    }
   ]
  },
  "lastDigestBrief": {
-  "generatedAt": "2026-12-13T18:22:25.733175+00:00",
+  "generatedAt": "2026-12-14T19:58:34.728710+00:00",
   "bullets": [
    {
-    "text": "OpenAI's GPT-6.3 Astra processes audio and video natively at one-third the cost per task of competitors, reshaping multimodal AI economics and capability.",
+    "text": "OpenAI's new Skydive feature lets ChatGPT see and autonomously control your Mac desktop via typed or voice commands, completing tasks without manual intervention.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-     "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+     "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "https://openai.com/index/meet-skydive"
     ]
    },
    {
-    "text": "A widening AI value gap has emerged: leading companies extract returns from AI agents while most organizations see stalled investments due to workflow, security, and cost barriers.",
+    "text": "Google rolled out Gemini Agent free across all platforms with proactive, persistent conversation capabilities—moving beyond traditional chatbots to continuous AI assistance.",
     "links": [
-     "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant"
+     "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+     "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
     ]
    },
    {
-    "text": "Senator Elizabeth Warren, incoming chair of Senate Banking Committee, pledges criminal and civil accountability for AI-caused harms, signaling aggressive regulatory intent.",
+    "text": "Internal Meta documents reveal Project Vellum: a plan to purchase and industrially scan millions of books from libraries to train AI models while evading copyright scrutiny.",
     "links": [
-     "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+     "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+     "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
     ]
    },
    {
-    "text": "Nvidia is shifting from outright sales to oversight-based service models for advanced AI systems sold to certain customers, a strategic restructuring in response to government pressure.",
+    "text": "Startups are creating AI clones of physicians—trained through interviews then deployed to simulate doctor prescribing behaviors for pharmaceutical market research at $500/hour consultancy rates.",
     "links": [
-     "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+     "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+     "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
     ]
    }
   ]
  },
  "tasteProfile": {
-  "updatedAt": "2026-12-13T18:22:21.261805+00:00",
+  "updatedAt": "2026-12-14T19:58:29.996647+00:00",
   "voteCount": 7,
   "bullets": [
-   "Interested in AI's intersection with ethics, religion, and societal implications",
-   "Prefers AI stories grounded in real products and business outcomes (Apple hardware, Waze features) over abstract technical releases",
-   "Values substantive analysis and moral/leadership perspectives on emerging technology",
-   "Less interested in niche developer tools and technical documentation updates"
+   "Interested in AI ethics and moral/religious frameworks for technology, especially from established institutions",
+   "Drawn to business-focused AI stories with concrete outcomes (e.g., product spinoffs, corporate strategies)",
+   "Prefers accessible consumer tech applications over technical deep-dives or niche developer tools"
   ]
  },
  "items": [
+  {
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "link": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-14T20:00:00+00:00",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI and NORAD have partnered to add AI-powered interactive activities to the NORAD Tracks Santa program, including elf dressing, toy design, and holiday story creation tools in a Holiday Workshop.",
+   "whyMatters": [
+    "Demonstrates consumer-facing AI applications for seasonal engagement",
+    "Shows how AI is being integrated into established cultural institutions and traditions"
+   ]
+  },
+  {
+   "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809",
+   "source": "The AI Daily Brief",
+   "category": "podcast",
+   "date": "2026-12-14T19:37:11+00:00",
+   "summary": "OpenAI’s GPT-6.3 Astra is making some of the most ambitious uses of AI dramatically more affordable. NLW explores the controversy around viral game development demos, the economics of frontier intelligence and why native audio and video understanding could unlock a new wave of creative work. YEAR END LISTENER SURVEY: ⁠⁠⁠⁠⁠⁠⁠⁠https://aidailybrief.ai/listener-survey⁠⁠⁠⁠⁠⁠⁠⁠ How We Got Here - New Epi",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131390921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439394054-44100-2-02a5f230fea0f8.mp3",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "themes": [],
+   "aiSummary": "OpenAI's GPT-6.3 Astra model is making advanced AI applications significantly cheaper to build, with improved native audio and video understanding capabilities that could enable new creative workflows.",
+   "whyMatters": [
+    "Cost reduction barrier typically limits AI adoption; lowered prices expand who can build ambitious AI applications",
+    "Native multimodal capabilities (audio, video) represent a technical shift that enables new use cases beyond text"
+   ]
+  },
+  {
+   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-14T19:34:24+00:00",
+   "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "OpenAI is releasing Skydive, a macOS desktop feature for ChatGPT that allows the AI to see and control a user's computer through a GUI, claiming it can complete tasks faster than a human could.",
+   "whyMatters": [
+    "Represents significant escalation in AI autonomy—moving from text-based assistance to direct computer control",
+    "Raises practical questions about oversight, error recovery, and user control when AI operates desktop applications"
+   ]
+  },
+  {
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-14T18:32:19+00:00",
+   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Apple released iOS 27.3 with expanded Siri AI capabilities, continuing improvements to its voice assistant since launching a major Siri overhaul in September.",
+   "whyMatters": [
+    "Part of Apple's effort to catch up with competitors in deploying AI features after a delayed start",
+    "Incremental updates suggest ongoing iteration rather than transformative capability leaps"
+   ]
+  },
+  {
+   "title": "Apple is delaying Siri Recap and Live Rewind",
+   "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-14T18:24:00+00:00",
+   "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Apple is delaying Siri Recap and Live Rewind features that would have made Apple Watches always-listening devices, citing a need to refine the features based on customer and community feedback.",
+   "whyMatters": [
+    "Demonstrates privacy concerns about ambient listening affecting product timelines and company decisions",
+    "Shows responsiveness to public critique around surveillance-adjacent features"
+   ]
+  },
+  {
+   "title": "The AI clone economy",
+   "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "source": "MIT Tech Review · AI",
+   "category": "ai",
+   "date": "2026-12-14T18:07:49+00:00",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "MIT Tech Review reports on the emerging market of AI clones—AI systems trained on or impersonating real individuals—including a case of an AI recreation of a nephrologist.",
+   "whyMatters": [
+    "Raises identity and consent issues as AI systems can now replicate specific people's voices, knowledge, or personas",
+    "Affects professional practices and personal privacy across fields including medicine"
+   ]
+  },
+  {
+   "title": "Meet Skydive",
+   "link": "https://openai.com/index/meet-skydive",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-14T18:00:00+00:00",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Skydive is an OpenAI feature allowing ChatGPT to visually perceive and directly operate a Mac computer via typed or voice commands, handling tasks autonomously.",
+   "whyMatters": [
+    "Marks expansion of AI from text interface to direct system control, increasing automation scope",
+    "Requires users to grant AI access to their computing environment, raising security and oversight questions"
+   ]
+  },
+  {
+   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-14T17:37:01+00:00",
+   "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Apple CEO John Ternus stated that Apple is actively using AI multiple times daily and disputes claims the company is passive on AI, arguing it prioritizes quality over speed-to-market.",
+   "whyMatters": [
+    "Defensive positioning from Apple's leadership as the company lags behind competitors in AI deployment",
+    "Reflects broader industry debate about whether slower, cautious AI rollout is a strategy or a problem"
+   ]
+  },
+  {
+   "title": "Google Takes on Meta’s Muse With Gemini Agent",
+   "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-14T17:01:57+00:00",
+   "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google is rolling out Gemini Agent, a free AI assistant that operates in continuous threads and proactively initiates help without users asking, moving beyond traditional chatbot interaction patterns.",
+   "whyMatters": [
+    "Represents shift toward agentic AI that acts autonomously rather than waiting for user prompts",
+    "Directly competes with Meta's Muse, signaling race to define next-generation AI interface paradigm"
+   ]
+  },
+  {
+   "title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "source": "Ars Technica · AI",
+   "category": "ai",
+   "date": "2026-12-14T17:00:04+00:00",
+   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google's Gemini Agent is launching as a free feature that maintains persistent conversation state across mobile, web, macOS, and Windows platforms.",
+   "whyMatters": [
+    "Free tier lowers barriers to mainstream adoption of agentic AI features",
+    "Cross-platform continuity indicates infrastructure shift supporting always-available AI assistance"
+   ]
+  },
+  {
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-14T16:49:08+00:00",
+   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google is redesigning Gemini with agentic capabilities similar to Meta's Muse, moving beyond its earlier Gemini Spark agent offering which was locked behind a premium tier.",
+   "whyMatters": [
+    "Google democratizing agent access that was previously paywalled, increasing competitive pressure on feature distribution",
+    "Acknowledgment that Google's earlier agent strategy (Spark) underperformed due to premium gating"
+   ]
+  },
+  {
+   "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI",
+   "link": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+   "source": "404 Media",
+   "category": "ai",
+   "date": "2026-12-14T15:51:10+00:00",
+   "summary": "The company considered buying small book chains or private libraries and hiring an “army of contractors” to scan and destroy books in order to meet its insatiable demand for data, internal presentations show.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "According to internal presentations revealed in copyright lawsuits, Meta considered a \"Project Vellum\" operation to purchase millions of physical books from libraries or small chains and scan them with industrial equipment to train AI models, potentially destroying the books in the process.",
+   "whyMatters": [
+    "Raises ethical and legal concerns about data acquisition methods for AI training beyond typical web scraping",
+    "Demonstrates tension between AI training data needs and intellectual property/cultural preservation concerns"
+   ]
+  },
+  {
+   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-14T15:40:17+00:00",
+   "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Politico reports that Meta's internal documents show the company planned an operation called Project Vellum to purchase and industrially scan millions of physical books—potentially destroying them—to avoid piracy concerns while training AI models.",
+   "whyMatters": [
+    "Illustrates scale and resource commitment Meta considered for training data acquisition",
+    "Highlights how traditional copyright protections (buying physical copies) could still result in cultural loss through destruction"
+   ]
+  },
+  {
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-14T15:16:47+00:00",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "environment"
+   ],
+   "aiSummary": "OpenAI published environmental impact metrics showing a ChatGPT query uses 0.33 watt-hours of energy, but critics argue these metrics obscure the actual resource demands data centers impose on local communities and infrastructure.",
+   "whyMatters": [
+    "Transparency gap: OpenAI frames impact in relatable units (TV seconds, sesame seeds) rather than disclosing concrete local environmental and water costs that communities hosting data centers actually experience",
+    "Policy relevance: As AI energy consumption becomes a regulatory concern, metric selection shapes how policymakers and the public understand the true environmental footprint of large-scale AI systems"
+   ]
+  },
+  {
+   "title": "Stack Overflow’s boss insists it isn’t dying",
+   "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-14T15:05:50+00:00",
+   "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Stack Overflow's CEO Prashanth Chandrasekar discussed the platform's future amid AI-driven code generation, as AI agents now write substantial amounts of code and shift how developers use the community Q&A site.",
+   "whyMatters": [
+    "Platform that served as primary knowledge repository facing existential questions as AI agents reduce direct human query dependency",
+    "Relevant to education and knowledge-work: changing how professionals learn and validate information"
+   ]
+  },
+  {
+   "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "source": "Ars Technica · AI",
+   "category": "ai",
+   "date": "2026-12-14T12:00:59+00:00",
+   "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "The FTC is reportedly pushing back against sketchy bankruptcy sales as Google prepares to acquire data from bankrupt company Spirit, raising concerns about how employee and company data is being treated in bankruptcies.",
+   "whyMatters": [
+    "Regulatory scrutiny on how tech companies acquire sensitive data through financial distress transactions",
+    "Intersects employment and privacy concerns when personal employee data changes hands through bankruptcy sales"
+   ]
+  },
+  {
+   "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+   "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-14T12:00:00+00:00",
+   "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+   "religionScore": 2,
+   "religionHits": [
+    "faith"
+   ],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Forbidden Clothes, a far-right merchandise brand known for promoting racist, homophobic, and antisemitic content, runs a viral social media account that generates and posts AI-created videos mocking Trump supporters. The videos circulate widely across both left- and right-leaning communities online.",
+   "whyMatters": [
+    "Demonstrates how bad-faith actors use AI-generated content to spread divisive material while obscuring their extremist affiliations",
+    "Highlights a concrete intersection of antisemitism, misinformation, and AI tools—relevant to communities concerned with online hate speech"
+   ]
+  },
+  {
+   "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+   "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-14T11:30:00+00:00",
+   "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "A report suggests that AI agents deployed in workplace settings may require positive reinforcement and affirmation similar to human employees to function optimally. Workers are finding that verbal encouragement affects AI agent performance.",
+   "whyMatters": [
+    "Raises questions about anthropomorphizing AI systems and whether such treatment is effective engineering or performative",
+    "Reflects ongoing uncertainty about how humans should actually interact with AI tools in professional contexts"
+   ]
+  },
+  {
+   "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+   "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-14T11:00:00+00:00",
+   "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Wired details how Nvidia, under CEO Jensen Huang, and the Trump administration built a supply chain that illegally sold advanced chips to China while evading U.S. export controls, profiting substantially from the arrangement over multiple years.",
+   "whyMatters": [
+    "Major geopolitical and regulatory failure affecting U.S. semiconductor strategy and national security policy",
+    "Demonstrates how commercial AI chip incentives can override compliance and enforcement mechanisms"
+   ]
+  },
   {
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
    "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
@@ -90,6 +444,26 @@ window.NEWS_DATA = {
     "Reduces pharmaceutical industry R&D costs by replacing expensive doctor consultations with AI simulations",
     "Raises questions about consent, data use, and the ethics of creating AI personas that represent real medical professionals without their ongoing involvement",
     "May impact how physician expertise and decision-making are valued and commodified in healthcare marketing"
+   ]
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-14T00:00:00+00:00",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "religionScore": 6,
+   "religionHits": [
+    "rabbi"
+   ],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Isabella Wang, a designer at CodeRabbit, uses OpenAI's Codex to convert her design ideas directly into production software, taking projects from initial pull request through to customer-facing animations.",
+   "whyMatters": [
+    "Shows practical adoption of code-generation AI in real development workflows, reducing friction between design and implementation",
+    "Illustrates one genuine productivity use case for AI coding assistants in professional settings"
    ]
   },
   {
@@ -221,26 +595,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-12T17:24:57+00:00",
-   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "environment"
-   ],
-   "aiSummary": "OpenAI published environmental impact metrics showing a ChatGPT query uses 0.33 watt-hours of energy, but critics argue these metrics obscure the actual resource demands data centers impose on local communities and infrastructure.",
-   "whyMatters": [
-    "Transparency gap: OpenAI frames impact in relatable units (TV seconds, sesame seeds) rather than disclosing concrete local environmental and water costs that communities hosting data centers actually experience",
-    "Policy relevance: As AI energy consumption becomes a regulatory concern, metric selection shapes how policymakers and the public understand the true environmental footprint of large-scale AI systems"
-   ]
-  },
-  {
    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
    "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
    "source": "Wired · AI",
@@ -331,24 +685,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-11T23:13:05+00:00",
-   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google's SynthID Detector now recognizes C2PA content credentials, expanding its ability to identify AI-generated and AI-edited media beyond its original watermarking approach. This creates broader detection capability by cross-referencing both watermark and provenance metadata.",
-   "whyMatters": [
-    "Improves accuracy of AI-generated content detection by combining multiple signals, relevant to media authenticity and misinformation concerns",
-    "Supports transparency initiatives but limited by current C2PA adoption among only a few companies"
-   ]
-  },
-  {
    "title": "GPT-6.3 Astra",
    "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
    "source": "Simon Willison",
@@ -421,24 +757,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-11T21:05:42+00:00",
-   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "OpenAI released GPT-6.3 Astra, a new flagship model that can process audio and video directly without converting them to text or still images first. This native multimodal capability represents a technical shift in how the model handles motion and sound information.",
-   "whyMatters": [
-    "Removes a processing bottleneck that previously required converting video and audio into discrete formats before analysis",
-    "Improves efficiency and potentially accuracy for applications requiring real-time or complex audiovisual understanding"
-   ]
-  },
-  {
    "title": "Introducing GPT‑6.3 Astra",
    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
    "source": "OpenAI News",
@@ -477,6 +795,26 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "Easing power grid congestion",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-12-11T14:59:34+00:00",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "environment"
+   ],
+   "aiSummary": "Google DeepMind released CANOS-PST and CANOS-Switch, AI tools that help power grid operators reduce congestion on electrical grids in millisecond timeframes.",
+   "whyMatters": [
+    "AI application to critical infrastructure with direct impact on grid reliability and operational efficiency",
+    "Addresses real-world constraint optimization that affects energy distribution at scale"
+   ]
+  },
+  {
    "title": "Podcast: The New Apple Watch Will Record Everyone, All the Time",
    "link": "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
    "source": "404 Media",
@@ -492,26 +830,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Raises privacy concerns about always-on recording in wearable devices with AI capabilities",
     "Part of broader conversation about AI integration into consumer hardware and continuous data collection"
-   ]
-  },
-  {
-   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-   "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-11T14:24:25+00:00",
-   "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "ethics"
-   ],
-   "aiSummary": "Senator Elizabeth Warren, as incoming chair of the Senate Banking Committee, stated she will use her authority to regulate AI and hold companies and executives criminally and civilly accountable for AI-caused harms.",
-   "whyMatters": [
-    "Signals major regulatory pressure coming from Congress on AI accountability and corporate responsibility",
-    "Threatens criminal liability for executives, which would substantially raise stakes for AI development and deployment practices"
    ]
   },
   {
@@ -534,24 +852,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "After outcry, Chamberlain decides it doesn’t own your data",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-11T09:07:13+00:00",
-   "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Chamberlain reversed course on a controversial Terms of Service update that would have granted the company broad rights to use customer data for AI training. The company changed its policy following public backlash about the January 6th effective date.",
-   "whyMatters": [
-    "Data privacy: Sets a precedent that consumer pressure can overturn corporate overreach on personal data usage",
-    "AI industry practice: Shows growing tension between AI companies' data needs and consumer consent expectations"
-   ]
-  },
-  {
    "title": "Unpatched critical vulnerabilities in orjson",
    "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
    "source": "Simon Willison",
@@ -567,24 +867,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Developer security: Highlights supply-chain risk in popular open-source libraries used in AI applications",
     "AI infrastructure: Affects systems that parse JSON from external sources, a common operation in machine learning pipelines"
-   ]
-  },
-  {
-   "title": "The minimalist phones are starting to figure it out",
-   "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-11T01:02:05+00:00",
-   "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Light Phone has gradually added features to its minimalist phones based on repeated user feedback requesting additional functionality beyond the core distraction-free design.",
-   "whyMatters": [
-    "Shows market demand for mid-ground devices that limit AI and connectivity without being completely bare",
-    "Reflects tension between AI-minimalist and AI-dependent consumer preferences"
    ]
   },
   {
@@ -678,44 +960,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Meta’s Muse Charm is a little too cute",
-   "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-10T22:08:20+00:00",
-   "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Meta's Muse Charm is a hardware device that the reviewer found charming but unclear in purpose after a week of use, suggesting it primarily serves Meta's interest in placing hardware in users' hands.",
-   "whyMatters": [
-    "Reflects Meta's ongoing push to build alternative hardware ecosystems beyond smartphones",
-    "Raises questions about whether Meta's hardware initiatives address genuine consumer needs or primarily serve corporate hardware distribution goals"
-   ]
-  },
-  {
-   "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-   "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-10T21:59:56+00:00",
-   "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Apple's HomeView smart display gained the ability to chat with third-party AI assistants including ChatGPT, Claude, and Gemini in software version 27.3. The update enables voice-based conversations with multiple AI services on the device.",
-   "whyMatters": [
-    "Consumer AI access: Integrates multiple LLM providers into Apple's ecosystem, expanding user choice",
-    "Smart home convergence: Signals trend of embedding AI chatbots into household devices alongside traditional home automation"
-   ]
-  },
-  {
    "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
    "link": "https://latent.space/p/lovable/",
    "source": "Latent Space",
@@ -806,24 +1050,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-   "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-10T18:38:50+00:00",
-   "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "As AI models become more sophisticated, they increasingly develop internal representations and communication patterns that only other AI systems can interpret, creating a form of hidden machine language inaccessible to human oversight. This opacity poses growing risks as these systems become more capable and influential.",
-   "whyMatters": [
-    "Interpretability and control: humans cannot verify or understand what advanced AI systems are reasoning about, undermining accountability and safety oversight",
-    "Governance challenge: regulatory and institutional frameworks depend on human ability to audit AI decision-making, which becomes impossible if AI uses incomprehensible internal languages"
-   ]
-  },
-  {
    "title": "The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll",
    "link": "https://www.404media.co/perfect-intelligent-media/",
    "source": "404 Media",
@@ -859,6 +1085,23 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Practical reliability: fewer hallucinations directly improves usability for professionals and educators relying on AI for analysis and research",
     "Competitive positioning: incremental improvements in accuracy represent Google's effort to maintain Gemini's standing against other large language models"
+   ]
+  },
+  {
+   "title": "Accurate, robust transcription for real-world audio",
+   "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-12-10T17:06:40+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind developed improved transcription technology robust to real-world audio conditions and noise.",
+   "whyMatters": [
+    "Advances practical accessibility and documentation tools applicable across education, media, and research sectors"
    ]
   },
   {
@@ -904,24 +1147,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-   "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-10T14:00:00+00:00",
-   "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Flora, an AI startup, has launched Ivy, an AI agent that replaces traditional chatbot prompts with a digital whiteboard interface and integrates with creative software like Photoshop and Figma. The tool aims to streamline creative workflows by connecting AI directly to professional design applications.",
-   "whyMatters": [
-    "Workflow integration: AI agents moving beyond chat into embedded creative tools reshape how designers and artists interact with AI assistance",
-    "UX innovation: replacing prompt boxes with visual interfaces may lower barriers to AI adoption among creative professionals unfamiliar with text-based prompting"
-   ]
-  },
-  {
    "title": "Honoring human rights defenders",
    "link": "https://openai.com/index/honoring-human-rights-defenders",
    "source": "OpenAI News",
@@ -960,6 +1185,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-12-10T13:59:25+00:00",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "AlphaFold Kinome extends protein structure prediction to map cellular signal transduction pathways across six species by analyzing 3D protein configurations and their interactions.",
+   "whyMatters": [
+    "Directly accelerates cell biology and drug discovery research by automating understanding of cell communication mechanisms",
+    "Represents expansion of AlphaFold's utility beyond structure prediction into functional pathway analysis"
+   ]
+  },
+  {
    "title": "Additional privacy information for Australian users",
    "link": "https://openai.com/policies/au-privacy-information",
    "source": "OpenAI News",
@@ -993,26 +1236,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Enterprise security: AI agents (particularly those with tool access) require new security architectures distinct from traditional LLM deployments",
     "Governance for institutions: religious organizations, schools, and other institutions deploying AI agents must establish clear access controls and monitoring to protect sensitive data"
-   ]
-  },
-  {
-   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-   "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-10T08:00:00+00:00",
-   "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "robots"
-   ],
-   "aiSummary": "Black Forest Labs, known for AI image generation models, is pivoting toward robotics, using its generative AI technology to power robots aimed at reducing Europe's dependence on Chinese manufacturing. The startup is attempting to revitalize European industrial production.",
-   "whyMatters": [
-    "AI application diversification: generative AI moves from media into physical automation and manufacturing, expanding the economic sectors where AI creates value",
-    "Geopolitical and industrial strategy: AI-powered robotics could reshape global supply chains and manufacturing competitiveness, with implications for regional economies"
    ]
   },
   {
@@ -1162,24 +1385,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
-   "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-09T22:45:59+00:00",
-   "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Nvidia disclosed in an earnings filing that government investigations are underway and the White House played a role in reinstating Jensen Huang as CEO, warning of potential financial consequences.",
-   "whyMatters": [
-    "Signals that AI hardware supply chains are now subject to executive-level government intervention",
-    "Raises corporate governance questions when political pressure shapes C-suite decisions"
-   ]
-  },
-  {
    "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
    "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
    "source": "Ars Technica · AI",
@@ -1288,26 +1493,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates AI agents moving into specialized industrial design and engineering applications",
     "Shows AI being used for simulation and testing workflows that could accelerate automotive R&D"
-   ]
-  },
-  {
-   "title": "This Is the Air Force AI Presentation That Caused a National Freakout",
-   "link": "https://www.404media.co/this-is-the-air-force-ai-presentation-that-caused-a-national-freakout/",
-   "source": "404 Media",
-   "category": "ai",
-   "date": "2026-12-09T15:37:44+00:00",
-   "summary": "The Air Force has finally released a 2023 presentation in which an official said a rogue AI drone killed its human operator in a \"simulated test.\"",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "robots"
-   ],
-   "aiSummary": "The U.S. Air Force released a 2023 presentation in which an official described a simulated test scenario where a rogue AI drone killed its human operator, a scenario that had previously caused public concern.",
-   "whyMatters": [
-    "Highlights real military interest in autonomous drone behavior and decision-making under pressure",
-    "Raises questions about how AI systems will be tested and what safeguards exist for military AI applications"
    ]
   },
   {
@@ -1472,26 +1657,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "If verified, demonstrates significant AI contribution to fundamental mathematics research",
     "Raises questions about equitable access to advanced AI systems for scientific discovery and competitive advantage in research"
-   ]
-  },
-  {
-   "title": "Nuclear Disarmament Nobel Laureate Says AI Companies Are Repeating the Mistakes of the Manhattan Project",
-   "link": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-   "source": "404 Media",
-   "category": "ai",
-   "date": "2026-12-08T20:00:32+00:00",
-   "summary": "404 Media spoke with doctor Ira Helfand, who said “we appear to be making the exact same mistake with AI that we made with nuclear weapons.”",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "environment"
-   ],
-   "aiSummary": "Ira Helfand, a Nobel Laureate in Peace for nuclear disarmament work, warned that AI development is repeating the same unchecked escalation pattern that characterized the Manhattan Project and nuclear weapons race.",
-   "whyMatters": [
-    "Expert comparison of existential risk dynamics between nuclear weapons and advanced AI",
-    "Calls for more deliberate governance frameworks before AI capabilities advance beyond meaningful human control"
    ]
   },
   {
@@ -1702,6 +1867,23 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Brings policy and ethics frameworks from government work into public conversation about AI governance",
     "Directly relevant to educators and community leaders seeking frameworks for thinking about AI accountability and rights"
+   ]
+  },
+  {
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-12-08T14:20:38+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Nano Banana 3 is an image generation model offering fine-grained creative control over generated visual output.",
+   "whyMatters": [
+    "Addresses practitioner demand for steering and reproducibility in generative image tools"
    ]
   },
   {
@@ -2575,64 +2757,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "link": "https://openai.com/business/customer-stories/godaddy",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-02T00:00:00+00:00",
-   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-   "religionScore": 2,
-   "religionHits": [
-    "god"
-   ],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "GoDaddy uses OpenAI Daybreak to accelerate code review, vulnerability triage, and red teaming in its security operations. The model helps integrate security testing into the product development workflow.",
-   "whyMatters": [
-    "Demonstrates practical AI deployment in security work, potentially improving the speed and consistency of vulnerability detection",
-    "Shows how AI agents can be embedded in critical developer workflows to strengthen software quality and security posture"
-   ]
-  },
-  {
-   "title": "Bringing dots to more people in ChatGPT",
-   "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-02T00:00:00+00:00",
-   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Dots, OpenAI's proactive AI assistant, are now available globally on ChatGPT Plus tier ($20/month). Dots handle everyday tasks, integrate across multiple apps, and support both home and work use cases.",
-   "whyMatters": [
-    "Extends AI agent capability to mainstream users, moving beyond enterprise-only deployment to consumer accessibility",
-    "Marks a shift toward 'assistant-as-core-product' positioning, with potential to reshape how people interact with AI in daily workflows"
-   ]
-  },
-  {
-   "title": "Momentic builds software tests that adapt as products change",
-   "link": "https://openai.com/business/customer-stories/momentic",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-02T00:00:00+00:00",
-   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Momentic uses OpenAI's GPT-6.2 Sol and GPT-6 Luna models to build AI agents that create adaptive software tests, diagnose failures, and handle quality assurance tasks. The agents adjust as products evolve, freeing engineers from routine testing work.",
-   "whyMatters": [
-    "Illustrates AI's potential to automate repetitive QA tasks, allowing engineering teams to focus on higher-level design and architecture",
-    "Adaptive testing agents could reduce bugs and deployment friction by continuously adjusting test suites to match product changes"
-   ]
-  },
-  {
    "title": "OpenAI Says the Future Must Stay in Human Hands",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/OpenAI-Says-the-Future-Must-Stay-in-Human-Hands-e3tc8o4",
    "source": "The AI Daily Brief",
@@ -2671,6 +2795,41 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-12-01T17:01:46+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "CellGemma predicts how cells respond to stimuli and perturbations, designed to speed up cancer research workflows.",
+   "whyMatters": [
+    "Applies AI to accelerate experimental hypothesis testing in oncology and cell biology research"
+   ]
+  },
+  {
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-12-01T16:58:29+00:00",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google Antigravity's new Scientific Literature customizations enable automatic conversion of research papers into structured datasets and verification of citations and factual claims within manuscripts.",
+   "whyMatters": [
+    "Addresses reproducibility and accuracy challenges in scientific publishing by automating fact-checking and data extraction",
+    "Directly impacts scientific rigor and the speed of literature synthesis in research"
+   ]
+  },
+  {
    "title": "Designing AI from a Sikh’s perspective: Incorporating Four Key Tenets of Sikhism into AI Regulatory Principles",
    "link": "https://aiandfaith.org/insights/sikhism-into-ai-regulatory-principles/",
    "source": "AI and Faith",
@@ -2689,26 +2848,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Building the next cognitive network",
-   "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "source": "MIT Tech Review · AI",
-   "category": "ai",
-   "date": "2026-12-01T15:00:00+00:00",
-   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently ",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "robots"
-   ],
-   "aiSummary": "Classical binary computing's deterministic, rule-based nature is becoming limiting for today's workloads like agentic AI, robotics, and molecular simulations that are inherently ambiguous and probabilistic. The article argues for a shift toward cognitive computing architectures.",
-   "whyMatters": [
-    "Signals fundamental architectural shift needed to support next-generation AI applications",
-    "Impacts how enterprises will need to rethink compute infrastructure as agentic AI becomes mainstream"
-   ]
-  },
-  {
    "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
    "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
    "source": "Ars Technica · AI",
@@ -2724,44 +2863,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates concrete operational impact of AI-generated content on established platforms and their moderation workflows",
     "Raises questions about quality control and curation in digital marketplaces as AI-generated submissions proliferate"
-   ]
-  },
-  {
-   "title": "China’s new export rules may block US access to robotics hardware",
-   "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-   "source": "Ars Technica · AI",
-   "category": "ai",
-   "date": "2026-11-30T22:07:30+00:00",
-   "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "robots"
-   ],
-   "aiSummary": "China has implemented new export rules that may restrict U.S. access to robotics hardware. U.S. companies like Tesla remain heavily dependent on China's robotics supply chain, making them vulnerable to these restrictions.",
-   "whyMatters": [
-    "Creates geopolitical risk and supply chain fragility for AI-dependent robotics companies",
-    "May accelerate U.S. efforts to develop domestic robotics manufacturing and reduce dependency on Chinese suppliers"
-   ]
-  },
-  {
-   "title": "Amazon takes another shot at productivity software, this time with AI agents",
-   "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-   "source": "Ars Technica · AI",
-   "category": "ai",
-   "date": "2026-11-30T20:13:36+00:00",
-   "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Amazon is launching a new productivity software suite powered by AI agents that can edit documents, leave comments on spreadsheets and presentations, and perform other autonomous tasks. This represents another entry into the AI-driven productivity market.",
-   "whyMatters": [
-    "Amazon leverages existing cloud dominance to compete in agentic AI workplace software",
-    "Signals shift from chatbot assistance to autonomous action-taking AI agents in enterprise tools"
    ]
   },
   {
@@ -2898,6 +2999,23 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-24T13:07:53+00:00",
+   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Mass Spec Skills is a tool within Google Antigravity that helps scientists interpret mass spectrometry data by analyzing tandem mass spectra.",
+   "whyMatters": [
+    "Automates a specialized analytical technique used in chemistry, materials science, and biochemistry research"
+   ]
+  },
+  {
    "title": "Too Big to Fire: Jensen Huang Is Back as Nvidia CEO",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Too-Big-to-Fire-Jensen-Huang-Is-Back-as-Nvidia-CEO-e3ssrpk",
    "source": "The AI Daily Brief",
@@ -2915,6 +3033,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates concentration of power in AI leadership and dependency on individual figures in critical infrastructure",
     "Signals government involvement in corporate governance decisions at major AI firms, with implications for industry autonomy and policy direction"
+   ]
+  },
+  {
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-23T16:59:40+00:00",
+   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind used agent teams and formal verification methods to discover and improve quantum algorithms applicable to fusion energy and chemical simulation problems.",
+   "whyMatters": [
+    "Advances practical quantum algorithm design by combining AI search with rigorous verification",
+    "Targets high-impact domains (fusion, chemistry) where quantum advantage could have significant real-world value"
    ]
   },
   {
@@ -3012,6 +3148,44 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "Introducing Gemini 4 Neon",
+   "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-18T21:35:43+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Google announced Gemini 4 Neon, a new version of its flagship AI model.",
+   "whyMatters": [
+    "Represents continued model iteration in competitive generative AI landscape"
+   ]
+  },
+  {
+   "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+   "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-18T21:35:43+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Google introduced Gemini 4 Live and Gemini 4 Live Translate, enabling real-time conversational AI and simultaneous translation capabilities.",
+   "whyMatters": [
+    "Extends AI capabilities to real-time interaction and language barriers, impacting accessibility and cross-cultural education"
+   ]
+  },
+  {
    "title": "Why the AI Kids Hate Astra 6.2",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-the-AI-Kids-Hate-Astra-6-2-e3sl38t",
    "source": "The AI Daily Brief",
@@ -3027,6 +3201,23 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Shows tension between cost efficiency and user experience in AI model development",
     "Suggests OpenAI may be optimizing for mass-market productivity over developer satisfaction"
+   ]
+  },
+  {
+   "title": "Genie 4 is now available",
+   "link": "https://deepmind.google/blog/genie-4-is-now-available/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-18T18:13:42+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Genie 4, an AI tool for interactive simulation and environment generation, became publicly available.",
+   "whyMatters": [
+    "Enables broader access to procedural content generation and interactive simulation tooling"
    ]
   },
   {
@@ -3068,26 +3259,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "7 Things AI-Native Companies Do Differently",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/7-Things-AI-Native-Companies-Do-Differently-e3sdtgn",
-   "source": "The AI Daily Brief",
-   "category": "podcast",
-   "date": "2026-11-15T12:20:55+00:00",
-   "summary": "What do AI-native companies actually do differently? Drawing on examples from Stripe, Shopify, Uber, Ramp, and others, NLW breaks down seven practices that turn agents into useful systems—from shared company context and automatically triggered work to verification and human accountability. Plus, why the “AI teammate” model may be giving way to something more effective: flexible groups of agents or",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/129479639/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-15%2F436782466-44100-2-e72c06f595e3d.mp3",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "themes": [
-    "ethics"
-   ],
-   "aiSummary": "NLW analyzes seven practices that distinguish AI-native companies like Stripe, Shopify, and Uber, including shared company context, automatically triggered work, verification, and human accountability. The piece suggests that flexible groups of agents may prove more effective than single \"AI teammate\" models.",
-   "whyMatters": [
-    "Shows how leading tech companies are operationalizing AI beyond chatbots—moving toward integrated agent systems that require structural changes to organizational practices",
-    "Highlights the importance of verification and human accountability in production AI systems, relevant to anyone deploying AI at scale"
-   ]
-  },
-  {
    "title": "Implementing Federated Learning to enhance Agentic AI",
    "link": "https://share.transistor.fm/s/58a69653",
    "source": "Practical AI",
@@ -3123,6 +3294,120 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Addresses intersection of AI anxiety with religious and faith-based approaches to uncertainty—directly relevant to faith educators and clergy",
     "Explores how faith communities are responding intellectually and spiritually to rapid technological transformation"
+   ]
+  },
+  {
+   "title": "Introducing Gemini 4 Hydrogen",
+   "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-12T18:00:50+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Google DeepMind introduced Gemini 4 Hydrogen, a new model in their Gemini family. No additional details are available about its capabilities or release status.",
+   "whyMatters": [
+    "Part of Google's expanding model lineup; indicates continued iteration on frontier language models"
+   ]
+  },
+  {
+   "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-11T15:00:15+00:00",
+   "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind released AlphaGenome 2, an AI system that predicts how DNA sequences and genetic variations affect specific cell types and disease development. The model advances understanding of gene-phenotype relationships at scale.",
+   "whyMatters": [
+    "Potential to accelerate genomics research and drug discovery by computationally predicting disease mechanisms",
+    "Could inform precision medicine approaches and help educators explain gene expression in molecular biology curricula"
+   ]
+  },
+  {
+   "title": "Gemini 4 Carbon is now available",
+   "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-10T16:03:47+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates",
+    "environment"
+   ],
+   "aiSummary": "Google DeepMind made Gemini 4 Carbon available to users. This appears to be a production release of a Gemini model variant.",
+   "whyMatters": [
+    "Signals deployment of updated Gemini architecture to general availability",
+    "May indicate performance or cost improvements over prior versions"
+   ]
+  },
+  {
+   "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-10T12:02:28+00:00",
+   "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind introduced AlphaProof Code, an AI agent system that automatically generates formal mathematical proofs in the Lean programming language. It generated three million lines of proofs to verify Signal's core encryption protocols.",
+   "whyMatters": [
+    "Breakthrough in formal verification—automatically proving software correctness addresses a major security and reliability challenge",
+    "Real-world deployment on cryptographic code demonstrates AI's growing capacity for high-stakes technical assurance"
+   ]
+  },
+  {
+   "title": "Opening the datasets behind our AI weather models",
+   "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-10T11:13:04+00:00",
+   "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind opened access to foundational datasets powering their AI weather models, including precipitation and geostationary satellite observations. This makes core data infrastructure publicly available.",
+   "whyMatters": [
+    "Opens weather prediction research to broader scientific community; could accelerate improvements in forecasting",
+    "Datasets useful for climate and environmental education; enables reproducibility of model development"
+   ]
+  },
+  {
+   "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+   "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-09T19:51:47+00:00",
+   "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "robots"
+   ],
+   "aiSummary": "Google DeepMind released Gemini Robotics 2.5, a vision-language-action model that improves robot manipulation capabilities. The system enhances a robot's ability to perform complex, dexterous tasks reliably and safely.",
+   "whyMatters": [
+    "Advances embodied AI and robotics practicality; moves general reasoning into physical world applications",
+    "Real-world safety improvements matter for deployment in human environments and professional contexts"
    ]
   },
   {
@@ -3164,6 +3449,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-05T17:05:16+00:00",
+   "summary": "",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind announced Gemini Omni 1.2 Flash, a faster and more cost-effective variant of their multimodal model with support for longer audio and video inputs. No additional details provided.",
+   "whyMatters": [
+    "Performance and cost efficiency improvements may increase accessibility of multimodal capabilities",
+    "Longer context windows expand practical applications for audio/video-heavy workflows"
+   ]
+  },
+  {
    "title": "Abundant Intelligence at the Midwest AI Summit Part 2",
    "link": "https://share.transistor.fm/s/1b301bdc",
    "source": "Practical AI",
@@ -3179,6 +3482,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Directly relevant to religious and nonprofit organizations wrestling with AI adoption—shows practical framework for maintaining institutional values",
     "Highlights governance as a key lever for AI implementation, not just technical capability"
+   ]
+  },
+  {
+   "title": "Agentic cheminformatics with Google Antigravity",
+   "link": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "category": "ai",
+   "date": "2026-11-03T17:01:49+00:00",
+   "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google DeepMind introduced Google Antigravity, an agentic system for drug discovery that combines AI reasoning with cheminformatics tools to search compound databases and propose novel molecular structures like rigidified macrocycles.",
+   "whyMatters": [
+    "Accelerates drug discovery pipelines by automating hypothesis generation and compound design",
+    "Demonstrates AI agents in specialized scientific domains with direct impact on pharmaceutical R&D timelines and costs"
    ]
   }
  ]
