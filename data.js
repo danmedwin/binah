@@ -1,33 +1,33 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-13T19:47:22.616607+00:00",
+ "generatedAt": "2026-12-14T10:34:44.913993+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-13T19:47:26.871172+00:00",
+  "generatedAt": "2026-12-14T10:34:56.516962+00:00",
   "bullets": [
    {
-    "text": "OpenAI's GPT-6.3 Astra cuts inference costs by 66% while adding native audio and video processing, reshaping the economics of enterprise AI deployment.",
+    "text": "OpenAI released GPT-6.3 Astra, a flagship model with native audio/video processing, 3D rendering, and costs one-tenth the price per task of competitors.",
     "links": [
      "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+     "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+     "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
     ]
    },
    {
-    "text": "AI-generated content increasingly mimics reality—Google's image editing and detection systems now struggle to distinguish edited photos from authentic ones, raising verification challenges.",
+    "text": "A widening AI productivity gap is emerging: leading companies see returns from AI agents while organizations struggle with workflow challenges, security issues, and high costs.",
     "links": [
-     "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-     "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+     "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant"
     ]
    },
    {
-    "text": "A meaningful AI pause has moved from theoretical debate to concrete policy proposals from leading labs, with shifting attitudes among Silicon Valley's accelerationist faction.",
+    "text": "AI-generated image editing tools like Google's Nano Banana 3 now enable precise photograph manipulation, making authenticity increasingly difficult to verify.",
     "links": [
-     "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98"
+     "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
     ]
    },
    {
-    "text": "Nvidia is shifting from selling advanced chips outright to maintaining operational oversight of customer systems—a structural business change driven by U.S. government pressure.",
+    "text": "Senator Elizabeth Warren, as incoming chair of the Senate Banking Committee, pledges to regulate AI and hold companies criminally and civilly accountable for harms.",
     "links": [
-     "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+     "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
     ]
    }
   ]
@@ -73,6 +73,61 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "source": "MIT Tech Review · AI",
+   "category": "ai",
+   "date": "2026-12-14T10:00:00+00:00",
+   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Startups are offering pharmaceutical companies a cheaper alternative to traditional market research by creating AI clones of doctors through interviews, then using those clones to simulate doctor interactions and prescribing behaviors. This approach aims to replace or supplement the billions of dollars drug companies currently spend annually on direct doctor consultations for understanding prescription patterns.",
+   "whyMatters": [
+    "Reduces pharmaceutical industry R&D costs by replacing expensive doctor consultations with AI simulations",
+    "Raises questions about consent, data use, and the ethics of creating AI personas that represent real medical professionals without their ongoing involvement",
+    "May impact how physician expertise and decision-making are valued and commodified in healthcare marketing"
+   ]
+  },
+  {
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-13T23:45:15+00:00",
+   "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison added a video command to shot-scraper, a CLI tool for taking screenshots and automating web interactions, allowing users to record videos of automated browser actions using YAML-formatted descriptions. This feature enables AI agents and developers to programmatically document their work by capturing on-screen activity.",
+   "whyMatters": [
+    "Provides tooling for AI agents to visually demonstrate their capabilities and workflows",
+    "Useful for developers and educators who want to create tutorials or documentation of web automation tasks"
+   ]
+  },
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-13T22:16:51+00:00",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+   "themes": [],
+   "aiSummary": "OpenAI's new GPT-6.3 Astra model, available for less than 48 hours, is showing strong capabilities in 2D and 3D animation and video generation, with users already sharing examples of creative outputs. The model appears to excel at visual content creation compared to its predecessors.",
+   "whyMatters": [
+    "Marks a significant advancement in multimodal AI capabilities for creative and 3D content generation",
+    "May impact workflows for educators, designers, and content creators who currently use specialized animation and modeling software"
+   ]
+  },
   {
    "title": "The AI Gap Is Becoming a Chasm",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant",
@@ -1928,24 +1983,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Datasette release notes to Markdown",
-   "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-07T02:22:36+00:00",
-   "summary": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredText to Markdown. I had previously used my Rich text to Markdown tool for this - copying the rendered release notes in to ",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/release-notes-to-markdown.webp",
-   "themes": [],
-   "aiSummary": "Simon Willison created a tool that converts Datasette's changelog from reStructuredText format to Markdown for easier publishing through GitHub's releases feature.",
-   "whyMatters": [
-    "Represents practical developer tooling for documentation management",
-    "Shows open-source developer solving specific workflow problem with automation"
-   ]
-  },
-  {
    "title": "The Case for AI Systems Engineering",
    "link": "https://latent.space/p/aisys/",
    "source": "Latent Space",
@@ -1961,24 +1998,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Reflects growing maturity in AI industry thinking—moving from model-centric to production-system concerns",
     "Relevant to practitioners building real AI applications who need frameworks for thinking about reliability, scalability, and integration challenges"
-   ]
-  },
-  {
-   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-   "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-06T21:40:29+00:00",
-   "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more ",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Simon Willison demonstrates Datasette Apps, a feature allowing developers to build custom HTML and JavaScript interfaces that can query databases through Datasette with sandboxed access, using iNaturalist data as an example.",
-   "whyMatters": [
-    "Lowers barrier for creating data-driven dashboards and tools without full application infrastructure",
-    "Useful for educators and researchers who want to build interactive data exploration tools quickly"
    ]
   },
   {
@@ -2687,24 +2706,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Signals fundamental architectural shift needed to support next-generation AI applications",
     "Impacts how enterprises will need to rethink compute infrastructure as agentic AI becomes mainstream"
-   ]
-  },
-  {
-   "title": "Securing the enterprise with AI detection and response",
-   "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "source": "MIT Tech Review · AI",
-   "category": "ai",
-   "date": "2026-12-01T13:00:00+00:00",
-   "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "An AI agent can search internal files, CRM systems, and email to prepare briefings, but enterprises lack visibility into which specific files, identities, applications, or permissions the agent accessed or whether it overstepped its authority.",
-   "whyMatters": [
-    "Identifies critical security and compliance gap in agentic AI deployment",
-    "Enterprises need detection and response mechanisms for unauthorized AI agent behavior"
    ]
   },
   {
