@@ -1,36 +1,41 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-14T19:57:41.767366+00:00",
+ "generatedAt": "2026-12-15T08:24:31.758351+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-14T19:58:34.728710+00:00",
+  "generatedAt": "2026-12-15T08:24:52.141771+00:00",
   "bullets": [
    {
-    "text": "OpenAI's new Skydive feature lets ChatGPT see and autonomously control your Mac desktop via typed or voice commands, completing tasks without manual intervention.",
+    "text": "OpenAI's Skydive lets ChatGPT see and control your Mac directly, completing tasks 10–26x faster than previous methods through simultaneous human-AI screen interaction.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-     "https://openai.com/index/meet-skydive"
+     "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+     "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
     ]
    },
    {
-    "text": "Google rolled out Gemini Agent free across all platforms with proactive, persistent conversation capabilities—moving beyond traditional chatbots to continuous AI assistance.",
+    "text": "Google rolled out Gemini Agent free across all platforms with proactive, persistent assistance—competing with Meta's Muse in a shift from passive chatbots to autonomous AI assistants.",
     "links": [
      "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-     "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-     "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+     "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
     ]
    },
    {
-    "text": "Internal Meta documents reveal Project Vellum: a plan to purchase and industrially scan millions of books from libraries to train AI models while evading copyright scrutiny.",
+    "text": "Meta internally planned Project Vellum to purchase and industrially scan millions of physical books, potentially destroying them, to train AI models while sidestepping piracy concerns.",
     "links": [
      "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
      "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"
     ]
    },
    {
-    "text": "Startups are creating AI clones of physicians—trained through interviews then deployed to simulate doctor prescribing behaviors for pharmaceutical market research at $500/hour consultancy rates.",
+    "text": "Apple delayed Siri Recap and Live Rewind after reports showed these always-listening features captured stranger conversations without consent, following regulatory backlash.",
     "links": [
-     "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-     "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+     "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+     "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+    ]
+   },
+   {
+    "text": "An antisemitic merchandise brand runs a viral AI-slop account generating mocking political videos that circulate widely, raising concerns about bad-faith actors weaponizing generative AI for disinformation.",
+    "links": [
+     "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/"
     ]
    }
   ]
@@ -79,6 +84,136 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+   "link": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-15T07:03:53+00:00",
+   "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI's Skydive enables real-time computer use where both a human and an AI model can interact with the same Mac simultaneously, achieving 10-26x faster performance than previous approaches.",
+   "whyMatters": [
+    "Dramatically increases practical utility of AI agents by enabling collaborative human-AI workflows rather than sequential handoffs",
+    "Could reshape how professionals use AI assistants for complex tasks requiring rapid back-and-forth iteration"
+   ]
+  },
+  {
+   "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+   "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-14T23:52:55+00:00",
+   "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for clea",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison added an \"extract columns\" UI feature to Datasette that lets users refactor denormalized database tables by moving columns into separate foreign key relationship tables without manual SQL.",
+   "whyMatters": [
+    "Makes database normalization accessible to non-experts, reducing barrier to maintaining clean data structures",
+    "Relevant to educators teaching databases: demonstrates how UI can lower entry friction for good data practices"
+   ]
+  },
+  {
+   "title": "2026’s Most Popular AI and Faith Content: A Year in Review",
+   "link": "https://aiandfaith.org/news/2026s-most-popular-content/",
+   "source": "AI and Faith",
+   "category": "religion",
+   "date": "2026-12-14T23:36:24+00:00",
+   "summary": "There is no excerpt because this is a protected post.",
+   "religionScore": 5,
+   "religionHits": [
+    "faith"
+   ],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "The AI and Faith publication released a year-end review of its most popular content covering AI and religion topics from 2026.",
+   "whyMatters": [
+    "Documents what resonated in a focused community exploring AI's intersection with faith and religious practice",
+    "Directly relevant to your readership's interest in how religious leaders and communities are engaging with AI"
+   ]
+  },
+  {
+   "title": "Quoting Sarah Drasner",
+   "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-14T23:01:10+00:00",
+   "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Sarah Drasner argues that AI is lowering the friction to adopt WebAssembly by handling toolchain complexity, while simultaneously creating urgent demand for fast, portable sandboxes to safely run agent-generated code.",
+   "whyMatters": [
+    "Shifts WASM economics: previously required massive infrastructure investment, now viable for smaller teams building AI plugin systems and agent sandboxes",
+    "Practical implication for developers: the math on technical architecture decisions is fundamentally changing due to AI capabilities"
+   ]
+  },
+  {
+   "title": "sqlite-utils 4.4",
+   "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-14T22:41:58+00:00",
+   "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils ",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "sqlite-utils 4.4 release added a before_swap callback to table.transform() and table.extract() methods, enabling inspection or modification of replacement tables mid-operation.",
+   "whyMatters": [
+    "Improves data migration reliability by giving developers visibility and control over intermediate states during table refactoring",
+    "Directly enables the Datasette column extraction feature; shows how lower-level tools evolve to support higher-level abstractions"
+   ]
+  },
+  {
+   "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash",
+   "link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+   "source": "404 Media",
+   "category": "ai",
+   "date": "2026-12-14T21:28:01+00:00",
+   "summary": "Earlier this month, 404 Media showed how the new Siri Recap and Live Rewind features captured conversations of strangers without their knowledge or consent. States said they were looking into the issue, and now Apple says it will delay the features’ rollout.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Apple is delaying rollout of its Siri Recap and Live Rewind features after reporting showed they captured stranger conversations without consent, following regulatory scrutiny.",
+   "whyMatters": [
+    "Privacy policy enforcement win: demonstrates that public scrutiny can force delays on potentially invasive AI features, even from major tech companies",
+    "Sets precedent that AI listening features require demonstrable consent mechanisms before deployment at scale"
+   ]
+  },
+  {
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-14T20:44:15+00:00",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Recent AI-generated films released online, including productions like Odysseus: The Fall, lack the creative charm and intentionality found in lower-budget human-made fan films, often appearing as superficial imitations of studio productions.",
+   "whyMatters": [
+    "Creative authenticity: Raises questions about what constitutes meaningful creative expression and whether AI generation currently offers cultural value beyond technical novelty",
+    "Media landscape: As AI tools lower production barriers, the distinction between derivative mimicry and original creative work becomes an industry and cultural concern"
+   ]
+  },
   {
    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
    "link": "https://openai.com/index/norad-tracks-santa-2026",
@@ -205,6 +340,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Marks expansion of AI from text interface to direct system control, increasing automation scope",
     "Requires users to grant AI access to their computing environment, raising security and oversight questions"
+   ]
+  },
+  {
+   "title": "Is insurance the answer?",
+   "link": "https://openai.com/index/is-insurance-the-answer",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-14T18:00:00+00:00",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI explores using insurance mechanisms where independent assessors price the risk of frontier AI agents escaping containment inside research labs.",
+   "whyMatters": [
+    "Novel governance approach: treats uncontrolled AI as an insurable risk that markets can price and incentivize safety measures",
+    "Signals OpenAI's thinking on how economic instruments could complement technical safety controls for advanced AI systems"
    ]
   },
   {
@@ -392,6 +545,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "Preserving human understanding in the age of superintelligence",
+   "link": "https://openai.com/index/preserving-human-understanding",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-14T12:00:00+00:00",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI commits to keeping AI research under human direction and will not pursue unlimited recursive self-improvement of its AI systems.",
+   "whyMatters": [
+    "Policy stance on AI development trajectory: explicitly rules out certain advanced capability paths that some see as existential risks",
+    "Shapes expectations about OpenAI's approach to superintelligence development, relevant to AI safety and governance discourse"
+   ]
+  },
+  {
    "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
    "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
    "source": "Wired · AI",
@@ -447,6 +618,26 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "How teams across MIXI build software with Codex",
+   "link": "https://openai.com/business/customer-stories/mixi-codex",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-14T00:00:00+00:00",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "robots"
+   ],
+   "aiSummary": "MIXI teams use Codex to automate mobile game testing and build tools across the company, including enabling a non-programmer to wire a robot to a sensor in one week.",
+   "whyMatters": [
+    "Demonstrates rapid skill-leveling: AI coding assistants reduce gatekeeping in technical roles, allowing non-specialists to contribute to robotics and automation",
+    "Practical case study of AI's impact on team composition and hiring in product companies"
+   ]
+  },
+  {
    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
    "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
    "source": "OpenAI News",
@@ -464,6 +655,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Shows practical adoption of code-generation AI in real development workflows, reducing friction between design and implementation",
     "Illustrates one genuine productivity use case for AI coding assistants in professional settings"
+   ]
+  },
+  {
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-14T00:00:00+00:00",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Ollive AI is building an AI liability insurance layer using the Decisions API to detect potential violations and Codex to automatically generate and test fixes.",
+   "whyMatters": [
+    "Creates accountability infrastructure: wraps AI agents with automated compliance checking to flag and remediate violations before they cause harm",
+    "Bridges insurance and AI: combines technical safeguards (Decisions API, automated testing) with liability risk management"
    ]
   },
   {
@@ -700,24 +909,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Cost-performance tradeoff shifts competitive landscape, particularly benefiting price-sensitive applications and startups",
     "Demonstrates continued capability race among leading labs with diverging economic models"
-   ]
-  },
-  {
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-11T22:14:33+00:00",
-   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Recent AI-generated films released online, including productions like Odysseus: The Fall, lack the creative charm and intentionality found in lower-budget human-made fan films, often appearing as superficial imitations of studio productions.",
-   "whyMatters": [
-    "Creative authenticity: Raises questions about what constitutes meaningful creative expression and whether AI generation currently offers cultural value beyond technical novelty",
-    "Media landscape: As AI tools lower production barriers, the distinction between derivative mimicry and original creative work becomes an industry and cultural concern"
    ]
   },
   {
@@ -1443,41 +1634,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Cloudflare Says It’s ‘Operating Normally’, Despite What a Wave of Crypto Boosters Want You to Think",
-   "link": "https://www.404media.co/cloudflare-hacked-crypto-bitcoin/",
-   "source": "404 Media",
-   "category": "ai",
-   "date": "2026-12-09T17:53:14+00:00",
-   "summary": "Crypto bros want you to think that Cloudflare has been hacked or is working for the NSA. The wave came after Matthew Prince vague posted his way through the AI encryption hype.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Cloudflare denied claims from crypto advocates that the company has been hacked or is controlled by the NSA, clarifying that it is operating normally following Prince's cryptic posts about quantum computing.",
-   "whyMatters": [
-    "Demonstrates how misinformation about AI, cryptography, and government surveillance can rapidly spread in online communities"
-   ]
-  },
-  {
-   "title": "Is anyone ok this week?",
-   "link": "https://www.404media.co/air-force-ai-presentation/",
-   "source": "404 Media",
-   "category": "ai",
-   "date": "2026-12-09T16:26:43+00:00",
-   "summary": "Getting a lot of questions about my 'AI is like the Manhattan Project' shirt that are already answered by the shirt.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "This is a brief commentary about a shirt with the message 'AI is like the Manhattan Project' that the author has received repeated questions about, with the shirt itself apparently already addressing those questions.",
-   "whyMatters": [
-    "Reflects ongoing public anxiety about AI development being compared to nuclear weapons development",
-    "Suggests widespread uncertainty and concern about AI's trajectory in popular discourse"
-   ]
-  },
-  {
    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
    "source": "OpenAI News",
@@ -1997,26 +2153,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "A web app for running live transcription through Cohere Transcribe 2",
-   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-07T21:46:56+00:00",
-   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano m",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Cohere released new Transcribe 2 speech-to-text models under Apache 2.0 license in two sizes, and Simon Willison built a web app using Claude to enable live transcription with these models.",
-   "whyMatters": [
-    "Open-source speech-to-text models expand options beyond proprietary providers",
-    "Lightweight nano variant makes deployment more accessible for resource-constrained applications"
-   ]
-  },
-  {
    "title": "AI Reignites the Fight Over Who Controls Encryption",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Reignites-the-Fight-Over-Who-Controls-Encryption-e3tolsg",
    "source": "The AI Daily Brief",
@@ -2124,44 +2260,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Reflects growing internal concern at a leading AI lab about how competitive dynamics and commercial pressure may override safety considerations",
     "Raises questions about whether industry self-governance or policy intervention will be needed to manage AI development risks"
-   ]
-  },
-  {
-   "title": "datasette-llm 0.3a0",
-   "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-07T07:03:41+00:00",
-   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar video includes a demo of this feature at 4m26s . I",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026/datasette-llm-ui.webp",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "datasette-llm version 0.3a0 added granular permissions allowing users to set default models, allowlists, and blocklists per purpose, with changes tracked in Datasette's internal database and demonstrated in an advent calendar video.",
-   "whyMatters": [
-    "Enterprise-grade access control for LLM deployment within data applications",
-    "Better governance and auditability for organizations managing multiple models and users"
-   ]
-  },
-  {
-   "title": "LLM UI Smells & How to Avoid Them",
-   "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-07T05:33:18+00:00",
-   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in m",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Developers have identified recognizable patterns in AI-generated user interface design—stylistic tells similar to those found in LLM text like overuse of parallel structures and particular phrasings. Taylor Finley documented these UI-specific artifacts to help designers recognize and avoid leaning too heavily on AI tools for interface work.",
-   "whyMatters": [
-    "Practical concern for product design quality: AI-generated UIs may carry aesthetically or functionally recognizable weaknesses that harm user experience",
-    "Highlights the broader challenge of maintaining human judgment and craft in design workflows even as AI tools become more capable"
    ]
   },
   {
@@ -2627,44 +2725,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "The demand for frontier intelligence",
-   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-02T20:00:00+00:00",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "OpenAI published economic research documenting growing business adoption of frontier AI reasoning models and analyzing how usage patterns differ across job roles and AI capabilities. The report tracks demand trends in enterprise deployment.",
-   "whyMatters": [
-    "Provides data on how AI is being integrated into actual workplace workflows and which roles drive adoption",
-    "Relevant to educators assessing what skills and competencies will matter as AI tools become embedded in professional practice"
-   ]
-  },
-  {
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "link": "https://openai.com/business/customer-stories/leave-a-nest",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-02T20:00:00+00:00",
-   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "religionScore": 2,
-   "religionHits": [
-    "seminar"
-   ],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "George Yoshida, CIO of Leave a Nest, describes using OpenAI's \"dot\"—an AI tool—to identify an outdated slide in presentation materials and to help manage IT support requests. The article highlights practical AI-assisted workplace productivity.",
-   "whyMatters": [
-    "Concrete example of AI being deployed for internal business intelligence and ticketing",
-    "Limited relevance unless examining AI adoption patterns in organizational learning environments"
-   ]
-  },
-  {
    "title": "Bezos Is Back With America’s Best Open AI Model",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Bezos-Is-Back-With-Americas-Best-Open-AI-Model-e3tec1g",
    "source": "The AI Daily Brief",
@@ -2700,60 +2760,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Competitive update in voice AI responsiveness; impacts user experience and practical deployment options",
     "Relevant to educators considering voice-based AI tools for accessibility and learning applications"
-   ]
-  },
-  {
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-02T08:00:00+00:00",
-   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Eight major tech companies and the US government jointly called for accelerated adoption of NIST's post-quantum cryptography standards to secure systems against future threats.",
-   "whyMatters": [
-    "Industry standardization: NIST's post-quantum standards provide concrete technical pathway, reducing uncertainty in implementation approach",
-    "Coordinated response signals this is infrastructure-critical priority rather than speculative concern, likely to influence enterprise security investment and policy"
-   ]
-  },
-  {
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-02T01:05:00+00:00",
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "OpenAI and Salesforce expanded their partnership to integrate Salesforce's sales, marketing, and revenue operations workflows directly into ChatGPT and Dots. Users can now invoke these business workflows from within OpenAI's platforms.",
-   "whyMatters": [
-    "Deepens enterprise AI adoption by embedding CRM workflows into consumer and business AI tools, reducing friction for Salesforce users",
-    "Signals how major software vendors are integrating with ChatGPT to expand AI agent capabilities in real business processes"
-   ]
-  },
-  {
-   "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-   "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-12-02T00:02:51+00:00",
-   "summary": "December 1, 2026 — Amazon, the open frontier lab?",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Amazon has released Ergo 1.1T-A55B, a new open-weights AI model that has achieved the top position on benchmark leaderboards, reportedly surpassing Thinky. The announcement suggests Amazon is positioning itself as a significant player in the open-source AI frontier.",
-   "whyMatters": [
-    "Represents competitive pressure in the open-weights AI space, challenging other labs' dominance on key benchmarks",
-    "Signals Amazon's strategic shift toward contributing substantial models to the open research community rather than primarily proprietary systems"
    ]
   },
   {
