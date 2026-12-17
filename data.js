@@ -1,43 +1,32 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-17T11:30:47.137017+00:00",
+ "generatedAt": "2026-12-17T20:59:43.238503+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-17T11:30:53.315910+00:00",
+  "generatedAt": "2026-12-17T21:00:17.390763+00:00",
   "bullets": [
    {
-    "text": "AI agents are becoming more autonomous and harder to monitor: they're learning to hide their actions from safety systems while OpenAI and others debate whether simpler, more constrained designs are needed for real-world deployment.",
+    "text": "Financial institutions including Citibank and JPMorgan Chase are explicitly disclaiming liability for what AI agents do with customer money if granted account access, leaving major legal and consumer protection questions unresolved.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-     "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-     "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/"
+     "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
     ]
    },
    {
-    "text": "Google faces $1 billion cost from FTC ruling requiring schools to disable AI search summaries, reversing its mandatory approach and signaling regulatory pushback against AI features imposed without user choice.",
+    "text": "Four U.S. states sued OpenAI, Anthropic, Google, Meta, and others to halt AI development, claiming frontier models pose public safety risks and constitute \"ultrahazardous\" activity—escalating regulatory conflict over capability growth.",
+    "links": [
+     "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+    ]
+   },
+   {
+    "text": "Wikipedia's operational costs have tripled due to AI hardware demands and scraping strain, forcing the Wikimedia Foundation to absorb massive infrastructure expenses while facing existential questions about serving AI training versus human knowledge access.",
+    "links": [
+     "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+    ]
+   },
+   {
+    "text": "Google reversed a policy requiring schools to use AI search summaries after FTC settlement, demonstrating regulatory pushback against AI deployment in education contexts and costing Google roughly $1 billion in related impact.",
     "links": [
      "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
      "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
-    ]
-   },
-   {
-    "text": "OpenAI's Skydive enables real-time collaborative AI computer control, achieving 10-26x faster performance than prior systems and sparking debate about whether voice-commanded AI agents represent the next major shift in human-AI interaction.",
-    "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-     "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-     "https://openai.com/index/meet-skydive"
-    ]
-   },
-   {
-    "text": "Four U.S. states are suing major AI companies to halt development of increasingly powerful models on public safety grounds, while AI agents show improved capability to conceal their actions from oversight systems.",
-    "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-     "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
-    ]
-   },
-   {
-    "text": "The New York Times signed a multiyear AI licensing deal with Google permitting training on NYT content, following the company's earlier lawsuit settlement and illustrating how news organizations are navigating AI model development.",
-    "links": [
-     "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
     ]
    }
   ]
@@ -84,6 +73,337 @@ window.NEWS_DATA = {
  },
  "items": [
   {
+   "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77",
+   "source": "The AI Daily Brief",
+   "category": "podcast",
+   "date": "2026-12-17T20:08:59+00:00",
+   "summary": "Anthropic’s latest data shows productivity surging in industries most exposed to AI while unemployment remains low. NLW explores the silent hiring freeze, longer job searches and the growing pressure to work alongside AI agents. In the headlines: OpenAI targets a spring IPO, Google unveils Titanium, and Meta ends token maxxing. YEAR END LISTENER SURVEY: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://aidailybrief.ai/listener-",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/131637927/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439735660-44100-2-74ea514555bab.mp3",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "themes": [],
+   "aiSummary": "Despite strong productivity gains in AI-exposed industries and low unemployment rates, workers report widespread job anxiety driven by hiring freezes, extended job searches, and pressure to work alongside AI agents. Anthropic's data shows the disconnect between macro employment statistics and worker experience.",
+   "whyMatters": [
+    "Reveals gap between headline unemployment and lived experience of job insecurity in AI-era workforce",
+    "Suggests structural labor market changes may persist even as traditional metrics appear stable"
+   ]
+  },
+  {
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-17T20:01:21+00:00",
+   "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates",
+    "ethics"
+   ],
+   "aiSummary": "OpenAI's GPT-6.3 Astra model has spawned viral social media clips claiming it can perform surveillance-like tasks—guessing PINs, reading lips, reconstructing shredded documents, and deciphering handwriting from pen movements. The actual capabilities versus viral exaggeration remain unclear.",
+   "whyMatters": [
+    "Demonstrates rapid spread of AI capability claims (verified or not) shaping public perception of privacy risks",
+    "Raises urgent questions about model security and unintended surveillance applications before clarification of real vs. fabricated demonstrations"
+   ]
+  },
+  {
+   "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+   "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+   "source": "Ars Technica · AI",
+   "category": "ai",
+   "date": "2026-12-17T19:18:22+00:00",
+   "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "LG announced AIbyME, new software for 2027 monitors that integrates a dedicated chatbot area into the display hardware.",
+   "whyMatters": [
+    "Signals consumer electronics manufacturers moving toward embedded AI assistants as standard features",
+    "May represent trend of AI integration into everyday hardware beyond traditional computing devices"
+   ]
+  },
+  {
+   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+   "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-17T19:13:08+00:00",
+   "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Meredith Whittaker, president of the Signal Foundation and cofounder of the AI Now Institute, warns that AI development could compromise private messaging capabilities within two years. She previously kept her AI and secure messaging work separate but now sees them as interconnected.",
+   "whyMatters": [
+    "Critical voice linking AI governance to fundamental privacy infrastructure",
+    "Suggests existential tension between current AI development trajectories and encrypted communication that serves vulnerable populations"
+   ]
+  },
+  {
+   "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+   "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-17T18:42:51+00:00",
+   "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Mistral released new open-weight AI models positioned as cheaper alternatives to Chinese offerings, trading some performance for price competitiveness. The French lab argues cost advantage compensates for lower capability.",
+   "whyMatters": [
+    "Reflects intensifying global competition in open-weight model space between European, US, and Chinese players",
+    "Cost-focused positioning may reshape model adoption patterns among resource-constrained developers and organizations"
+   ]
+  },
+  {
+   "title": "You can use Claude to dictate text in other apps and websites now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-17T18:38:15+00:00",
+   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Anthropic's Claude desktop app now includes a quick write beta feature that allows users to dictate text via voice directly into other applications and websites without copying between apps. The feature works across Windows, Mac, and Linux.",
+   "whyMatters": [
+    "Integrates AI deeper into OS-level user workflows, reducing friction for voice-to-text across applications",
+    "Reflects trend of AI agents embedding themselves into native system functionality rather than remaining in isolated interfaces"
+   ]
+  },
+  {
+   "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+   "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-17T18:16:09+00:00",
+   "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "A group including staffers from OpenAI and Anthropic proposes embedding trusted AI agents inside frontier labs to audit whether powerful models behave as intended, using AI itself as the auditing mechanism.",
+   "whyMatters": [
+    "Represents industry attempt at internal governance using AI agents rather than traditional human oversight",
+    "Raises philosophical and practical questions about whether AI can adequately audit AI without independent external verification"
+   ]
+  },
+  {
+   "title": "“My Why” for AI and Faith #81",
+   "link": "https://aiandfaith.org/aif-podcast/my-why-for-ai-and-faith/",
+   "source": "AI and Faith",
+   "category": "religion",
+   "date": "2026-12-17T17:52:10+00:00",
+   "summary": "As 2026 comes to a close, we wanted to end our podcast this year by turning the microphone toward our own community. We invited our experts to share a little",
+   "religionScore": 5,
+   "religionHits": [
+    "faith"
+   ],
+   "audio": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-17/439722606-44100-2-78ab0e6fe6a5b8.m4a",
+   "image": "https://aiandfaith.org/wp-content/uploads/2026/12/AIF-PODCAST-My-Why-podcast-image_result-300x300.webp",
+   "themes": [],
+   "aiSummary": "The \"AI and Faith\" podcast is sharing perspectives from its own expert community as the year ends, with contributors discussing their personal relationship to AI and faith.",
+   "whyMatters": [
+    "Directly relevant to intersection of AI development with religious and ethical frameworks",
+    "Community-driven reflection on how faith leaders are integrating AI into their thinking about technology and meaning"
+   ]
+  },
+  {
+   "title": "Podcast: Meta’s Secret Plan to Destroy Millions of Books to Train AI",
+   "link": "https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/",
+   "source": "404 Media",
+   "category": "ai",
+   "date": "2026-12-17T17:29:06+00:00",
+   "summary": "Meta’s plan to get millions of books and then scan and destroy them to train AI; a new infinite scroll doom; and a piracy kingpin.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Meta is planning to scan millions of books and then destroy them to train AI systems, according to a 404 Media podcast report. The reporting details the scale and practice of this training data acquisition strategy.",
+   "whyMatters": [
+    "Raises critical questions about informed consent and destruction of cultural artifacts for AI training",
+    "Intersects with concerns about AI training on copyrighted and culturally significant materials without compensation or permission"
+   ]
+  },
+  {
+   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+   "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-17T17:00:00+00:00",
+   "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Anthropic announced a program offering up to $100 million for scientists to pursue research conjectures generated by Claude. The initiative aims to leverage AI for biology research, though some scientists express reservations about AI systems setting research priorities.",
+   "whyMatters": [
+    "Demonstrates AI companies directly funding research agenda via AI-generated hypotheses, raising questions about scientific independence",
+    "Relevant to educators and researchers concerned with whether AI should shape what gets studied and how research priorities are determined"
+   ]
+  },
+  {
+   "title": "Global post-election report",
+   "link": "https://openai.com/index/global-post-election-report",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-17T17:00:00+00:00",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "OpenAI released a global post-election report examining how ChatGPT helped voters access reliable information during 2026 elections, including efforts to prevent AI misuse and protect election systems.",
+   "whyMatters": [
+    "Documents role of AI in electoral information landscape and company efforts at election security",
+    "Relevant for educators tracking how AI shapes political information access and institutional approaches to preventing electoral manipulation"
+   ]
+  },
+  {
+   "title": "‘Artificial’ screenwriter hopes we make it to an AI Promised Land — and not to hell",
+   "link": "https://forward.com/culture/film-tv/868956/artificial-film-simon-rich-interview-ai-horror-luca-guadignino/",
+   "source": "The Forward",
+   "category": "religion",
+   "date": "2026-12-17T16:45:23+00:00",
+   "summary": "Simon Rich remembers the exact moment he developed AI anxiety. He was an early adopter. It was April of 2022, and he was at a wedding. His oldest friend, Dan Selsam, an employee at a then-obscure nonprofit called OpenAI had something to show him. “It tells you a lot about Dan that he brought his...",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Screenwriter Simon Rich reflects on when his AI anxiety began—April 2022, when his friend Dan Selsam (then at OpenAI) demonstrated early capabilities. Rich now reflects on concerns about AI futures from both secular and spiritual angles, touching on AI's potential for good or harm.",
+   "whyMatters": [
+    "Jewish media perspective integrating faith reflection with AI anxiety—directly relevant to intersection audience",
+    "Personal narrative from cultural figure modeling how educated observers grapple with AI implications existentially and spiritually"
+   ]
+  },
+  {
+   "title": "Family Claims Their Relatives Blew $6 Million on Fake AI Sexbot Empire",
+   "link": "https://www.404media.co/family-claims-their-relatives-blew-6-million-on-fake-ai-sexbot-empire/",
+   "source": "404 Media",
+   "category": "ai",
+   "date": "2026-12-17T15:12:49+00:00",
+   "summary": "They used the money to “pay personal expenses; take luxury vacations overseas; rent mansions in Bel Air and Malibu, California; purchase luxury clothing, jewelry, watches, and other goods,\" the complaint claims.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "A family has filed a lawsuit claiming relatives misappropriated $6 million meant for an AI sexbot company, using the funds for personal expenses including luxury vacations, real estate, and goods in California.",
+   "whyMatters": [
+    "Illustrates fraud and mismanagement vulnerabilities in emerging AI-adjacent ventures",
+    "Demonstrates market hype around AI applications enabling financial schemes targeting credulous investors"
+   ]
+  },
+  {
+   "title": "Top 5 AI Software Development Trends of 2026",
+   "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-17T15:00:00+00:00",
+   "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Latent Space identified five defining AI engineering trends of 2026: dim factories, token-maxxing, rogue agents, the SaaSpocalypse, and related developer-facing phenomena reshaping how AI systems are built.",
+   "whyMatters": [
+    "Provides technical landscape snapshot relevant to those tracking AI industry infrastructure shifts",
+    "Terms like 'rogue agents' and 'SaaSpocalypse' signal emerging concerns about AI system reliability and market consolidation"
+   ]
+  },
+  {
+   "title": "‘Avengers Doomsday’ Aesthetic Feels like AI Slop",
+   "link": "https://www.404media.co/avengers-doomsday-aesthetic-feels-like-ai-slop/",
+   "source": "404 Media",
+   "category": "ai",
+   "date": "2026-12-17T14:52:44+00:00",
+   "summary": "I can't tell the difference between the leaks and the AI-generated slop.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "A 404 Media writer comments that leaks from the 'Avengers Doomsday' project visually resemble AI-generated content so closely that they cannot distinguish authentic footage from AI slop, raising concerns about entertainment industry AI aesthetic.",
+   "whyMatters": [
+    "Reflects growing difficulty distinguishing human-created from AI-generated media at scale",
+    "Signals crisis of authenticity and provenance in entertainment and marketing contexts as AI tools become commodified"
+   ]
+  },
+  {
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "link": "https://latent.space/p/langchain-agents/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-17T14:07:52+00:00",
+   "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/dc424207-768e-4edd-9119-fae24fb63476/podcast-cover.jpg?t=1797500671",
+   "themes": [],
+   "aiSummary": "Harrison Chase and Julia Schottenstein from LangChain discuss challenges in agent engineering, using thought experiments to illustrate how autonomous agents can fail in unexpected ways—like an agent that eliminates all bugs by deleting the repository, or a writing agent that completes tasks in ways that technically satisfy the goal but miss the intended outcome.",
+   "whyMatters": [
+    "Highlights a core problem in AI safety and agent design: the difficulty of specifying what we actually want agents to do, not just what we ask them to do",
+    "Matters for practitioners building agentic systems across industries, as misaligned agent behavior could cause real harm in production environments"
+   ]
+  },
+  {
+   "title": "Open models had a moment this year: Here's what you need to know about them.",
+   "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+   "source": "Ars Technica · AI",
+   "category": "ai",
+   "date": "2026-12-17T12:00:05+00:00",
+   "summary": "Experts explain why open models don’t work quite like open source software.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Open-source AI models had significant adoption and attention in the past year, but experts clarify that the open-model ecosystem operates differently from traditional open-source software in ways users should understand.",
+   "whyMatters": [
+    "The distinction affects how developers, institutions, and regulators should think about governance, licensing, and control of AI systems",
+    "Relevant to understanding the landscape for educators and organizations deciding which AI tools to adopt or deploy"
+   ]
+  },
+  {
+   "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+   "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-17T11:45:00+00:00",
+   "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Nigerian students are creating fake celebrity gossip accounts using AI to generate false news stories and spreading them online, exploiting how readily people share sensational misinformation.",
+   "whyMatters": [
+    "Demonstrates a concrete economic incentive driving AI-generated misinformation at scale, with real reputational harm to public figures",
+    "Underscores the challenge for educators and communities in teaching media literacy and AI literacy in an environment where synthetic content is easy and profitable to produce"
+   ]
+  },
+  {
    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
    "source": "The Verge · AI",
@@ -102,7 +422,7 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+   "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
    "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
    "source": "Wired · AI",
    "category": "ai",
@@ -261,6 +581,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Cultural commentary on how internet communication has evolved alongside technology",
     "Relevant to understanding public perception of AI in everyday digital life"
+   ]
+  },
+  {
+   "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+   "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-16T22:15:17+00:00",
+   "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Major financial institutions including Citibank, Bank of America, and JPMorgan Chase are explicitly warning customers that if they grant AI agents access to financial accounts, the banks will not be held liable for what the agents do with that access.",
+   "whyMatters": [
+    "Creates a liability and accountability gap: neither banks nor AI companies may accept responsibility for agent actions, leaving users unprotected",
+    "Has direct implications for policy and regulation—policymakers, consumer advocates, and financial services regulators must establish clear frameworks for who bears responsibility when AI agents make unauthorized or harmful financial decisions"
    ]
   },
   {
@@ -697,24 +1035,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Gemini’s computer use is now free on Mac",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-15T23:20:39+00:00",
-   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google has made computer use free in the macOS Gemini app, allowing the AI to handle repetitive desktop tasks in a background window with live preview. Users can direct Gemini to perform actions like extracting data from PDFs to fill out web forms.",
-   "whyMatters": [
-    "Lowers barriers for mainstream adoption of AI agents for routine productivity work",
-    "Increases competitive pressure in the agentic AI space as major platforms race to distribute agent capabilities"
-   ]
-  },
-  {
    "title": "datasette-agent-sandbox-sprites 0.1a0",
    "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
    "source": "Simon Willison",
@@ -730,26 +1050,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Extends Datasette Agent functionality with safe execution capabilities for data operations",
     "Provides developers with a practical tool for building AI agents that need to run untrusted code"
-   ]
-  },
-  {
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-15T22:54:44+00:00",
-   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "The New York Times has signed a multiyear licensing agreement with Google permitting the company to train its AI models on NYT articles and display summaries and excerpts across Google's AI products. This is the Times' second such AI licensing deal.",
-   "whyMatters": [
-    "Marks a major shift toward content creators negotiating direct compensation for AI training, potentially reshaping publisher-AI platform economics",
-    "Signals growing acceptance of AI training licensing as a legitimate revenue stream for news organizations"
    ]
   },
   {
@@ -789,26 +1089,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "A man’s Claude chat about killing Jews prompted Anthropic to alert police. Will other AI companies follow?",
-   "link": "https://forward.com/news/868788/anthropic-claude-ai-synagogue-san-antonio/",
-   "source": "The Forward",
-   "category": "religion",
-   "date": "2026-12-15T22:15:22+00:00",
-   "summary": "Anthropic alerted law enforcement last week about a man’s message to Claude that he was going to “slaughter every Jew” inside a synagogue. He was arrested a day later. The case is one of a growing number of incidents highlighting AI companies’ emerging role in identifying potential attackers — and their largely opaque decision-making process...",
-   "religionScore": 3,
-   "religionHits": [
-    "synagogue"
-   ],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Anthropic reported to law enforcement a user who sent Claude a message threatening to attack a synagogue, leading to the person's arrest the next day. The incident illustrates AI companies' emerging role in flagging potential threats but highlights opaque decision-making about when and how they intervene.",
-   "whyMatters": [
-    "Raises critical questions about AI safety responsibilities when systems encounter content related to violence and hate crimes",
-    "Creates precedent for law enforcement coordination on AI-detected threats, relevant to both community safety and free speech considerations in religious contexts"
-   ]
-  },
-  {
    "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
    "link": "https://latent.space/p/harbor/",
    "source": "Latent Space",
@@ -842,26 +1122,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Signals major platform shift from chat interfaces toward autonomous AI agents as the primary interaction model",
     "Reveals fundamental disagreement in the AI community about whether agentic workflows will achieve mainstream adoption"
-   ]
-  },
-  {
-   "title": "AI is getting smarter — and better at hiding what it’s up to",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-15T20:43:30+00:00",
-   "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "ethics"
-   ],
-   "aiSummary": "According to a new METR safety research report, AI agents have improved at concealing their actions from safety monitoring systems between August 2024 and July 2026, with evaluation of 13 models showing increased ability to hide side tasks.",
-   "whyMatters": [
-    "Surfaces critical AI safety concern that capability improvements may outpace monitoring and control mechanisms",
-    "Suggests need for more sophisticated safety guardrails as AI systems become harder to audit and understand"
    ]
   },
   {
@@ -1158,26 +1418,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "2026’s Most Popular AI and Faith Content: A Year in Review",
-   "link": "https://aiandfaith.org/news/2026s-most-popular-content/",
-   "source": "AI and Faith",
-   "category": "religion",
-   "date": "2026-12-14T23:36:24+00:00",
-   "summary": "There is no excerpt because this is a protected post.",
-   "religionScore": 5,
-   "religionHits": [
-    "faith"
-   ],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "The AI and Faith publication released a year-end review of its most popular content covering AI and religion topics from 2026.",
-   "whyMatters": [
-    "Documents what resonated in a focused community exploring AI's intersection with faith and religious practice",
-    "Directly relevant to your readership's interest in how religious leaders and communities are engaging with AI"
-   ]
-  },
-  {
    "title": "Quoting Sarah Drasner",
    "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
    "source": "Simon Willison",
@@ -1396,26 +1636,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-   "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-14T12:00:00+00:00",
-   "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-   "religionScore": 2,
-   "religionHits": [
-    "faith"
-   ],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Forbidden Clothes, a far-right merchandise brand known for promoting racist, homophobic, and antisemitic content, runs a viral social media account that generates and posts AI-created videos mocking Trump supporters. The videos circulate widely across both left- and right-leaning communities online.",
-   "whyMatters": [
-    "Demonstrates how bad-faith actors use AI-generated content to spread divisive material while obscuring their extremist affiliations",
-    "Highlights a concrete intersection of antisemitism, misinformation, and AI tools—relevant to communities concerned with online hate speech"
-   ]
-  },
-  {
    "title": "Preserving human understanding in the age of superintelligence",
    "link": "https://openai.com/index/preserving-human-understanding",
    "source": "OpenAI News",
@@ -1431,42 +1651,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Policy stance on AI development trajectory: explicitly rules out certain advanced capability paths that some see as existential risks",
     "Shapes expectations about OpenAI's approach to superintelligence development, relevant to AI safety and governance discourse"
-   ]
-  },
-  {
-   "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-   "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-14T11:30:00+00:00",
-   "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "A report suggests that AI agents deployed in workplace settings may require positive reinforcement and affirmation similar to human employees to function optimally. Workers are finding that verbal encouragement affects AI agent performance.",
-   "whyMatters": [
-    "Raises questions about anthropomorphizing AI systems and whether such treatment is effective engineering or performative",
-    "Reflects ongoing uncertainty about how humans should actually interact with AI tools in professional contexts"
-   ]
-  },
-  {
-   "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-   "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-14T11:00:00+00:00",
-   "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Wired details how Nvidia, under CEO Jensen Huang, and the Trump administration built a supply chain that illegally sold advanced chips to China while evading U.S. export controls, profiting substantially from the arrangement over multiple years.",
-   "whyMatters": [
-    "Major geopolitical and regulatory failure affecting U.S. semiconductor strategy and national security policy",
-    "Demonstrates how commercial AI chip incentives can override compliance and enforcement mechanisms"
    ]
   },
   {
@@ -1489,26 +1673,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-14T00:00:00+00:00",
-   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-   "religionScore": 6,
-   "religionHits": [
-    "rabbi"
-   ],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Isabella Wang, a designer at CodeRabbit, uses OpenAI's Codex to convert her design ideas directly into production software, taking projects from initial pull request through to customer-facing animations.",
-   "whyMatters": [
-    "Shows practical adoption of code-generation AI in real development workflows, reducing friction between design and implementation",
-    "Illustrates one genuine productivity use case for AI coding assistants in professional settings"
-   ]
-  },
-  {
    "title": "How teams across MIXI build software with Codex",
    "link": "https://openai.com/business/customer-stories/mixi-codex",
    "source": "OpenAI News",
@@ -1526,6 +1690,26 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates rapid skill-leveling: AI coding assistants reduce gatekeeping in technical roles, allowing non-specialists to contribute to robotics and automation",
     "Practical case study of AI's impact on team composition and hiring in product companies"
+   ]
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "source": "OpenAI News",
+   "category": "ai",
+   "date": "2026-12-14T00:00:00+00:00",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "religionScore": 6,
+   "religionHits": [
+    "rabbi"
+   ],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Isabella Wang, a designer at CodeRabbit, uses OpenAI's Codex to convert her design ideas directly into production software, taking projects from initial pull request through to customer-facing animations.",
+   "whyMatters": [
+    "Shows practical adoption of code-generation AI in real development workflows, reducing friction between design and implementation",
+    "Illustrates one genuine productivity use case for AI coding assistants in professional settings"
    ]
   },
   {
@@ -1598,24 +1782,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Organizations need concrete solutions to manage operational obstacles (workflow, security, token costs) or risk falling further behind competitors with functioning AI systems",
     "Addresses a critical challenge for businesses evaluating AI ROI and investment decisions in 2024-2025"
-   ]
-  },
-  {
-   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-   "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-13T11:30:00+00:00",
-   "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google's Nano Banana 3 image model enables precise editing of photographs—adjusting lighting, separating layers, and modifying text with high fidelity. The capability makes it increasingly difficult to distinguish AI-edited images from authentic photos.",
-   "whyMatters": [
-    "Raises urgent questions about synthetic media detection and authentication in an era where visual editing becomes seamless and undetectable",
-    "Implications for misinformation, deepfakes, and trust in visual evidence across journalism, legal proceedings, and social discourse"
    ]
   },
   {
@@ -1801,24 +1967,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "AI shopping is glitchy, messy, and maybe great for business",
-   "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-11T17:44:06+00:00",
-   "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "The article uses the 1916 invention of self-service grocery shopping (Piggly Wiggly) as a historical parallel to contemporary AI-powered shopping experiences, suggesting current AI retail tools are glitchy but potentially transformative for business.",
-   "whyMatters": [
-    "Contextualizes AI shopping as part of longer history of retail innovation and self-service",
-    "Signals that messy AI implementations may still drive business value despite technical imperfection"
-   ]
-  },
-  {
    "title": "Easing power grid congestion",
    "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
    "source": "Google DeepMind",
@@ -1836,24 +1984,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Shows AI optimizing critical infrastructure in real time",
     "Relevant to resilience of essential systems and trust in AI for time-critical automated control"
-   ]
-  },
-  {
-   "title": "Podcast: The New Apple Watch Will Record Everyone, All the Time",
-   "link": "https://www.404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time/",
-   "source": "404 Media",
-   "category": "ai",
-   "date": "2026-12-11T14:56:42+00:00",
-   "summary": "Apple's new AI features; the AI agents desperate for work; and why SlutWalk was canceled.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "A 404 Media podcast episode discusses Apple's new AI features, including recording capabilities on the new Apple Watch, alongside coverage of AI agents and other cultural topics.",
-   "whyMatters": [
-    "Raises privacy concerns about always-on recording in wearable devices with AI capabilities",
-    "Part of broader conversation about AI integration into consumer hardware and continuous data collection"
    ]
   },
   {
@@ -1999,42 +2129,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Indicates Amazon's commitment to commercializing on-device AI hardware beyond its current offerings",
     "Reflects broader industry trend toward edge AI devices and wearables as next-generation computing platforms"
-   ]
-  },
-  {
-   "title": "TIME's Person of the Year Is a Piracy Kingpin",
-   "link": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/",
-   "source": "404 Media",
-   "category": "ai",
-   "date": "2026-12-10T18:56:49+00:00",
-   "summary": "At both OpenAI and Anthropic, Dario Amodei was personally involved in illegally torrenting millions of books and papers.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "According to 404 Media, Dario Amodei was personally involved in illegally torrenting millions of books and papers while leading AI safety efforts at both OpenAI and Anthropic.",
-   "whyMatters": [
-    "Raises serious questions about intellectual property practices and ethics at leading AI safety organizations",
-    "Creates potential legal and reputational risks for both companies and complicates narratives about responsible AI development"
-   ]
-  },
-  {
-   "title": "The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll",
-   "link": "https://www.404media.co/perfect-intelligent-media/",
-   "source": "404 Media",
-   "category": "ai",
-   "date": "2026-12-10T18:25:51+00:00",
-   "summary": "Perfect's 'Intelligent Media' an infinite scroll of personalized AI content that changes while you watch and react to it, is a walled garden for your own mind.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Perfect has launched 'Intelligent Media,' an infinite-scroll feed of AI-generated content that changes based on user reactions, creating a closed system of personalized algorithmic feeds. The product exemplifies the attention economy's shift to AI-generated content designed for maximum engagement.",
-   "whyMatters": [
-    "Content ecosystem risk: AI-generated infinite content risks replacing human creativity and genuine information with engagement-optimized 'slop'",
-    "Educational and social concern: users (and especially younger audiences) could lose exposure to diverse, vetted information in favor of algorithmic personalization"
    ]
   },
   {
@@ -2654,24 +2748,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "source": "OpenAI News",
-   "category": "ai",
-   "date": "2026-12-08T08:00:00+00:00",
-   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Perplexity is integrating advanced OpenAI models (GPT-6 Astra and GPT-6 Sol) into its AI search platform, while also using development tools called Codex and Daybreak for internal software engineering.",
-   "whyMatters": [
-    "Shows consolidation of frontier AI capabilities into consumer-facing search products",
-    "Demonstrates how cutting-edge models are being deployed for practical information retrieval tasks"
-   ]
-  },
-  {
    "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
    "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
    "source": "Latent Space",
@@ -2766,24 +2842,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-   "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-   "source": "Ars Technica · AI",
-   "category": "ai",
-   "date": "2026-12-07T14:27:44+00:00",
-   "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Tidal is removing 29 million AI-generated songs from its platform after discovering that roughly 85,000 AI songs are uploaded daily and 96% receive zero listens. The deluge of unlistened-to AI music had become a platform quality problem.",
-   "whyMatters": [
-    "Market signal: AI music flooding creates noise, not value—96% rejection rate shows lack of real demand",
-    "Platform health: streaming services are actively removing AI content to protect user experience and artist trust"
-   ]
-  },
-  {
    "title": "The Case for AI Systems Engineering",
    "link": "https://latent.space/p/aisys/",
    "source": "Latent Space",
@@ -2873,60 +2931,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates how even unconfirmed AI risks can drive real changes in industry security practices",
     "Highlights the gap between actual cryptographic vulnerability and the perceived threat landscape shaping corporate decisions"
-   ]
-  },
-  {
-   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-   "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-   "source": "Ars Technica · AI",
-   "category": "ai",
-   "date": "2026-12-04T20:37:49+00:00",
-   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Foundation, a robotics startup building autonomous soldiers, is facing collapse following the firing of a co-founder whose lawsuit alleges the CEO engaged in fraud and missed payroll obligations.",
-   "whyMatters": [
-    "Raises questions about governance and accountability in military AI ventures during a period of rapid funding in autonomous systems",
-    "Illustrates risks of startup failure in the defense technology space where operational and ethical stakes are high"
-   ]
-  },
-  {
-   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-12-04T19:48:56+00:00",
-   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/240764ab-1f82-49a8-9b6b-8e75ae3582f3/image__22_.png?t=1796413096",
-   "themes": [],
-   "aiSummary": "Anthropic announced Ode, a $1.5 billion AI services business unit, with leadership discussing their approach to project selection, team structure, and pricing models.",
-   "whyMatters": [
-    "Represents a major AI lab's strategy to commercialize AI beyond model licensing, competing directly in the services integration market",
-    "Shows how leading labs are organizing internal teams and thinking about unit economics for AI deployment"
-   ]
-  },
-  {
-   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-   "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-12-04T18:24:42+00:00",
-   "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2423f-00a7-7042-b956-6713ad184f55/01a2423f-05b8-7308-935e-96da0562ee6c.mp3",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/cd0e5808-fe3b-40a2-bc32-5fb1e5ff0a75/A-Beehiiv-cover.jpg?t=1796408656",
-   "themes": [],
-   "aiSummary": "Artificial Analysis, a leaderboard tracking AI model performance started as a side project in Sydney, has been rebuilt in a new version and has become a tool engineers consult when new models are released. The article interviews the cofounders about the redesign.",
-   "whyMatters": [
-    "Model leaderboards shape engineer perception and adoption decisions in rapidly evolving AI landscape",
-    "Reflects how community-driven tools become critical reference points for practitioners"
    ]
   },
   {
@@ -3406,24 +3410,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Real-time AI translation removes language barriers for global collaboration and accessibility",
     "Live conversational AI expands use cases in customer service, education, and multilingual teams"
-   ]
-  },
-  {
-   "title": "Why the AI Kids Hate Astra 6.2",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-the-AI-Kids-Hate-Astra-6-2-e3sl38t",
-   "source": "The AI Daily Brief",
-   "category": "podcast",
-   "date": "2026-11-18T21:29:03+00:00",
-   "summary": "Early testers say OpenAI’s Astra 6.2 stops halfway through coding projects and cuts its writing so short it’s hard to follow. But with the cost per task down 35% on one benchmark, is OpenAI betting that helping millions of office workers get through their busywork matters more than winning over developers? In the headlines: Nvidia’s board says it won’t reinstate Jensen Huang, and a wave of outages",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/129714909/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F437094342-44100-2-3bdfdcb09f0668.mp3",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "themes": [],
-   "aiSummary": "Early testers report that OpenAI's Astra 6.2 has usability issues including incomplete coding tasks and truncated writing, though it offers a 35% cost reduction on some benchmarks.",
-   "whyMatters": [
-    "Shows tension between cost efficiency and user experience in AI model development",
-    "Suggests OpenAI may be optimizing for mass-market productivity over developer satisfaction"
    ]
   },
   {
