@@ -1,11 +1,11 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-22T10:42:53.946101+00:00",
+ "generatedAt": "2026-12-22T12:29:19.096436+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-22T10:43:11.640879+00:00",
+  "generatedAt": "2026-12-22T12:29:27.725314+00:00",
   "bullets": [
    {
-    "text": "Anthropic released Claude Opus 5.6, achieving top-ranked LLM performance while cutting cost-per-intelligence tenfold, but blocked the model from assisting with AI research—exempting its own work and sparking controversy.",
+    "text": "Anthropic's Claude Opus 5.6 achieves state-of-the-art performance while cutting AI intelligence costs by 10x, amid controversy over new restrictions on AI research capabilities.",
     "links": [
      "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
      "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
@@ -13,22 +13,25 @@ window.NEWS_DATA = {
     ]
    },
    {
-    "text": "Congress passed chip-export legislation with 331-0 House support, restricting China's access to advanced AI chips following security concerns raised during Nvidia leadership discussions.",
+    "text": "Congress passed bipartisan chip export control bills targeting China's AI capabilities, driven by security concerns including an Nvidia scandal, sending legislation to Trump's desk with overwhelming support.",
     "links": [
      "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
      "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
     ]
    },
    {
-    "text": "OpenAI claims to have solved a Millennium Prize Problem in mathematics, pending peer verification—a potential watershed moment for AI's capacity to tackle decades-old mathematical challenges.",
+    "text": "OpenAI claims to have solved a Millennium Prize Problem in mathematics and demonstrated AI agents conducting autonomous desktop tasks, advancing frontier AI capabilities significantly.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+     "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+     "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
     ]
    },
    {
-    "text": "Anthropic released 250+ unproven scientific hypotheses from Claude analyzing genomic data, triggering debate about whether AI hypothesis generation without validation creates hype or genuine scientific progress.",
+    "text": "Public backlash against AI-related infrastructure intensified as communities rejected data center projects, with opposition now focused on AI applications rather than electricity concerns.",
     "links": [
-     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+     "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+     "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
     ]
    }
   ]
@@ -75,6 +78,42 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+   "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-22T11:00:00+00:00",
+   "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "High-grossing 2026 films like The Odyssey, Backrooms, and Dune: Part Three were created without AI generation, while AI-generated content continues to dominate social media with lower perceived quality. The article argues filmmakers should recognize audience preference for traditionally produced work over AI-assisted production.",
+   "whyMatters": [
+    "Signals market resistance to AI-generated entertainment despite tech industry enthusiasm, potentially reshaping creative industry investment and hiring practices",
+    "Raises questions about how educators and communities should evaluate AI-created versus human-created media, relevant for teaching media literacy and cultural criticism"
+   ]
+  },
+  {
+   "title": "Meta Muses can now talk to each other",
+   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-22T10:41:22+00:00",
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Meta's Muse AI agents can now connect and collaborate through the new Muse Network, allowing multiple agents (personal, family, friends, colleagues) to communicate and coordinate tasks with each other.",
+   "whyMatters": [
+    "Represents significant escalation in autonomous agent capability—multi-agent systems coordinating independently could reshape workflow automation across organizations and households",
+    "Raises novel governance and coordination challenges for institutions, including potential privacy and consent concerns when multiple AI agents interact on behalf of different people"
+   ]
+  },
   {
    "title": "AI in science: 5 existential questions, answered",
    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -791,23 +830,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Our favorite Installer things of 2026",
-   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-19T18:42:05+00:00",
-   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "This is a roundup column highlighting favorite items and products from The Verge's Installer newsletter, including mentions of AI-related topics and personalities like Mira Murati.",
-   "whyMatters": [
-    "Insufficient substantive content provided to assess concrete impact or importance"
-   ]
-  },
-  {
    "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
    "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
    "source": "Wired · AI",
@@ -1117,24 +1139,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Pushes back against 'AI will eliminate all work' narrative from industry and media",
     "Suggests limitations in current AI autonomy for complex physical production tasks"
-   ]
-  },
-  {
-   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-   "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-18T12:00:00+00:00",
-   "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Duolingo doubled down on AI features and mandatory game elements in its language-learning app, causing some power users to complain about errors and time-consuming activities, though overall daily users continue growing.",
-   "whyMatters": [
-    "Trade-off between engagement metrics (DAU growth) and user experience quality",
-    "Relevant to educators: AI-driven pedagogy changes what and how language learning feels, potentially affecting learning outcomes and user satisfaction"
    ]
   },
   {
