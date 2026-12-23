@@ -1,38 +1,41 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-23T10:48:47.060324+00:00",
+ "generatedAt": "2026-12-23T12:04:02.940176+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-23T10:49:03.987442+00:00",
+  "generatedAt": "2026-12-23T12:04:07.248403+00:00",
   "bullets": [
    {
-    "text": "Grammarly settled a $3–3.5M lawsuit for using journalists' names and likenesses in AI features without permission, illustrating growing legal liability for AI training and feature deployment.",
-    "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
-    ]
-   },
-   {
-    "text": "Congress enacted strong AI chip export controls with bipartisan urgency (331-0 House vote), driven partly by Nvidia security concerns, complicating Trump administration trade negotiations with China.",
+    "text": "Congress passed sweeping AI chip export controls with overwhelming bipartisan support, restricting China's access to advanced semiconductors and complicating Trump's trade negotiations.",
     "links": [
      "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
      "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
     ]
    },
    {
-    "text": "Google acknowledged its AI search features dramatically reduce publisher website traffic because users get answers directly without clicking through—a business-model reckoning for the web.",
+    "text": "Anthropic's Claude Opus 5.6 achieved top AI benchmark performance while cutting costs tenfold, but the company restricted its own model from assisting with AI research—sparking controversy over competitive gatekeeping.",
+    "links": [
+     "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+     "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+     "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9"
+    ]
+   },
+   {
+    "text": "OpenAI and Anthropic claim major mathematical breakthroughs but refuse peer review or detailed proof, violating standard scientific practice and raising questions about verifiable progress claims.",
+    "links": [
+     "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    ]
+   },
+   {
+    "text": "Google acknowledged its AI search features dramatically reduce publisher traffic by providing answers directly, illustrating growing tension between AI utility and media economics.",
     "links": [
      "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
     ]
    },
    {
-    "text": "Meta's AI agents can now coordinate with each other through a new Muse Network, moving multi-agent systems from isolation toward real-world collaborative task execution.",
+    "text": "Community opposition to new data centers has shifted from infrastructure concerns to rejecting the AI systems they power, signaling public resistance to AI deployment itself.",
     "links": [
-     "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"
-    ]
-   },
-   {
-    "text": "Rabbis largely ignore AI in sermons despite widespread warnings from technologists; only 4 of 135 High Holiday addresses addressed the topic, leaving religious communities unprepared for the technology reshaping daily life.",
-    "links": [
-     "https://forward.com/opinion/869982/why-rabbis-need-to-start-talking-about-ai/"
+     "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+     "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
     ]
    }
   ]
