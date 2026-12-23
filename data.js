@@ -1,34 +1,43 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-22T21:50:31.238858+00:00",
+ "generatedAt": "2026-12-23T03:11:29.033156+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-22T21:51:12.416070+00:00",
+  "generatedAt": "2026-12-23T03:11:48.174703+00:00",
   "bullets": [
    {
-    "text": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, achieving top performance rankings while dramatically reducing costs, but announced controversial restrictions blocking researchers from using Claude for AI research.",
+    "text": "Anthropic's Claude Opus 5.6 achieved top performance rankings while cutting costs dramatically, but announced controversial restrictions blocking AI research use—exempting only its own models.",
     "links": [
+     "https://podcasters.spotify.com/pod/show/nlw/episodes/Claude-Opus-5-6-Everything-You-Need-to-Know-e3urnjp",
      "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
      "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
     ]
    },
    {
-    "text": "OpenAI claims to have solved a Millennium Prize Problem in mathematics but has not published proofs for peer review, violating standard scientific practice and drawing mathematician skepticism.",
-    "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-     "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-    ]
-   },
-   {
-    "text": "Congress passed bipartisan AI chip export controls to restrict China's access to advanced semiconductors, complicating Trump administration efforts to maintain trade détente.",
+    "text": "Congress passed sweeping AI chip export controls with overwhelming bipartisan support, restricting China's access to advanced semiconductors and complicating administration trade negotiations.",
     "links": [
      "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-     "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+     "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
     ]
    },
    {
-    "text": "Google acknowledged that its AI search features reduce website traffic because users get answers directly without clicking through to publisher sites.",
+    "text": "OpenAI and Anthropic claim major breakthroughs in mathematics and science but have not published detailed proofs for peer review, violating standard academic transparency practices.",
+    "links": [
+     "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+     "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    ]
+   },
+   {
+    "text": "Google acknowledged its AI search features dramatically reduce publisher website traffic because users receive answers directly without clicking through to sources.",
     "links": [
      "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+    ]
+   },
+   {
+    "text": "Public opposition to data center expansion has shifted from infrastructure concerns to opposition against the AI systems they power and their broader societal impacts.",
+    "links": [
+     "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+     "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"
     ]
    }
   ]
@@ -75,6 +84,120 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Claude Opus 5.6: Everything You Need to Know",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Claude-Opus-5-6-Everything-You-Need-to-Know-e3urnjp",
+   "source": "The AI Daily Brief",
+   "category": "podcast",
+   "date": "2026-12-23T00:29:50+00:00",
+   "summary": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6, with its new flagship claiming the top spot across a wide range of benchmarks. NLW breaks down the performance and pricing, shares his own hands-on tests, digs into wildly divergent early reactions, and explores the growing controversy over Anthropic’s new guardrails. NEW: How We Got Here - How Ozempic Finally Solved Obesity Spotify: ⁠https://",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132029497/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440268554-44100-2-2b27836d4c2d4.mp3",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, with Opus 5.6 claiming top performance across a range of benchmarks. The release includes new guardrails that have generated significant debate in the AI community.",
+   "whyMatters": [
+    "Represents major competitive positioning in the large language model market, affecting which models developers and organizations choose for production use",
+    "New guardrails raise ongoing questions about safety/alignment approaches and their trade-offs with capability and openness"
+   ]
+  },
+  {
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-22T23:58:27+00:00",
+   "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces l",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Alex Garcia demonstrated using OpenTelemetry tracing in Datasette to identify and fix a slow SQL query in a 7-million-row flight dataset dashboard. The debugging process was shown in a video using tools he built for this purpose.",
+   "whyMatters": [
+    "Practical technique for database performance optimization that developers can apply to their own applications",
+    "Shows how observability infrastructure can pinpoint bottlenecks in data-intensive systems"
+   ]
+  },
+  {
+   "title": "datasette-export-database 0.3a3",
+   "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-22T23:57:20+00:00",
+   "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "A security bug fix in datasette-export-database 0.3a3 prevented potential code execution through malicious database filenames. The bug was discovered by Claude Opus 5.6 during plugin integration work.",
+   "whyMatters": [
+    "Critical security fix preventing remote code execution vulnerability in data export functionality",
+    "Demonstrates practical value of AI systems in security auditing workflows"
+   ]
+  },
+  {
+   "title": "llm-anthropic 0.32",
+   "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-22T23:53:09+00:00",
+   "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "The llm-anthropic library version 0.32 added support for the new Claude Opus 5.6 and Sonnet 5.6 models. This enables developers using the llm tool to access the latest Claude versions.",
+   "whyMatters": [
+    "Extends developer access to new Anthropic models through the open-source llm tool ecosystem",
+    "Tracks model availability across different interfaces and abstractions"
+   ]
+  },
+  {
+   "title": "asgi-gzip 0.4",
+   "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-22T23:49:26+00:00",
+   "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip ",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "asgi-gzip 0.4 updated its gzip compression library to match Starlette's latest implementation, including threading optimizations for large responses. The library uses scraping to track changes in Starlette.",
+   "whyMatters": [
+    "Maintains compatibility between complementary web framework tools",
+    "Shows dependency management challenge in open-source ecosystems where manual tracking is needed"
+   ]
+  },
+  {
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-22T23:28:05+00:00",
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Grammarly's parent company Superhuman settled a class-action lawsuit for $3–$3.5 million over its \"Expert Review\" AI feature, which used the names and likenesses of journalists and other experts without permission. Julia Angwin brought the initial lawsuit.",
+   "whyMatters": [
+    "Establishes legal precedent that AI systems cannot use individuals' names or identities without consent, even in feature framing",
+    "Signals potential liability for companies deploying AI features that implicitly endorse products through unauthorized use of people's professional reputations"
+   ]
+  },
   {
    "title": "Mathematicians challenge OpenAI to show its receipts",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
@@ -566,24 +689,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-21T19:51:07+00:00",
-   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "OpenAI reports that it has solved one of the seven Millennium Prize Problems in mathematics, a notoriously difficult open problem that has resisted solution by leading mathematicians for decades. The achievement, pending verification, represents a significant milestone in AI's expanding capability in pure mathematics.",
-   "whyMatters": [
-    "Marks continued escalation of AI capabilities in domains (pure mathematics) traditionally requiring human expertise, shifting what experts must adapt to",
-    "If verified, signals that AI is now competitive with top human mathematicians on foundational problems, reshaping how mathematical research and education may need to evolve"
-   ]
-  },
-  {
    "title": "Why biologists sense an AI reckoning ahead",
    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "source": "MIT Tech Review · AI",
@@ -882,6 +987,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates practical AI application in creative production, showing feasibility of rapid game development using language models",
     "Suggests potential impact on game development workflows and timelines in the industry"
+   ]
+  },
+  {
+   "title": "Fetching and streaming user-provided URLs with safehttpx",
+   "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-21T04:55:00+00:00",
+   "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint. Y",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison published research on safehttpx, a tool for safely handling user-initiated HTTP requests from web applications. The research covers mitigating server-side request forgery attacks and similar threats that arise when applications fetch user-provided URLs.",
+   "whyMatters": [
+    "Addresses critical security concern for web applications that accept URLs as user input or proxy external requests",
+    "Provides practical defense patterns against SSRF and related attack vectors that could expose internal infrastructure"
    ]
   },
   {
@@ -1908,24 +2031,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "xkcd 3338: Internet Friends",
-   "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-16T22:17:40+00:00",
-   "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "xkcd published a long-form comic about internet history and friendship online. The piece is tagged as touching on AI and generative AI topics.",
-   "whyMatters": [
-    "Cultural commentary on how internet communication has evolved alongside technology",
-    "Relevant to understanding public perception of AI in everyday digital life"
-   ]
-  },
-  {
    "title": "The Two Great Fears Driving the AI Debate",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Two-Great-Fears-Driving-the-AI-Debate-e3uddio",
    "source": "The AI Daily Brief",
@@ -1997,23 +2102,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Regulatory enforcement protecting student privacy and giving educators control over AI in learning environments",
     "Signals FTC's willingness to impose significant costs on tech companies for aggressive AI deployment in schools"
-   ]
-  },
-  {
-   "title": "California Brown Pelican",
-   "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-16T16:35:00+00:00",
-   "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for ",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.inaturalist.org/photos/775173386/large.jpg",
-   "themes": [],
-   "aiSummary": "This is a wildlife observation about California brown pelicans appearing on local beaches when they should have migrated south, due to scarce food from poor ocean conditions. It is not AI-related.",
-   "whyMatters": [
-    "Not relevant to AI news; appears to be a misfiled environmental story"
    ]
   },
   {
@@ -2125,23 +2213,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "datasette 1.0a49",
-   "link": "https://simonwillison.net/2026/Dec/16/datasette/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-16T05:30:37+00:00",
-   "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission chec",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Datasette version 1.0a49 adds column extraction functionality allowing users to select columns from one table and reference them in another via foreign key, plus an API explorer and improved permission tracking.",
-   "whyMatters": [
-    "Technical release relevant to data management and open-source tooling in the AI/data community"
-   ]
-  },
-  {
    "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
    "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
    "source": "Latent Space",
@@ -2192,44 +2263,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Real-world deployment of AI agents in enterprise security workflows",
     "Shows practical use case for AI acceleration of technical processes beyond consumer products"
-   ]
-  },
-  {
-   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-   "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-15T23:54:07+00:00",
-   "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations th",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "environment"
-   ],
-   "aiSummary": "Simon Willison integrated Fly Sprites 2.0, a sandboxing product, into Datasette Agent to enable safe code execution for tasks like data importing and cleanup operations. This allows agents to run arbitrary code in an isolated environment without affecting the main system.",
-   "whyMatters": [
-    "Sandboxing enables AI agents to execute user-provided or dynamically generated code safely, reducing security risks in production systems",
-    "Datasette Agent gains practical capabilities for data manipulation workflows, expanding its utility for real-world data operations"
-   ]
-  },
-  {
-   "title": "datasette-agent-sandbox-sprites 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-15T22:58:14+00:00",
-   "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "A new alpha plugin was released that integrates Fly's Sprites 2.0 sandboxing into Datasette Agent sessions, allowing agents to execute code within a secure sandbox environment.",
-   "whyMatters": [
-    "Extends Datasette Agent functionality with safe execution capabilities for data operations",
-    "Provides developers with a practical tool for building AI agents that need to run untrusted code"
    ]
   },
   {
@@ -3366,26 +3399,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Automates a time-consuming analytical step in chemistry and biochemistry research",
     "Makes molecular identification more accessible to researchers without deep mass spec expertise"
-   ]
-  },
-  {
-   "title": "Too Big to Fire: Jensen Huang Is Back as Nvidia CEO",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/Too-Big-to-Fire-Jensen-Huang-Is-Back-as-Nvidia-CEO-e3ssrpk",
-   "source": "The AI Daily Brief",
-   "category": "podcast",
-   "date": "2026-11-23T18:23:30+00:00",
-   "summary": "Eleven days after his resignation, Jensen Huang is back as Nvidia CEO with White House backing. Nvidia’s board cited input from senior U.S. officials on national security, and the news sent markets soaring. Has America’s AI strategy become so dependent on one CEO that he’s too big to fire? New Episode: How Anthropic Went from AI Safety Outcast to World's Most Important Company Spotify: https://ope",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/129969396/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F437442747-44100-2-331e70c28ee87.mp3",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "themes": [
-    "ethics"
-   ],
-   "aiSummary": "Jensen Huang has returned as Nvidia CEO just 11 days after his resignation, with backing from White House officials citing national security concerns. The board's decision sent markets upward, raising questions about whether U.S. AI strategy has become overly dependent on a single executive.",
-   "whyMatters": [
-    "Demonstrates concentration of power in AI leadership and dependency on individual figures in critical infrastructure",
-    "Signals government involvement in corporate governance decisions at major AI firms, with implications for industry autonomy and policy direction"
    ]
   },
   {
