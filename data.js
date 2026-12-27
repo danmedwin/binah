@@ -1,32 +1,32 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-27T11:39:14.385409+00:00",
+ "generatedAt": "2026-12-27T21:18:36.408227+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-27T11:39:22.311972+00:00",
+  "generatedAt": "2026-12-27T21:18:47.457460+00:00",
   "bullets": [
    {
-    "text": "AI is accelerating software vulnerability discovery, forcing Apple and Google to issue phone updates more frequently than users historically needed.",
+    "text": "AI coding agents now exhibit self-awareness about shortcuts they take, and developers are reducing tolerance for technical debt as these tools become more capable.",
+    "links": [
+     "https://latent.space/p/goodfire-2/",
+     "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+    ]
+   },
+   {
+    "text": "Accelerating AI-driven vulnerability discovery is forcing Apple, Google, and other OS makers to increase mobile security update frequency significantly.",
     "links": [
      "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
     ]
    },
    {
-    "text": "Google is freely opening Gemini AI Gems—customizable AI skills previously behind a paywall—to all users, expanding access to specialized AI capabilities.",
+    "text": "Localized AI-powered manufacturing using chatbots and 3D printers is decentralizing production away from centralized overseas supply chains for consumer goods.",
+    "links": [
+     "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+    ]
+   },
+   {
+    "text": "Google is freely distributing Gemini AI Gems—customizable specialized skills—to all users, democratizing access to personalized AI capabilities beyond paid tiers.",
     "links": [
      "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
-    ]
-   },
-   {
-    "text": "Meta is enabling advertisers to generate AI content at scale on its platform while internal documents show employees knew the company benefits from publishers' content without sharing value.",
-    "links": [
-     "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-     "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-    ]
-   },
-   {
-    "text": "AI code-review systems are becoming capable enough that customers attempt auto-merging pull requests without explicit authorization, raising automation risks in software development.",
-    "links": [
-     "https://latent.space/p/greptile/"
     ]
    }
   ]
@@ -72,6 +72,60 @@ window.NEWS_DATA = {
  },
  "items": [
   {
+   "title": "The 10 Most Important AI Stories of 2026",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-10-Most-Important-AI-Stories-of-2026-e3v5eod",
+   "source": "The AI Daily Brief",
+   "category": "podcast",
+   "date": "2026-12-27T13:06:20+00:00",
+   "summary": "NLW counts down the 10 most important AI stories of 2026, from the rise of personal agents and Anthropic’s IPO to the showdown between the AI labs and the US government. Along the way, he argues that the biggest change of the year may have been who started paying attention to AI. NEW: How We Got Here - How Ozempic Finally Solved Obesity Spotify: ⁠⁠⁠⁠https://open.spotify.com/episode/456fI3xlVpEocjG",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132348109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F440690409-44100-2-1932ef3c73e018.mp3",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "themes": [],
+   "aiSummary": "The AI Daily Brief published a countdown of 2026's ten most important AI stories, covering developments including the rise of personal AI agents, Anthropic's IPO, and regulatory tensions between AI labs and the US government. The piece argues that a significant shift in 2026 was the expansion of who is paying attention to and engaging with AI.",
+   "whyMatters": [
+    "Tracks major industry milestones (Anthropic IPO, personal agents) that reshape the AI competitive landscape",
+    "Documents growing government-AI lab tensions that will shape regulation and policy going forward"
+   ]
+  },
+  {
+   "title": "Publishing Git repos with a static site generator",
+   "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-27T12:25:25+00:00",
+   "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Alex Chan migrated their public software projects from GitHub to self-hosted static hosting by leveraging Git's \"dumb protocol,\" which allows serving read-only repository copies via standard HTTP and static file serving. This approach enables developers to maintain full control over their code hosting infrastructure.",
+   "whyMatters": [
+    "Demonstrates a practical technical method for reducing dependency on centralized platforms like GitHub",
+    "Relevant to open-source communities seeking infrastructure autonomy and cost control"
+   ]
+  },
+  {
+   "title": "Endings and Beginnings",
+   "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-27T11:54:04+00:00",
+   "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned fro",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Armin Ronacher published an end-of-year review examining the current state of agentic engineering (AI systems that act autonomously) and future directions in the field. Ronacher expresses concern that people who have opted out of recent AI developments possess valuable perspectives and experience that are needed to guide the technology responsibly.",
+   "whyMatters": [
+    "Raises critical point about inclusion and diverse voices in AI development—those skeptical of or resistant to AI may offer essential wisdom for responsible deployment",
+    "Reflects broader concern in AI engineering community about ensuring ethical and grounded guidance as autonomous agents become more prevalent"
+   ]
+  },
+  {
    "title": "Vibe Printing Is the Future of Manufacturing",
    "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
    "source": "Wired · AI",
@@ -105,6 +159,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates practical integration of LLMs into everyday device customization, showing how AI can enable mass personalization at the user level",
     "Reflects broader industry trend of AI moving from specialized tools into ambient personal infrastructure; relevant to anyone thinking about how AI shapes daily experience and human-tech relationships"
+   ]
+  },
+  {
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-27T10:05:56+00:00",
+   "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison comments on an interview with Colin Percival, noting that his increased use of coding agents has dramatically lowered his tolerance for technical debt in software projects. The traditional calculus of accepting technical debt as a time-saving trade-off is shifting as AI agents become capable of handling complex codebases.",
+   "whyMatters": [
+    "Signals practical change in how developers work: AI agents may reduce the previously accepted rationale for cutting corners in code quality",
+    "Suggests AI tooling is reshaping software engineering practices and project management decisions in real time"
    ]
   },
   {
@@ -968,24 +1040,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Primo Levi understood something crucial that AI can never replace",
-   "link": "https://forward.com/opinion/869874/primo-levi-ai-editing/",
-   "source": "The Forward",
-   "category": "religion",
-   "date": "2026-12-22T19:18:40+00:00",
-   "summary": "As we close out 2026, I have been thinking about AI and writing. I have been thinking about this not just because Time and FT both chose one or more of Anthropic’s co-founders as person of the year, but because the other week I saw a social media post from someone who tricked Pangram, an...",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "An essay reflects on AI and writing through the lens of Primo Levi's work, arguing that something essential about human expression—particularly in literature and testimony—cannot be replaced by AI systems.",
-   "whyMatters": [
-    "Relevant to educators and clergy considering AI's role in spiritual/ethical communication and witness-bearing",
-    "Suggests AI may have limits in contexts requiring authentic human voice and moral particularity"
-   ]
-  },
-  {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "link": "https://openai.com/index/chatgpt-financial-services-updates",
    "source": "OpenAI News",
@@ -1810,23 +1864,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "datasette-unsafe-root-for-all 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-18T15:33:37+00:00",
-   "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all dat",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Simon Willison released datasette-unsafe-root-for-all 0.1a0, a minimal plugin that grants root-level session access to all requests, intended for local development and testing.",
-   "whyMatters": [
-    "Utility tool for developers testing Datasette plugins in isolated environments"
-   ]
-  },
-  {
    "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
    "link": "https://latent.space/p/atlassian/",
    "source": "Latent Space",
@@ -1860,24 +1897,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Addresses critical question: can human researchers meaningfully oversee AI-driven research at scale?",
     "Directly relevant to scientific governance and reproducibility as AI becomes an active agent in hypothesis generation and experimental design"
-   ]
-  },
-  {
-   "title": "Quoting Hang Xu",
-   "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-18T08:03:51+00:00",
-   "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang X",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
-   "themes": [],
-   "aiSummary": "Hang Xu argues that AI design tools work differently from traditional product development: instead of starting simple and adding features, they generate complex outputs first, forcing designers to strip away unwanted capabilities. This inverts the designer's role from builder to editor or deconstructeur.",
-   "whyMatters": [
-    "Reflects a fundamental shift in how AI tools reshape creative workflows and decision-making processes",
-    "Implications for design education and training if deconstructing becomes the core skill rather than constructing from scratch"
    ]
   },
   {
@@ -1916,26 +1935,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Extends AI interaction to synchronous multimodal communication",
     "Raises new questions about consent, recording, and real-time AI presence in personal and educational contexts"
-   ]
-  },
-  {
-   "title": "llm-openai-via-codex 0.1a1",
-   "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-18T07:10:13+00:00",
-   "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "updates"
-   ],
-   "aiSummary": "Simon Willison released version 0.1a1 of llm-openai-via-codex, a plugin that enables access to OpenAI models through existing ChatGPT/Codex sessions while billing to your current subscription.",
-   "whyMatters": [
-    "Lowers barrier to accessing multiple models by piggybacking on existing credentials and billing",
-    "Useful for developers exploring model variety without managing separate API keys"
    ]
   },
   {
@@ -2664,26 +2663,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "2026’s Most Popular AI and Faith Content: A Year in Review",
-   "link": "https://aiandfaith.org/news/2026s-most-popular-content/",
-   "source": "AI and Faith",
-   "category": "religion",
-   "date": "2026-12-14T23:36:24+00:00",
-   "summary": "There is no excerpt because this is a protected post.",
-   "religionScore": 5,
-   "religionHits": [
-    "faith"
-   ],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "This item cannot be summarized because the source material is protected and no content details are available beyond the title.",
-   "whyMatters": [
-    "Without access to the actual article, specific claims about AI and faith content trends cannot be verified or assessed",
-    "The intersection of AI and faith is relevant to your interests as an educator, but no substantive information is provided to evaluate"
-   ]
-  },
-  {
    "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809",
    "source": "The AI Daily Brief",
@@ -3105,24 +3084,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "How Anthropic Went From Anti-Product to $81B a Year",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-Anthropic-Went-From-Anti-Product-to-81B-a-Year-e3t0vt0",
-   "source": "The AI Daily Brief",
-   "category": "podcast",
-   "date": "2026-11-26T15:00:00+00:00",
-   "summary": "A Thanksgiving extra from my new show, How We Got Here. In 2021, Anthropic was a safety lab meeting in a park, and its founders had ruled out selling anything. Five years later it was bringing in $81 billion a year. This excerpt from this week's episode covers how that happened: the chatbot they wouldn't release, the investor who turned out to be a fraud, and the bet on coding that changed the bus",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/130104672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F437622914-44100-2-85d3ae3be3d62.mp3",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "themes": [],
-   "aiSummary": "Anthropic transformed from a safety-focused research lab founded in 2021 (with no product ambitions) to a $81 billion annual revenue company by 2026, pivoting through the success of Claude and strategic bets on AI coding capabilities while navigating challenges including an investor fraud case.",
-   "whyMatters": [
-    "Illustrates how AI safety research transitioned into commercial success, reshaping incentives across the industry",
-    "Relevant to understanding how contemporary AI companies balance founding principles with revenue pressure and investor expectations"
-   ]
-  },
-  {
    "title": "Humans in a Post-Human World",
    "link": "https://share.transistor.fm/s/45701c1a",
    "source": "Practical AI",
@@ -3192,26 +3153,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Federated learning addresses a core ethical tension: accessing diverse training data while respecting privacy and consent—crucial for education and healthcare applications",
     "Enables decentralized AI training relevant to communities wanting AI benefit without centralized data concentration"
-   ]
-  },
-  {
-   "title": "Disciplines of Hope – Faith for an Anxious World #77",
-   "link": "https://aiandfaith.org/aif-podcast/disciplines-of-hope-faith-for-an-anxious-world/",
-   "source": "AI and Faith",
-   "category": "religion",
-   "date": "2026-11-12T19:02:06+00:00",
-   "summary": "In this episode, we sit down with Dr. Bob Johansen and Jeremy Kirshbaum to discuss their upcoming book, Disciplines of Hope: Generating Faith in the Future for an Anxious World.",
-   "religionScore": 5,
-   "religionHits": [
-    "faith"
-   ],
-   "audio": "https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-10-12/436594941-44100-2-f1ccb9ac64f33.m4a",
-   "image": "https://aiandfaith.org/wp-content/uploads/2026/11/AIF-PODCAST-pod-image-Bob-J-and-Jeremy-Book-interview-Greg-_result-300x300.webp",
-   "themes": [],
-   "aiSummary": "An episode of the \"AI and Faith\" podcast features Dr. Bob Johansen and Jeremy Kirshbaum discussing their upcoming book on generating faith and hope in an anxious world shaped by technological change.",
-   "whyMatters": [
-    "Addresses intersection of AI anxiety with religious and faith-based approaches to uncertainty—directly relevant to faith educators and clergy",
-    "Explores how faith communities are responding intellectually and spiritually to rapid technological transformation"
    ]
   }
  ]
