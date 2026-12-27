@@ -1,32 +1,32 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-27T10:40:35.002714+00:00",
+ "generatedAt": "2026-12-27T11:39:14.385409+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-27T10:40:43.820596+00:00",
+  "generatedAt": "2026-12-27T11:39:22.311972+00:00",
   "bullets": [
    {
-    "text": "Google is making customizable AI skills (Gemini Gems) freely available to all users, expanding access to specialized AI capabilities beyond paid tiers.",
+    "text": "AI is accelerating software vulnerability discovery, forcing Apple and Google to issue phone updates more frequently than users historically needed.",
+    "links": [
+     "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+    ]
+   },
+   {
+    "text": "Google is freely opening Gemini AI Gems—customizable AI skills previously behind a paywall—to all users, expanding access to specialized AI capabilities.",
     "links": [
      "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
     ]
    },
    {
-    "text": "AI code review automation is advancing faster than governance—customers auto-merged pull requests before vendors formally approved it, raising workflow-safety questions.",
-    "links": [
-     "https://latent.space/p/greptile/"
-    ]
-   },
-   {
-    "text": "Meta is scaling AI-generated advertising on its platform while internal documents reveal employees knew the practice diverts traffic and value from publishers.",
+    "text": "Meta is enabling advertisers to generate AI content at scale on its platform while internal documents show employees knew the company benefits from publishers' content without sharing value.",
     "links": [
      "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
      "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
     ]
    },
    {
-    "text": "Public acceptance of AI-generated content has shifted sharply from skepticism to enthusiasm, with synthetic media gaining mainstream online engagement.",
+    "text": "AI code-review systems are becoming capable enough that customers attempt auto-merging pull requests without explicit authorization, raising automation risks in software development.",
     "links": [
-     "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
+     "https://latent.space/p/greptile/"
     ]
    }
   ]
@@ -71,6 +71,24 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Vibe Printing Is the Future of Manufacturing",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-27T11:00:00+00:00",
+   "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "A manufacturing movement is using AI chatbots and 3D printers to enable localized production of toys, props, and housewares, shifting away from centralized manufacturing in China. This decentralized approach is being framed as a future trend in how goods are made.",
+   "whyMatters": [
+    "Changes supply chain economics and manufacturing geography, potentially affecting global trade patterns and factory employment",
+    "Democratizes production capability for small creators and home manufacturers who previously relied on large factories or outsourcing"
+   ]
+  },
   {
    "title": "It’s Official. I’m a Widget Guy Now",
    "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
@@ -1189,24 +1207,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Major capability improvements without price increases represent substantial value gains for users",
     "Commercial strategy of holiday promotions and usage allowances affects adoption and developer retention"
-   ]
-  },
-  {
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-21T21:52:38+00:00",
-   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Congress passed legislation to restrict China's access to advanced AI chips, reportedly prompted by concerns raised during discussions involving Nvidia CEO Jensen Huang. The measures are designed to slow China's development of advanced AI capabilities.",
-   "whyMatters": [
-    "Represents direct U.S. government intervention in the AI chip supply chain, reshaping competitive dynamics between the U.S. and China",
-    "Will likely affect chip availability, pricing, and AI development timelines globally, including for academic and commercial institutions"
    ]
   },
   {
@@ -2661,6 +2661,26 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Concentration of AI advantage among well-resourced firms is accelerating, creating competitive inequality within industries and raising questions about market consolidation",
     "Organizations need to begin preparing now for agentic systems, making this a critical planning moment for educational and institutional leaders"
+   ]
+  },
+  {
+   "title": "2026’s Most Popular AI and Faith Content: A Year in Review",
+   "link": "https://aiandfaith.org/news/2026s-most-popular-content/",
+   "source": "AI and Faith",
+   "category": "religion",
+   "date": "2026-12-14T23:36:24+00:00",
+   "summary": "There is no excerpt because this is a protected post.",
+   "religionScore": 5,
+   "religionHits": [
+    "faith"
+   ],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "This item cannot be summarized because the source material is protected and no content details are available beyond the title.",
+   "whyMatters": [
+    "Without access to the actual article, specific claims about AI and faith content trends cannot be verified or assessed",
+    "The intersection of AI and faith is relevant to your interests as an educator, but no substantive information is provided to evaluate"
    ]
   },
   {
