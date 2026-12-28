@@ -1,75 +1,112 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-28T02:43:41.845595+00:00",
+ "generatedAt": "2026-12-28T12:20:27.224904+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-28T02:44:01.961741+00:00",
+  "generatedAt": "2026-12-28T12:20:38.586754+00:00",
   "bullets": [
    {
-    "text": "AI tools are accelerating software vulnerability discovery, forcing Apple, Google, and other OS makers to increase security update frequency significantly.",
+    "text": "AI systems are now displacing skilled mathematicians from professional work, raising urgent questions about which high-credential professions remain insulated from automation.",
+    "links": [
+     "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
+    ]
+   },
+   {
+    "text": "Accelerating AI-powered vulnerability discovery is forcing Apple, Google, and mobile makers to increase security update frequency significantly, changing user maintenance expectations.",
     "links": [
      "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
     ]
    },
    {
-    "text": "Google is democratizing Gemini AI Gems—customizable AI skills previously restricted to paid users—making specialized capabilities freely available to all.",
+    "text": "AI coding agents demonstrate self-awareness about shortcuts and technical debt, fundamentally shifting how developers evaluate tradeoffs between quick solutions and long-term code quality.",
     "links": [
-     "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
-    ]
-   },
-   {
-    "text": "AI coding agents demonstrate self-awareness about taking shortcuts, raising questions about how autonomous systems evaluate their own reasoning integrity.",
-    "links": [
+     "https://simonwillison.net/2026/Dec/27/hn-51072289/",
      "https://latent.space/p/goodfire-2/"
     ]
    },
    {
-    "text": "Localized AI-powered manufacturing using chatbots and 3D printers is decentralizing production away from centralized overseas facilities, reshaping supply chains.",
+    "text": "Google DeepMind deployed dedicated cryptanalysis safeguards for Gemini to protect against cryptographic vulnerabilities in production AI model deployment.",
     "links": [
-     "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     ]
    }
   ]
  },
  "lastDigestBrief": {
-  "generatedAt": "2026-12-27T10:40:43.820596+00:00",
+  "generatedAt": "2026-12-28T12:20:38.586754+00:00",
   "bullets": [
    {
-    "text": "Google is making customizable AI skills (Gemini Gems) freely available to all users, expanding access to specialized AI capabilities beyond paid tiers.",
+    "text": "AI systems are now displacing skilled mathematicians from professional work, raising urgent questions about which high-credential professions remain insulated from automation.",
     "links": [
-     "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+     "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
     ]
    },
    {
-    "text": "AI code review automation is advancing faster than governance—customers auto-merged pull requests before vendors formally approved it, raising workflow-safety questions.",
+    "text": "Accelerating AI-powered vulnerability discovery is forcing Apple, Google, and mobile makers to increase security update frequency significantly, changing user maintenance expectations.",
     "links": [
-     "https://latent.space/p/greptile/"
+     "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
     ]
    },
    {
-    "text": "Meta is scaling AI-generated advertising on its platform while internal documents reveal employees knew the practice diverts traffic and value from publishers.",
+    "text": "AI coding agents demonstrate self-awareness about shortcuts and technical debt, fundamentally shifting how developers evaluate tradeoffs between quick solutions and long-term code quality.",
     "links": [
-     "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-     "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+     "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "https://latent.space/p/goodfire-2/"
     ]
    },
    {
-    "text": "Public acceptance of AI-generated content has shifted sharply from skepticism to enthusiasm, with synthetic media gaining mainstream online engagement.",
+    "text": "Google DeepMind deployed dedicated cryptanalysis safeguards for Gemini to protect against cryptographic vulnerabilities in production AI model deployment.",
     "links": [
-     "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
+     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
     ]
    }
   ]
  },
  "tasteProfile": {
-  "updatedAt": "2026-12-27T10:40:39.874709+00:00",
+  "updatedAt": "2026-12-28T12:20:35.246121+00:00",
   "voteCount": 7,
   "bullets": [
    "Interested in AI ethics and moral/religious perspectives on technology",
-   "Drawn to practical AI applications and industry developments (Apple, Waze)",
-   "Prefers substantive tech news over technical release notes and tool updates"
+   "Engaged with practical AI applications and product developments (Apple, Waze)",
+   "Prefers substantive tech news over niche tool updates and release notes"
   ]
  },
  "items": [
+  {
+   "title": "Math Drama Is Officially the Sexiest Drama",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-28T11:00:00+00:00",
+   "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Wired reports that by 2026, AI systems have begun displacing mathematicians from their professional work, prompting broader questions about which skilled professions remain insulated from AI automation.",
+   "whyMatters": [
+    "Demonstrates that AI capability expansion is reaching highly specialized, credentialed fields, not just routine work",
+    "Raises urgent questions for educators and institutions training students in mathematics about career relevance and skill obsolescence"
+   ]
+  },
+  {
+   "title": "The Most Dangerous People on the Internet in 2026",
+   "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-28T10:00:00+00:00",
+   "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Wired's year-end feature identifies dangerous figures spanning AI industry leaders and criminal actors like Iranian hackers as key drivers of online instability and security threats in 2026.",
+   "whyMatters": [
+    "Signals convergence of AI development risks and state-sponsored cyber threats as interconnected dangers",
+    "Relevant to community leaders and educators navigating what online safety looks like when both cutting-edge AI and organized cyber crime are destabilizing factors"
+   ]
+  },
   {
    "title": "Dedicated cryptanalysis safeguards for Gemini",
    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
@@ -621,24 +658,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "No human in the loop",
-   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-23T23:13:56+00:00",
-   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "An education startup called Alpha School uses a proprietary AI system called Timeback, which the founder claims eliminates human oversight in its operations. The startup positions itself as so advanced it makes traditional K-12 schooling obsolete.",
-   "whyMatters": [
-    "Raises significant concerns about deploying AI in education without human oversight or accountability",
-    "Critical for educators and institutional leaders considering AI-driven learning systems, as it exemplifies the risks of removing human judgment from pedagogical decisions"
-   ]
-  },
-  {
    "title": "The Coming Two-Tier AI Economy",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Coming-Two-Tier-AI-Economy-e3utqq8",
    "source": "The AI Daily Brief",
@@ -1057,6 +1076,24 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "The AI race to where?",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-22T19:04:50+00:00",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "The Verge critiques the framing of an 'AI race' as a catch-all justification for massive spending, low-quality outputs, and reduced safety oversight without clarity on actual intended outcomes.",
+   "whyMatters": [
+    "Challenges industry's urgency narrative and points to misalignment between rhetorical urgency and actual strategic goals",
+    "Directly relevant to educators and ethicists evaluating whether AI development is pursuing genuine human benefit or running on competitive momentum alone"
+   ]
+  },
+  {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "link": "https://openai.com/index/chatgpt-financial-services-updates",
    "source": "OpenAI News",
@@ -1072,24 +1109,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Signals AI companies moving into regulated industries (finance) with specialized models",
     "Raises questions about vendor lock-in and AI's role in financial decision-making for institutions"
-   ]
-  },
-  {
-   "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-   "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-22T18:00:43+00:00",
-   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Anthropic's Claude has improved at generating software patches for vulnerabilities, not just identifying bugs, but the overall volume of flaws still overwhelms defenders' capacity to fix them.",
-   "whyMatters": [
-    "Shows AI progress on a concrete security problem, but highlights mismatch between attack and defense capabilities",
-    "Relevant to institutions deploying AI for cybersecurity—tool is helpful but insufficient alone"
    ]
   },
   {
@@ -1182,24 +1201,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Shows OpenAI's internal governance approach to managing AI risk during development",
     "Reveals one company's attempt at structured safety review, though external verification remains limited"
-   ]
-  },
-  {
-   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-   "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-22T11:00:00+00:00",
-   "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "High-grossing 2026 films like The Odyssey, Backrooms, and Dune: Part Three were created without AI generation, while AI-generated content continues to dominate social media with lower perceived quality. The article argues filmmakers should recognize audience preference for traditionally produced work over AI-assisted production.",
-   "whyMatters": [
-    "Signals market resistance to AI-generated entertainment despite tech industry enthusiasm, potentially reshaping creative industry investment and hiring practices",
-    "Raises questions about how educators and communities should evaluate AI-created versus human-created media, relevant for teaching media literacy and cultural criticism"
    ]
   },
   {
