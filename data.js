@@ -1,32 +1,33 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-29T13:23:25.119811+00:00",
+ "generatedAt": "2026-12-29T22:37:33.714959+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-29T13:23:32.602028+00:00",
+  "generatedAt": "2026-12-29T22:37:47.145759+00:00",
   "bullets": [
    {
-    "text": "Anthropic secretly scanned users' devices with undisclosed module in Claude Desktop before removing it after discovery, triggering developer backlash and sentiment crisis.",
+    "text": "Sony trained AI on PlayStation user data for months before notifying users in late December, raising privacy concerns as companies obscure AI data practices.",
+    "links": [
+     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    ]
+   },
+   {
+    "text": "Anthropic discovered and removed a secret device-scanning module from Claude Desktop without user consent, triggering developer backlash despite rising stock valuations.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "https://latent.space/p/ainews-declaude/"
     ]
    },
    {
-    "text": "Trump will allow AI chip export controls limiting China access to become law despite calling the bill misguided, signaling ongoing US-China AI competition tensions.",
+    "text": "Congress prepares regulatory action against Big Tech on AI accountability and energy costs, while Trump allows AI chip export controls to become law without signing.",
     "links": [
+     "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
      "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     ]
    },
    {
-    "text": "AI systems are now displacing skilled professionals including mathematicians from their work, raising broader questions about which professions remain insulated from automation.",
+    "text": "Jewish students use AI for Torah study while maintaining rabbi relationships, exemplifying intentional integration of technology without displacing foundational education.",
     "links": [
-     "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
-    ]
-   },
-   {
-    "text": "Brain-computer interface developers are moving from theory to practical implementation of direct AI integration with human cognition.",
-    "links": [
-     "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/"
+     "https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis"
     ]
    }
   ]
@@ -71,6 +72,121 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "link": "https://latent.space/p/dailygram/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-29T21:57:06+00:00",
+   "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c1c0-c9e7-7c18-9c91-2cc637efba91/01a2c3c7-787a-7707-9009-8a7db049e245.mp3",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/34b5465d-aff4-4d41-a927-ca1fbf9ee8e6/Podcast-A.jpg?t=1798580985",
+   "themes": [],
+   "aiSummary": "Kwindla Hultman Kramer, co-founder of Daily and head of open source at Deepgram, discusses how conversational AI is becoming the future interface for computing, using examples like asking a conference concierge for directions that the system understands and fulfills directly. The piece explores how speech and natural conversation replace traditional command-based interaction.",
+   "whyMatters": [
+    "Reflects industry shift toward voice/conversational interfaces as primary computing paradigm, moving beyond text-based interaction",
+    "Relevant to educators considering how students will interact with AI tools—natural conversation may democratize access but also change what it means to 'ask' or 'learn'"
+   ]
+  },
+  {
+   "title": "Datasette video advent calendar retrospective",
+   "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-29T20:24:35+00:00",
+   "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Usi",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
+   "themes": [],
+   "aiSummary": "Simon Willison published a 25-day video advent calendar in December 2026 showcasing features added to Datasette, a data tools ecosystem, with Willison recording 22 videos and Alex Garcia contributing 3, intended to highlight incremental improvements across the year. The retrospective examines the project's goals, feature launches, and production process.",
+   "whyMatters": [
+    "Demonstrates practical developer education approach through short, focused video content—useful model for teaching AI and data tools",
+    "Shows how open-source communities document and communicate technical progress, applicable to educators teaching development practices"
+   ]
+  },
+  {
+   "title": "How I Use AI Now vs. a Year Ago",
+   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-I-Use-AI-Now-vs--a-Year-Ago-e3vav27",
+   "source": "The AI Daily Brief",
+   "category": "podcast",
+   "date": "2026-12-29T18:00:00+00:00",
+   "summary": "NLW breaks down how dramatically his use of AI has changed in just 12 months, from building custom teams of agents to directing entire projects by voice. He shares which once-essential AI practices he’s abandoned, what’s replaced them and how to get more out of AI in 2027. NEW: How We Got Here - How Your Childhood Became a Business Model Spotify: ⁠⁠https://open.spotify.com/episode/1ECq9QWjnzzGurIC",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "https://anchor.fm/s/f7cac464/podcast/play/132528647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F440931246-44100-2-b94cffd0500ce.mp3",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
+   "themes": [],
+   "aiSummary": "NLW describes significant changes in his AI usage over one year, moving from building custom agent teams toward directing entire projects by voice, and identifies AI practices he's discontinued in favor of newer approaches. He provides guidance on maximizing AI value in 2027.",
+   "whyMatters": [
+    "Illustrates rapid evolution in how practitioners deploy AI—voice-driven project direction represents shift in human-AI collaboration patterns",
+    "Useful benchmark for educators tracking how AI tools and workflows are evolving for learners to understand current best practices"
+   ]
+  },
+  {
+   "title": "These teens are using AI to study Torah, but not to replace their rabbis",
+   "link": "https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis",
+   "source": "JTA",
+   "category": "religion",
+   "date": "2026-12-29T15:00:00+00:00",
+   "summary": "Aware of the warnings, students are finding ways to incorporate AI without sacrificing the traditions of Jewish learning. --",
+   "religionScore": 15,
+   "religionHits": [
+    "jewish",
+    "rabbi",
+    "torah"
+   ],
+   "audio": "",
+   "image": "https://www.jta.org/wp-content/uploads/2026/12/Untitled-Design-58.jpg",
+   "themes": [],
+   "aiSummary": "Jewish high school and college students are incorporating AI into their Torah study while intentionally maintaining traditional learning relationships with rabbis, finding ways to use the technology without displacing foundational Jewish educational practices. The piece addresses student awareness of concerns about AI while seeking balanced integration.",
+   "whyMatters": [
+    "Direct example of religious education navigating AI integration thoughtfully—students use AI as tool while preserving core traditions of rabbi-student interpretation and dialogue",
+    "Models how religious communities can adopt AI without losing pedagogical or spiritual distinctiveness; shows students setting their own boundaries"
+   ]
+  },
+  {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-29T14:17:59+00:00",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "ethics",
+    "environment"
+   ],
+   "aiSummary": "Democrats campaigned in the 2026 midterms on regulating Big Tech and AI, with messaging focused on accountability and affordability, particularly around concerns that AI data centers drive up energy costs. They now have the opportunity to advance these regulatory plans starting in January.",
+   "whyMatters": [
+    "Policy momentum: Congressional action on AI regulation could reshape how the industry operates, affecting everything from data practices to energy infrastructure",
+    "Educational and community impact: Regulation of data usage and energy costs may influence how schools and institutions can afford AI tools and services"
+   ]
+  },
+  {
+   "title": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-29T14:14:03+00:00",
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Sony has been training its AI systems on personal data collected from PlayStation user accounts for several months, though users received notification of this change in the updated privacy policy only on December 26th. The notification came weeks after the practice reportedly began.",
+   "whyMatters": [
+    "Raises data consent and transparency issues central to AI governance—users unaware their personal data was being used for AI training",
+    "Affects tech industry accountability; illustrates how companies may implement AI data practices before clearly informing users, relevant to policy discussions around AI training data ethics"
+   ]
+  },
   {
    "title": "Anthropic removes Claude feature that silently scanned your devices",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
@@ -141,24 +257,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Growing distrust between developers and AI companies signals potential fracture in the AI industry ecosystem that could affect tooling adoption and open-source alternatives",
     "Illustrates tension between corporate financial success and community trust—developers choosing to uninstall widely-used tools represents a shift in how technologists evaluate AI companies"
-   ]
-  },
-  {
-   "title": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
-   "link": "https://religionnews.com/2026/12/28/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances/",
-   "source": "Religion News Service",
-   "category": "religion",
-   "date": "2026-12-28T19:23:40+00:00",
-   "summary": "LONDON (AP) — While he did not directly refer to artificial intelligence in his speech, Charles has made regulating AI one of his priority interests this year.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "King Charles highlighted the need for compassion during rapid technological advancement in his Christmas speech, with AI regulation emerging as a priority interest for him this year.",
-   "whyMatters": [
-    "Religious and moral leadership engaging with AI policy; a prominent faith figure calling for ethical frameworks rather than leaving tech regulation to industry alone",
-    "Signals that established institutions (monarchy, faith communities) are positioning themselves as voices in AI governance conversations"
    ]
   },
   {
@@ -711,24 +809,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-24T13:08:03+00:00",
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Internal Meta documents filed in copyright litigation reveal employees acknowledged that training AI models on publishers' content generates value that isn't shared with those publishers. One employee explicitly noted Meta is \"benefitting from their content without sharing the benefits.\"",
-   "whyMatters": [
-    "Directly contradicts public claims about fair training practices; shows internal awareness of harm to publishers and journalism",
-    "Shapes copyright and AI regulation debates; has implications for content creators and information ecosystems"
-   ]
-  },
-  {
    "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
    "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
    "source": "Wired · AI",
@@ -837,27 +917,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Signals a shift toward tiered AI access that could widen gaps between well-funded organizations and others",
     "Policy moves (chip restrictions, acquisition scrutiny) indicate governments are actively intervening to shape AI market structure and competitive balance"
-   ]
-  },
-  {
-   "title": "A guide to Congress’ big plans for Big Tech",
-   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-23T20:16:31+00:00",
-   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "ethics",
-    "environment"
-   ],
-   "aiSummary": "Democrats campaigned in the 2026 midterms on regulating Big Tech and AI, with messaging focused on accountability and affordability, particularly around concerns that AI data centers drive up energy costs. They now have the opportunity to advance these regulatory plans starting in January.",
-   "whyMatters": [
-    "Policy momentum: Congressional action on AI regulation could reshape how the industry operates, affecting everything from data practices to energy infrastructure",
-    "Educational and community impact: Regulation of data usage and energy costs may influence how schools and institutions can afford AI tools and services"
    ]
   },
   {
@@ -1956,23 +2015,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "ijson-pyodide 3.6.0.post1",
-   "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-18T17:30:39+00:00",
-   "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that D",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Simon Willison published ijson-pyodide 3.6.0.post1, a WebAssembly wheel for the ijson JSON streaming parser library, as a temporary workaround until an official PyPI wheel is available.",
-   "whyMatters": [
-    "Enables Python JSON parsing in browser-based environments (Pyodide), expanding use cases for data processing tools"
-   ]
-  },
-  {
    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
    "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
    "source": "Ars Technica · AI",
@@ -2623,24 +2665,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Real-world deployment of AI agents in enterprise security workflows",
     "Shows practical use case for AI acceleration of technical processes beyond consumer products"
-   ]
-  },
-  {
-   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-   "link": "https://latent.space/p/harbor/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-12-15T21:51:03+00:00",
-   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/91575799-e4fe-44a5-acdf-7c3591972904/Harbor-cover.jpg?t=1797371352",
-   "themes": [],
-   "aiSummary": "Harbor has become the standard evaluation framework for AI agents, gaining significant adoption since its origins in Terminal-Bench, as evidenced by standing-room-only attendance at community events and presence at major conferences.",
-   "whyMatters": [
-    "Reflects maturation of AI agent benchmarking as a critical infrastructure for the industry",
-    "Harbor's standardization enables better comparisons and acceleration of agent capability development"
    ]
   },
   {
@@ -3318,24 +3342,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Highlights trust and transparency challenges between AI labs and the public regarding model capabilities",
     "Introduces industry norms around deliberate 'speed limits' on AI self-improvement cycles as a safety mechanism"
-   ]
-  },
-  {
-   "title": "The Personal Software People Are Actually Building With AI",
-   "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Personal-Software-People-Are-Actually-Building-With-AI-e3t75sd",
-   "source": "The AI Daily Brief",
-   "category": "podcast",
-   "date": "2026-11-29T12:33:46+00:00",
-   "summary": "People are using AI to build software that fits the way they work, from a CRM that updates itself from emails and meetings to a studio built around a single podcast. Drawing on 14 real-world examples, NLW explains how to spot a recurring task worth building a tool around and what it takes to keep that tool working when your coworkers start relying on it. YEAR END LISTENER SURVEY: ⁠https://aidailyb",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "https://anchor.fm/s/f7cac464/podcast/play/130307405/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F437899911-44100-2-5e98b94e4420f8.mp3",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/41472609/41472609-1752234663609-8665756a468e5.jpg",
-   "themes": [],
-   "aiSummary": "People are building custom AI-powered software tools tailored to their specific workflows, such as CRMs that auto-update from emails or podcast-centered studios. The article draws on 14 real examples to show how to identify repetitive tasks worth automating and maintain these tools as team dependencies grow.",
-   "whyMatters": [
-    "Demonstrates practical AI adoption beyond hype—focusing on concrete productivity gains for individuals and teams",
-    "Highlights the shift toward customizable, workflow-specific AI rather than one-size-fits-all platforms"
    ]
   },
   {
