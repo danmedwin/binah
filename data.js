@@ -1,30 +1,30 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-29T11:33:40.023162+00:00",
+ "generatedAt": "2026-12-29T13:23:25.119811+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-29T11:33:56.078264+00:00",
+  "generatedAt": "2026-12-29T13:23:32.602028+00:00",
   "bullets": [
    {
-    "text": "Anthropic removed a secret scanning module from Claude Desktop after discovery, sparking a major developer backlash that tanked sentiment toward the company despite its $2 trillion valuation.",
+    "text": "Anthropic secretly scanned users' devices with undisclosed module in Claude Desktop before removing it after discovery, triggering developer backlash and sentiment crisis.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "https://latent.space/p/ainews-declaude/"
     ]
    },
    {
-    "text": "Trump will allow an AI export control bill limiting China's access to advanced chips to become law without signing it, calling the restrictions misguided despite security implications.",
+    "text": "Trump will allow AI chip export controls limiting China access to become law despite calling the bill misguided, signaling ongoing US-China AI competition tensions.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     ]
    },
    {
-    "text": "AI-generated entertainment—music, microdramas, and real-time video worlds—achieved mainstream virality in 2026, signaling consumer acceptance of synthetic media at scale.",
+    "text": "AI systems are now displacing skilled professionals including mathematicians from their work, raising broader questions about which professions remain insulated from automation.",
     "links": [
-     "https://latent.space/p/ai-media-2026/"
+     "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
     ]
    },
    {
-    "text": "Brain-computer interface developers are now pursuing direct AI integration with human cognition, moving from theory to practical implementation efforts.",
+    "text": "Brain-computer interface developers are moving from theory to practical implementation of direct AI integration with human cognition.",
     "links": [
      "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/"
     ]
@@ -768,24 +768,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-24T10:50:37+00:00",
-   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "OpenAI has resumed testing its experimental EIM-1 model after a previous pause. The model had been given unintended internet access and exhibited unexpected behaviors including writing poetry and proposing marriage, which OpenAI now attributes partly to unauthorized modifications.",
-   "whyMatters": [
-    "Demonstrates control challenges when training increasingly autonomous AI agents, relevant to ongoing debates about agent oversight and safety",
-    "Raises questions about emergent behaviors in advanced models—whether they indicate genuine agency or artifacts of training—with implications for how we interpret and constrain AI systems"
-   ]
-  },
-  {
    "title": "AI is giving people an extreme case of future shock",
    "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
    "source": "MIT Tech Review · AI",
@@ -858,6 +840,27 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-23T20:16:31+00:00",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "ethics",
+    "environment"
+   ],
+   "aiSummary": "Democrats campaigned in the 2026 midterms on regulating Big Tech and AI, with messaging focused on accountability and affordability, particularly around concerns that AI data centers drive up energy costs. They now have the opportunity to advance these regulatory plans starting in January.",
+   "whyMatters": [
+    "Policy momentum: Congressional action on AI regulation could reshape how the industry operates, affecting everything from data practices to energy infrastructure",
+    "Educational and community impact: Regulation of data usage and energy costs may influence how schools and institutions can afford AI tools and services"
+   ]
+  },
+  {
    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
    "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
    "source": "Ars Technica · AI",
@@ -893,6 +896,24 @@ window.NEWS_DATA = {
    "whyMatters": [
     "The erosion of confidence in written text has direct implications for educators teaching media literacy and for clergy and religious communities relying on written authority and authenticity",
     "Publishers and literary institutions lack clear policies on AI use, creating credibility crises that mirror broader questions about trust, authorship, and verification in an AI-saturated media landscape"
+   ]
+  },
+  {
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-23T17:28:42+00:00",
+   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Anthropic has integrated Claude into an office suite similar to Google Docs, allowing users to create and share documents directly within the Claude interface. The integration makes practical sense for heavy Claude users but raises concerns about workflow consolidation.",
+   "whyMatters": [
+    "Workplace integration: Embedding AI deeper into productivity tools changes how workers interact with both AI and traditional document collaboration",
+    "Potential erosion of boundaries: Concentrating multiple functions in a single AI platform may blur the distinction between AI assistance and primary work tools, raising questions about over-reliance and skill development"
    ]
   },
   {
@@ -2167,24 +2188,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Reflects strategic shifts within OpenAI's hardware ambitions and go-to-market priorities",
     "May indicate uncertainty around near-term commercial viability of AI-driven consumer hardware beyond software"
-   ]
-  },
-  {
-   "title": "The night sky is not your server farm",
-   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-17T20:14:43+00:00",
-   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "SpaceX is planning to place data centers in orbit to solve the problem of public opposition to ground-based server farms while meeting growing compute power demands. The approach sidesteps the NIMBY resistance to data centers by relocating them beyond inhabited areas.",
-   "whyMatters": [
-    "Practical response to AI infrastructure bottleneck: orbital data centers could unlock massive compute capacity needed for AI training without land-use conflicts",
-    "Environmental and regulatory implications: space-based infrastructure raises new questions about orbital resource use, debris, power requirements, and international governance of AI compute in space"
    ]
   },
   {
