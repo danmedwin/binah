@@ -1,37 +1,33 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-30T11:12:11.435293+00:00",
+ "generatedAt": "2026-12-30T12:38:20.910058+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-30T11:12:24.090159+00:00",
+  "generatedAt": "2026-12-30T12:38:29.106656+00:00",
   "bullets": [
    {
-    "text": "Google again discontinues an AI feature users depended on, removing Camera Coach from Pixel 10/11—a pattern of hyped launches followed by quiet cancellations that undermines consumer trust.",
+    "text": "Major AI companies face mounting privacy crises: Sony trained on PlayStation user data, Anthropic secretly scanned devices, and AI agents expose personal information in novel ways.",
+    "links": [
+     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+    ]
+   },
+   {
+    "text": "Google again axed a hyped Pixel AI feature post-launch, continuing a pattern of abandoned on-device capabilities despite public promotion.",
     "links": [
      "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
     ]
    },
    {
-    "text": "AI agents create unprecedented privacy risks beyond targeting, capable of exposing personal data through autonomous task execution on users' behalf in novel, hard-to-detect ways.",
+    "text": "Trump permits AI chip export controls to become law without signing, constraining US-China technology competition despite his opposition.",
     "links": [
-     "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+     "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     ]
    },
    {
-    "text": "Sony trained AI systems on PlayStation user data for months before notifying users in late December, exemplifying how companies embed data-harvesting into updated terms after the fact.",
+    "text": "AI is now displacing skilled professionals like mathematicians from core work, raising questions about which fields remain insulated from automation.",
     "links": [
-     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-    ]
-   },
-   {
-    "text": "Meta's AI chief predicted AI will eventually surpass humans and render work unnecessary—a consequential statement from an executive building systems intended to augment rather than replace human capability.",
-    "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
-    ]
-   },
-   {
-    "text": "Jewish students are integrating AI into Torah study while deliberately preserving direct learning relationships with rabbis, demonstrating how religious communities can adopt tools without displacing foundational human mentorship.",
-    "links": [
-     "https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis"
+     "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
     ]
    }
   ]
@@ -998,6 +994,25 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "title": "The year AI hacked it all",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-23T19:09:02+00:00",
+   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "2026 saw a surge of AI-related cybersecurity incidents and breaches, with new security problems and disclosures emerging at an accelerating pace starting in April. The year demonstrated both the scale of AI security vulnerabilities and the growing efforts by researchers and practitioners to address them.",
+   "whyMatters": [
+    "Widespread AI security failures signal that the industry's rapid deployment has outpaced its ability to secure systems against attack and misuse",
+    "Organizations and educators using AI tools need to understand the evolving threat landscape and implement stronger safeguards for sensitive data and systems",
+    "Policy and industry standards around AI security are increasingly urgent as breaches affect institutional trust and public safety"
+   ]
+  },
+  {
    "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
    "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
    "source": "Ars Technica · AI",
@@ -1319,24 +1334,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Maintains compatibility between complementary web framework tools",
     "Shows dependency management challenge in open-source ecosystems where manual tracking is needed"
-   ]
-  },
-  {
-   "title": "The AI race to where?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-22T19:04:50+00:00",
-   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "The Verge critiques the framing of an 'AI race' as a catch-all justification for massive spending, low-quality outputs, and reduced safety oversight without clarity on actual intended outcomes.",
-   "whyMatters": [
-    "Challenges industry's urgency narrative and points to misalignment between rhetorical urgency and actual strategic goals",
-    "Directly relevant to educators and ethicists evaluating whether AI development is pursuing genuine human benefit or running on competitive momentum alone"
    ]
   },
   {
