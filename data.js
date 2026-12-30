@@ -1,30 +1,35 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-30T03:20:38.894256+00:00",
+ "generatedAt": "2026-12-30T11:12:11.435293+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-30T03:20:49.045734+00:00",
+  "generatedAt": "2026-12-30T11:12:24.090159+00:00",
   "bullets": [
    {
-    "text": "Meta's AI chief predicted AI systems will surpass humans, eventually making human labor unnecessary—a stark statement about AI trajectory from one of the industry's leading voices.",
+    "text": "Google again discontinues an AI feature users depended on, removing Camera Coach from Pixel 10/11—a pattern of hyped launches followed by quiet cancellations that undermines consumer trust.",
+    "links": [
+     "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+    ]
+   },
+   {
+    "text": "AI agents create unprecedented privacy risks beyond targeting, capable of exposing personal data through autonomous task execution on users' behalf in novel, hard-to-detect ways.",
+    "links": [
+     "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+    ]
+   },
+   {
+    "text": "Sony trained AI systems on PlayStation user data for months before notifying users in late December, exemplifying how companies embed data-harvesting into updated terms after the fact.",
+    "links": [
+     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    ]
+   },
+   {
+    "text": "Meta's AI chief predicted AI will eventually surpass humans and render work unnecessary—a consequential statement from an executive building systems intended to augment rather than replace human capability.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
     ]
    },
    {
-    "text": "Anthropic secretly scanned Claude Desktop users' devices without consent, then removed the module after discovery; developer sentiment toward the company has sharply deteriorated despite soaring stock value.",
-    "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-     "https://latent.space/p/ainews-declaude/"
-    ]
-   },
-   {
-    "text": "Congress now has Democratic control and plans to regulate Big Tech and AI, particularly targeting energy costs and corporate accountability following 2026 campaign messaging.",
-    "links": [
-     "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
-    ]
-   },
-   {
-    "text": "Jewish students are integrating AI into Torah study while deliberately preserving direct learning relationships with rabbis, modeling intentional technology use within traditional educational frameworks.",
+    "text": "Jewish students are integrating AI into Torah study while deliberately preserving direct learning relationships with rabbis, demonstrating how religious communities can adopt tools without displacing foundational human mentorship.",
     "links": [
      "https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis"
     ]
@@ -32,45 +37,124 @@ window.NEWS_DATA = {
   ]
  },
  "lastDigestBrief": {
-  "generatedAt": "2026-12-29T11:33:56.078264+00:00",
+  "generatedAt": "2026-12-30T11:12:24.090159+00:00",
   "bullets": [
    {
-    "text": "Anthropic removed a secret scanning module from Claude Desktop after discovery, sparking a major developer backlash that tanked sentiment toward the company despite its $2 trillion valuation.",
+    "text": "Google again discontinues an AI feature users depended on, removing Camera Coach from Pixel 10/11—a pattern of hyped launches followed by quiet cancellations that undermines consumer trust.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-     "https://latent.space/p/ainews-declaude/"
+     "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
     ]
    },
    {
-    "text": "Trump will allow an AI export control bill limiting China's access to advanced chips to become law without signing it, calling the restrictions misguided despite security implications.",
+    "text": "AI agents create unprecedented privacy risks beyond targeting, capable of exposing personal data through autonomous task execution on users' behalf in novel, hard-to-detect ways.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+     "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
     ]
    },
    {
-    "text": "AI-generated entertainment—music, microdramas, and real-time video worlds—achieved mainstream virality in 2026, signaling consumer acceptance of synthetic media at scale.",
+    "text": "Sony trained AI systems on PlayStation user data for months before notifying users in late December, exemplifying how companies embed data-harvesting into updated terms after the fact.",
     "links": [
-     "https://latent.space/p/ai-media-2026/"
+     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
     ]
    },
    {
-    "text": "Brain-computer interface developers are now pursuing direct AI integration with human cognition, moving from theory to practical implementation efforts.",
+    "text": "Meta's AI chief predicted AI will eventually surpass humans and render work unnecessary—a consequential statement from an executive building systems intended to augment rather than replace human capability.",
     "links": [
-     "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/"
+     "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    ]
+   },
+   {
+    "text": "Jewish students are integrating AI into Torah study while deliberately preserving direct learning relationships with rabbis, demonstrating how religious communities can adopt tools without displacing foundational human mentorship.",
+    "links": [
+     "https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis"
     ]
    }
   ]
  },
  "tasteProfile": {
-  "updatedAt": "2026-12-29T11:33:52.572466+00:00",
+  "updatedAt": "2026-12-30T11:12:19.541745+00:00",
   "voteCount": 7,
   "bullets": [
-   "Interested in AI ethics and moral/religious frameworks for technology governance",
-   "Appreciates concrete examples of AI applications and tech industry developments",
-   "Prefers substantive, informative content over technical release notes and minor updates"
+   "Interested in AI ethics and moral/religious leadership perspectives on technology",
+   "Values practical AI applications and product impacts (Apple chips, Waze features)",
+   "Prefers substantive tech journalism over technical release notes and tool updates"
   ]
  },
  "items": [
+  {
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-30T11:00:48+00:00",
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Google is removing the Camera Coach AI feature from Pixel 10 and Pixel 11 devices on January 31st, discontinuing a photo-assistance tool that was promoted at the phones' launch. This marks another instance of Google eliminating an AI feature after its initial rollout.",
+   "whyMatters": [
+    "Demonstrates recurring pattern of AI features hyped in consumer products failing to deliver sustained value or user adoption",
+    "Raises questions about Google's ability to execute on AI promises and manage user expectations in the competitive smartphone market"
+   ]
+  },
+  {
+   "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-30T11:00:00+00:00",
+   "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "AI agents present new privacy threats beyond traditional targeted advertising, with capabilities to perform tasks on users' behalf that could expose personal data in novel ways. The article warns of escalating privacy concerns as AI systems become more agentic and autonomous.",
+   "whyMatters": [
+    "AI agent autonomy creates privacy risks that existing regulations and user protections may not address",
+    "Raises urgent questions about consent, data exposure, and what guardrails are needed as AI systems take independent actions on behalf of users"
+   ]
+  },
+  {
+   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+   "link": "https://latent.space/p/ainews-gemini-4-breach/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-30T10:40:07+00:00",
+   "summary": "December 29, 2026 — CFP closes tomorrow!",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Latent Space published a note about major themes emerging from AI Engineer Europe 2027, with the call for papers closing on December 30th. The item provides minimal substantive detail about the actual conference themes.",
+   "whyMatters": [
+    "Insufficient information provided to assess concrete impact or significance"
+   ]
+  },
+  {
+   "title": "The top religion news stories of 2026",
+   "link": "https://religionnews.com/2026/12/30/the-top-religion-news-stories-of-2026/",
+   "source": "Religion News Service",
+   "category": "religion",
+   "date": "2026-12-30T08:05:24+00:00",
+   "summary": "(RNS) — A US pope clashed with the president, Muslim Americans made historic political gains and AI brought religious leaders and Silicon Valley into an uneasy dialogue.",
+   "religionScore": 6,
+   "religionHits": [
+    "muslim",
+    "religio"
+   ],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Religion News Service's year-end roundup noted that religious leaders and Silicon Valley engaged in dialogue around AI in 2026, alongside other major religion stories including a US pope's clash with political leadership and Muslim American political gains. AI appears to have bridged religious and tech communities in ways that remain uneasy.",
+   "whyMatters": [
+    "Reflects growing recognition that AI is becoming a material concern for religious communities and clergy, requiring engagement with tech leadership",
+    "Signals that AI governance and ethics discussions increasingly involve religious voices and perspectives, not just technologists and policymakers"
+   ]
+  },
   {
    "title": "Jarvis",
    "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
@@ -639,24 +723,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-26T02:00:37+00:00",
-   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "The Verge reports on Jensen Huang's return to leadership at Nvidia, characterizing it as a poor decision that the board approved despite reservations, driven by Huang's own desire to resume control.",
-   "whyMatters": [
-    "Signals internal governance tensions at a major AI infrastructure company critical to industry development",
-    "Reflects on leadership dynamics and decision-making at the highest levels of AI hardware manufacturing"
-   ]
-  },
-  {
    "title": "Christmas Open Thread: What Is Your Family Using AI For?",
    "link": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
    "source": "404 Media",
@@ -857,27 +923,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Public acceptance of AI-generated content removes a key barrier to AI adoption and may reshape norms around authenticity and content creation online",
     "Widespread comfort with fake content raises questions about media literacy, misinformation, and how communities and educators will need to teach critical evaluation of synthetic media"
-   ]
-  },
-  {
-   "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-   "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-24T11:00:00+00:00",
-   "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-   "religionScore": 4,
-   "religionHits": [
-    "ritual",
-    "spiritual"
-   ],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Pope Leo XIV issued an encyclical addressing AI risks, sparking a trend of \"papal parties\" where tech industry figures gather to read and discuss the religious teaching on AI's dangers. The movement reflects a broader search for ethical frameworks and meaning within Silicon Valley.",
-   "whyMatters": [
-    "Direct intersection of religious authority and tech industry: clergy and religious thinkers are now explicitly engaging with AI ethics at the institutional level",
-    "Tech workers' turn toward religious and spiritual guidance on AI suggests limitations in purely secular corporate ethics frameworks and a demand for deeper ethical grounding in tech leadership"
    ]
   },
   {
@@ -2611,23 +2656,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates courts are penalizing AI use in legal contexts, even when it aids the user",
     "Creates uncertainty for individuals and organizations about permissible AI assistance in formal proceedings"
-   ]
-  },
-  {
-   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-   "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-12-16T05:10:37+00:00",
-   "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "This appears to be a fictional or satirical reference to a hypothetical GPT-6.3 model that could reconstruct documents from incomplete pieces. The title suggests both capability and playful concern about AI advancement.",
-   "whyMatters": [
-    "Represents speculative discourse about future AI capabilities and their implications"
    ]
   },
   {
