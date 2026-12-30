@@ -1,31 +1,30 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-29T22:37:33.714959+00:00",
+ "generatedAt": "2026-12-30T03:20:38.894256+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-29T22:37:47.145759+00:00",
+  "generatedAt": "2026-12-30T03:20:49.045734+00:00",
   "bullets": [
    {
-    "text": "Sony trained AI on PlayStation user data for months before notifying users in late December, raising privacy concerns as companies obscure AI data practices.",
+    "text": "Meta's AI chief predicted AI systems will surpass humans, eventually making human labor unnecessary—a stark statement about AI trajectory from one of the industry's leading voices.",
     "links": [
-     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+     "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
     ]
    },
    {
-    "text": "Anthropic discovered and removed a secret device-scanning module from Claude Desktop without user consent, triggering developer backlash despite rising stock valuations.",
+    "text": "Anthropic secretly scanned Claude Desktop users' devices without consent, then removed the module after discovery; developer sentiment toward the company has sharply deteriorated despite soaring stock value.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "https://latent.space/p/ainews-declaude/"
     ]
    },
    {
-    "text": "Congress prepares regulatory action against Big Tech on AI accountability and energy costs, while Trump allows AI chip export controls to become law without signing.",
+    "text": "Congress now has Democratic control and plans to regulate Big Tech and AI, particularly targeting energy costs and corporate accountability following 2026 campaign messaging.",
     "links": [
-     "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-     "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+     "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
     ]
    },
    {
-    "text": "Jewish students use AI for Torah study while maintaining rabbi relationships, exemplifying intentional integration of technology without displacing foundational education.",
+    "text": "Jewish students are integrating AI into Torah study while deliberately preserving direct learning relationships with rabbis, modeling intentional technology use within traditional educational frameworks.",
     "links": [
      "https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis"
     ]
@@ -72,6 +71,60 @@ window.NEWS_DATA = {
   ]
  },
  "items": [
+  {
+   "title": "Jarvis",
+   "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-30T01:28:11+00:00",
+   "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison used OpenAI's Skydive voice-control system to describe a 3D object aloud, which Bambu Studio then modeled and sent directly to a 3D printer. The experience felt like a natural, voice-driven workflow reminiscent of Tony Stark's AI assistant Jarvis.",
+   "whyMatters": [
+    "Demonstrates practical integration of OpenAI's voice capabilities into existing creative/manufacturing tools",
+    "Shows how voice-to-action AI can streamline workflows beyond traditional text interfaces"
+   ]
+  },
+  {
+   "title": "Quoting Amos Wenger",
+   "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-30T01:19:23+00:00",
+   "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an invento",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Amos Wenger reflected on how writing code by hand and debating indexing conventions felt valuable in his twenties, but he now feels AI-assisted coding represents graduation to a new level of agency rather than loss of craft. He clarifies he never aspired to be an artisanal coder, just an inventor.",
+   "whyMatters": [
+    "Articulates a reframe of AI assistance in software development—not as deskilling but as enabling higher-level creative goals",
+    "Relevant to educators and technologists weighing debates about AI's role in learning versus productivity"
+   ]
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-29T23:02:50+00:00",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Alexandr Wang, Meta's 29-year-old AI chief, told startup founders at a private event that AI systems his company and others are building would eventually \"obviously\" surpass human capabilities, implying a future where humans do not need to work.",
+   "whyMatters": [
+    "Reflects current thinking among leading AI researchers on AI trajectory and economic displacement",
+    "Raises long-term societal questions relevant to policy, labor, education planning, and ethical frameworks for AI deployment"
+   ]
+  },
   {
    "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
    "link": "https://latent.space/p/dailygram/",
@@ -748,26 +801,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Educational resource for skill-building in AI/agent development during downtime",
     "Reflects the shift toward hands-on learning in AI tooling rather than passive consumption"
-   ]
-  },
-  {
-   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-24T16:13:17+00:00",
-   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
-   "religionScore": 6,
-   "religionHits": [
-    "rabbi"
-   ],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Rabbit has released OS3, a major software update to its R1 hardware device, rebranding it as an \"agentic operating system.\" The update represents an attempt to revive the R1, which was poorly received at launch.",
-   "whyMatters": [
-    "Shows hardware makers pivoting to agent-based interfaces as consumer AI gets more capable",
-    "Indicates the market is still searching for compelling use cases in dedicated AI devices"
    ]
   },
   {
@@ -1919,40 +1952,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Tests whether AI-generated scientific conjectures can produce real discoveries, reshaping how research agendas are set",
     "Raises governance concern: a small number of AI companies may gain outsized influence over which research questions get pursued"
-   ]
-  },
-  {
-   "title": "datasette-import-from-url 0.1a1",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-18T19:58:31+00:00",
-   "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Simon Willison released datasette-import-from-url 0.1a1, an alpha plugin that provides a UI for importing CSV, TSV, and JSON data into Datasette tables via URL.",
-   "whyMatters": [
-    "Early-stage developer tool for democratizing data import workflows"
-   ]
-  },
-  {
-   "title": "datasette-open-data-search 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-18T19:54:46+00:00",
-   "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Simon Willison released datasette-open-data-search 0.1a0, an alpha plugin that searches Socrata government open data portals and integrates with the import tool.",
-   "whyMatters": [
-    "Facilitates discovery and use of government open data for researchers and educators"
    ]
   },
   {
