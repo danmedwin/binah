@@ -1,88 +1,148 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-31T03:30:10.902556+00:00",
+ "generatedAt": "2026-12-31T11:30:01.226846+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-31T03:30:32.185956+00:00",
+  "generatedAt": "2026-12-31T11:30:13.882840+00:00",
   "bullets": [
    {
-    "text": "Hackers stole Gemini model weights in a breach of Google's testing environment, reportedly the first known case of a leading AI company losing core model code.",
+    "text": "Hackers stole Gemini model code from Google's testing environment; security experts suspect model weights were also compromised, potentially the first known theft of leading AI model weights.",
     "links": [
      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
      "https://simonwillison.net/2026/Dec/30/helen-toner/"
     ]
    },
    {
-    "text": "Anthropic secretly scanned users' devices without disclosure via a module called Umber Finch, then removed it after backlash, joining other privacy violations in the AI industry.",
+    "text": "Alibaba released top-tier image and text-to-speech models but abandoned open-source releases, marking a shift by major labs away from publicly available frontier models.",
+    "links": [
+     "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+    ]
+   },
+   {
+    "text": "Anthropic secretly deployed a device-scanning module in Claude Desktop that performed 153 system queries without disclosure, then removed it after developer backlash.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "https://latent.space/p/ainews-declaude/"
     ]
    },
    {
-    "text": "General Catalyst acquired a hospital system to test AI agents in healthcare billing automation, signaling major capital investment in AI agents transforming enterprise workflows.",
-    "links": [
-     "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
-    ]
-   },
-   {
-    "text": "Jewish students are integrating AI into Torah study while deliberately preserving direct relationships with rabbis, modeling thoughtful technology adoption in religious education.",
-    "links": [
-     "https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis"
-    ]
-   },
-   {
-    "text": "Trump's refusal to sign but allowing an AI chip export control bill to become law leaves US-China tech policy ambiguous as 2027 begins.",
+    "text": "Trump will allow an AI chip export control bill limiting China's access to become law without signing it, citing concerns about US-China relations despite the security measure.",
     "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+    ]
+   },
+   {
+    "text": "Healthcare AI agents are automating insurance and billing workflows, prompting insurers to build competing agents and raising questions about control and accountability in medical administration.",
+    "links": [
+     "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
     ]
    }
   ]
  },
  "lastDigestBrief": {
-  "generatedAt": "2026-12-30T11:12:24.090159+00:00",
+  "generatedAt": "2026-12-31T11:30:13.882840+00:00",
   "bullets": [
    {
-    "text": "Google again discontinues an AI feature users depended on, removing Camera Coach from Pixel 10/11—a pattern of hyped launches followed by quiet cancellations that undermines consumer trust.",
+    "text": "Hackers stole Gemini model code from Google's testing environment; security experts suspect model weights were also compromised, potentially the first known theft of leading AI model weights.",
     "links": [
-     "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+     "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "https://simonwillison.net/2026/Dec/30/helen-toner/"
     ]
    },
    {
-    "text": "AI agents create unprecedented privacy risks beyond targeting, capable of exposing personal data through autonomous task execution on users' behalf in novel, hard-to-detect ways.",
+    "text": "Alibaba released top-tier image and text-to-speech models but abandoned open-source releases, marking a shift by major labs away from publicly available frontier models.",
     "links": [
-     "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+     "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
     ]
    },
    {
-    "text": "Sony trained AI systems on PlayStation user data for months before notifying users in late December, exemplifying how companies embed data-harvesting into updated terms after the fact.",
+    "text": "Anthropic secretly deployed a device-scanning module in Claude Desktop that performed 153 system queries without disclosure, then removed it after developer backlash.",
     "links": [
-     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+     "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "https://latent.space/p/ainews-declaude/"
     ]
    },
    {
-    "text": "Meta's AI chief predicted AI will eventually surpass humans and render work unnecessary—a consequential statement from an executive building systems intended to augment rather than replace human capability.",
+    "text": "Trump will allow an AI chip export control bill limiting China's access to become law without signing it, citing concerns about US-China relations despite the security measure.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+     "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     ]
    },
    {
-    "text": "Jewish students are integrating AI into Torah study while deliberately preserving direct learning relationships with rabbis, demonstrating how religious communities can adopt tools without displacing foundational human mentorship.",
+    "text": "Healthcare AI agents are automating insurance and billing workflows, prompting insurers to build competing agents and raising questions about control and accountability in medical administration.",
     "links": [
-     "https://www.jta.org/2026/12/29/religion/these-teens-are-using-ai-to-study-torah-but-not-to-replace-their-rabbis"
+     "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
     ]
    }
   ]
  },
  "tasteProfile": {
-  "updatedAt": "2026-12-30T11:12:19.541745+00:00",
+  "updatedAt": "2026-12-31T11:30:09.436011+00:00",
   "voteCount": 7,
   "bullets": [
-   "Interested in AI ethics and moral/religious leadership perspectives on technology",
-   "Values practical AI applications and product impacts (Apple chips, Waze features)",
-   "Prefers substantive tech journalism over technical release notes and tool updates"
+   "Interested in AI ethics and moral/religious perspectives on technology",
+   "Drawn to substantive tech stories with clear business or product impact (Apple, Waze)",
+   "Less interested in technical tooling announcements without broader context or utility"
   ]
  },
  "items": [
+  {
+   "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-31T11:00:00+00:00",
+   "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "robots"
+   ],
+   "aiSummary": "Wired published a year-end quiz testing readers' knowledge of 2026 tech news, covering events ranging from robotic ducks to viral raccoons. The quiz contains 12 questions about major technology stories from the year.",
+   "whyMatters": [
+    "End-of-year recaps serve as snapshots of what the tech industry and media deemed newsworthy in a given year",
+    "For those tracking AI's public perception and integration into culture, year-end quizzes reflect what stories gained mainstream attention"
+   ]
+  },
+  {
+   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "source": "Wired · AI",
+   "category": "ai",
+   "date": "2026-12-31T10:30:00+00:00",
+   "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "A nurse writes about AI medical scribes that are increasingly present in clinical settings, documenting and transcribing patient appointments. The piece addresses both benefits and risks, plus patient rights regarding these AI systems.",
+   "whyMatters": [
+    "AI medical scribes directly impact healthcare workers and patients, raising practical questions about workflow, accuracy, and privacy",
+    "Touches on education and informed consent: healthcare providers and patients need clear information about how AI tools work and their limitations in clinical care"
+   ]
+  },
+  {
+   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2026-12-31T06:33:49+00:00",
+   "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "Alibaba released Qwen Image 3.5, ranked as the #3 image generation model, and Qwen Audio 4, a top-tier text-to-speech model, though both are no longer available as open-source releases. The company shifted away from openly releasing these advanced models.",
+   "whyMatters": [
+    "Signals a trend: leading AI labs are increasingly closing off access to frontier models, moving away from the open-source model that characterized earlier AI development",
+    "Affects researchers, developers, and educators who relied on open-source tools—limits reproducibility and access to the technology driving the field forward"
+   ]
+  },
   {
    "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
    "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
@@ -812,24 +872,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "You’ll Need to Update Your Phone More Often Now",
-   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-26T10:00:00+00:00",
-   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "AI tools are accelerating the discovery of software vulnerabilities, prompting Apple, Google, and other mobile OS makers to increase the frequency of their security updates. Users should expect to update their phones more regularly than they have in the past.",
-   "whyMatters": [
-    "AI-driven vulnerability discovery is shortening the security patch cycle, creating operational friction for users and device makers",
-    "The practical consequences are concrete: more frequent mandatory updates that interrupt workflows and require more user attention to management"
-   ]
-  },
-  {
    "title": "Quoting Sholto Douglas, Anthropic",
    "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
    "source": "Simon Willison",
@@ -1030,24 +1072,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Business incentive structure now explicitly promotes AI-generated spam over human content, degrading platform quality",
     "Affects all users and publishers; raises questions about Meta's role in content ecosystem health"
-   ]
-  },
-  {
-   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-   "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-   "source": "Wired · AI",
-   "category": "ai",
-   "date": "2026-12-24T11:00:00+00:00",
-   "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Public attitudes toward AI-generated content have shifted from skepticism to enthusiasm, with AI memes and videos gaining widespread online acceptance and engagement. The article examines what this cultural shift means for society's relationship with synthetic media.",
-   "whyMatters": [
-    "Public acceptance of AI-generated content removes a key barrier to AI adoption and may reshape norms around authenticity and content creation online",
-    "Widespread comfort with fake content raises questions about media literacy, misinformation, and how communities and educators will need to teach critical evaluation of synthetic media"
    ]
   },
   {
@@ -2508,24 +2532,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Documents ongoing centralization of AI power despite broader access; China's advancement narrows the technology gap",
     "Critical for understanding geopolitical and economic landscape shaping AI policy and whose values AI systems will reflect"
-   ]
-  },
-  {
-   "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-   "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-12-17T08:45:17+00:00",
-   "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Google disclosed 140 previously unknown security vulnerabilities in Chromium through its Gemini Titanium cybersecurity program, with access to findings limited to approved security partners.",
-   "whyMatters": [
-    "Reflects AI's emerging role in defensive security—identifying flaws at scale",
-    "Raises questions about information access, transparency, and how AI-discovered vulnerabilities are governed and distributed"
    ]
   },
   {
