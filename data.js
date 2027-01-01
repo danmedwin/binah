@@ -1,35 +1,40 @@
 window.NEWS_DATA = {
- "generatedAt": "2026-12-31T22:32:03.807335+00:00",
+ "generatedAt": "2027-01-01T03:37:54.729169+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2026-12-31T22:32:30.381803+00:00",
+  "generatedAt": "2027-01-01T03:38:06.200773+00:00",
   "bullets": [
    {
-    "text": "Google's Gemini model weights were likely stolen in an FBI-investigated breach of its testing environment, potentially the first known theft of leading AI model weights.",
+    "text": "Google's Gemini code was stolen in an FBI-investigated breach; security experts warn the stolen weights may represent the first known theft of leading AI model weights.",
     "links": [
      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
      "https://simonwillison.net/2026/Dec/30/helen-toner/"
     ]
    },
    {
-    "text": "Major AI companies are restricting open-source releases: Alibaba closed Qwen's image and audio models, while developer trust in Anthropic eroded after Claude's undisclosed device-scanning module was discovered.",
+    "text": "Meta's $27 billion Louisiana AI data center will require three new gas plants to supply triple New Orleans' annual electricity consumption, raising infrastructure and climate stakes.",
     "links": [
-     "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+     "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+    ]
+   },
+   {
+    "text": "Anthropic secretly deployed device-scanning module in Claude Desktop; after disclosure forced removal, developer sentiment toward the company hit a new low despite stock reaching $2 trillion.",
+    "links": [
      "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
      "https://latent.space/p/ainews-declaude/"
     ]
    },
    {
-    "text": "Healthcare AI agents are automating billing and insurance workflows, with General Catalyst investing $515M in a hospital system to test these systems at scale.",
+    "text": "Sony trained AI systems on PlayStation user personal data for months before notifying users via privacy policy update weeks after data collection began.",
     "links": [
-     "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
     ]
    },
    {
-    "text": "AI agents present escalating privacy risks beyond advertising, including unauthorized task execution on behalf of users; Sony trained AI on PlayStation user data with minimal notification.",
+    "text": "Grok 5 ranks #3 overall and #1 in knowledge work and AI research on FrontierRSI benchmarks, signaling SpaceX Super Intelligence's return to frontier model competition.",
     "links": [
-     "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+     "https://latent.space/p/ainews-grok-5/",
+     "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
     ]
    }
   ]
@@ -82,16 +87,110 @@ window.NEWS_DATA = {
  },
  "items": [
   {
+   "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+   "link": "https://latent.space/p/ainews-grok-5/",
+   "source": "Latent Space",
+   "category": "podcast",
+   "date": "2027-01-01T02:03:22+00:00",
+   "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Grok 5, released by SpaceX Super Intelligence, ranks #3 overall on FrontierRSI benchmarks and #1 in knowledge work and AI research tasks. The blurb raises a question about whether this ranking would hold if certain tasks Claude declined to perform were excluded.",
+   "whyMatters": [
+    "Represents the latest competitive positioning among frontier AI models as of end-of-year 2026",
+    "Shows SpaceX SI gaining ground on established labs in AI capability rankings, particularly for knowledge-intensive work"
+   ]
+  },
+  {
+   "title": "Quoting Ben Collins",
+   "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2027-01-01T01:39:12+00:00",
+   "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actu",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "This is a reflection on making a New Year's resolution to reach out to creators and artists whose work moved you, thanking them for their contributions. The post notes that most people assume creators receive constant compliments, when in reality outreach is rarer than expected.",
+   "whyMatters": [
+    "A reminder about human connection and gratitude that may resonate with educators and community builders",
+    "Speaks to the often-invisible impact creators and teachers have—relevant to anyone making or sharing knowledge"
+   ]
+  },
+  {
+   "title": "unkernel",
+   "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-31T23:47:39+00:00",
+   "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls ar",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Unkernel is a new open-source project that compiles a real Linux kernel to WebAssembly, offering a smaller and faster alternative to full-system emulation approaches like v86. It comes from Pooya Parsa, a developer with established open-source credentials.",
+   "whyMatters": [
+    "Advances the technical capability to run real operating systems in the browser at smaller scale and better performance",
+    "May enable new use cases for distributed computing and edge environments, particularly relevant for educators running interactive technical demos or sandboxed environments"
+   ]
+  },
+  {
+   "title": "Grok 5 and River-1-Base",
+   "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2026-12-31T23:33:36+00:00",
+   "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
+   "themes": [
+    "updates"
+   ],
+   "aiSummary": "On the last day of 2026, SpaceX Super Intelligence announced Grok 5, which ranks highly on internal benchmarks for real-world SpaceX and Tesla engineering tasks. The company formally rebranded from SpaceXSI to \"SI\" earlier in the year, a change documented in their Terms of Service.",
+   "whyMatters": [
+    "Marks a significant capability milestone for SpaceX-backed AI development focused on technical and engineering applications",
+    "Shows continued consolidation of frontier AI work across tech companies beyond traditional AI labs"
+   ]
+  },
+  {
+   "title": "2026’s biggest power play",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "source": "The Verge · AI",
+   "category": "ai",
+   "date": "2026-12-31T22:50:12+00:00",
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [
+    "environment"
+   ],
+   "aiSummary": "Meta's planned AI data center in rural Louisiana was projected to consume three times the electricity used by New Orleans annually, prompting the local utility Entergy to plan three new gas plants to support the $27 billion infrastructure project.",
+   "whyMatters": [
+    "AI infrastructure scale now requires massive energy commitment with environmental and economic consequences for local communities",
+    "Raises questions about sustainability and resource allocation as AI companies expand computational capacity, relevant to ethical considerations in AI development"
+   ]
+  },
+  {
    "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
    "link": "https://latent.space/p/2026-recap/",
    "source": "Latent Space",
    "category": "podcast",
    "date": "2026-12-31T21:37:40+00:00",
-   "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call ...",
+   "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
    "religionScore": 0,
    "religionHits": [],
-   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2ce05-ad66-75b9-b1f7-30f7b7935193/01a2ce05-aee6-7caa-bf9f-2434f8d7ae22.mp3",
-   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/d4933544-aa8c-47f8-a092-ec3775a7abd9/podcast_artwork_20261021-241-xyrobd.jpg?t=1792609818",
+   "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2ce05-ad66-75b9-b1f7-30f7b7935193/01a2ce83-694b-7001-baa9-6ed2652ac275.mp3",
+   "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80,width=384/uploads/asset/file/7277390a-4982-408a-b064-16da5d0d65d0/2026-Greatest-Hits-square.jpg?t=1798761116",
    "themes": [],
    "aiSummary": "Gergely Orosz reflects on how visibility and opportunity in tech—writing about Dan Abramov's Concurrent React talk—hinges partly on luck and existing network effects. The piece explores whether breakthrough moments are genuinely random or shaped by latent structural factors.",
    "whyMatters": [
@@ -648,26 +747,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Explores practical near-term impacts on workplace design and human-AI interaction patterns",
     "Addresses realistic limitations and potential market corrections in AI hype cycle"
-   ]
-  },
-  {
-   "title": "2026’s biggest power play",
-   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-   "source": "The Verge · AI",
-   "category": "ai",
-   "date": "2026-12-28T15:41:27+00:00",
-   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [
-    "environment"
-   ],
-   "aiSummary": "Meta's planned AI data center in rural Louisiana was projected to consume three times the electricity used by New Orleans annually, prompting the local utility Entergy to plan three new gas plants to support the $27 billion infrastructure project.",
-   "whyMatters": [
-    "AI infrastructure scale now requires massive energy commitment with environmental and economic consequences for local communities",
-    "Raises questions about sustainability and resource allocation as AI companies expand computational capacity, relevant to ethical considerations in AI development"
    ]
   },
   {
@@ -1996,24 +2075,6 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "title": "The Web Component (Datasette Advent Day 20)",
-   "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-20T22:50:17+00:00",
-   "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reus",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Simon Willison released a new npm package that makes Datasette Lite—a browser-based version of Datasette that runs via Pyodide and WebAssembly—easier to embed as a reusable web component on any website. Previously, self-hosting this tool required undocumented workarounds; the new package simplifies the process significantly.",
-   "whyMatters": [
-    "Lowers the barrier to embedding interactive data tools in web applications, making it more practical for developers to build data-driven interfaces without server infrastructure",
-    "Extends Datasette's reach beyond dedicated instances to become a componentizable library, potentially useful for educational contexts where institutions want to host interactive datasets"
-   ]
-  },
-  {
    "title": "12 Ways Real People Are Using AI",
    "link": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
    "source": "The AI Daily Brief",
@@ -2029,42 +2090,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates concrete adoption patterns across different professions and ages, relevant for educators understanding how AI is actually being deployed in schools and organizations",
     "Highlights both successes and failures, helping practitioners (including clergy and community leaders) understand realistic implementation challenges rather than hype"
-   ]
-  },
-  {
-   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-   "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-19T23:56:01+00:00",
-   "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube ",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Simon Willison documents how datasette.io and its Advent calendar are built using Datasette, an open-source tool for exploring and publishing data. The post details the technical architecture, including how video transcripts are generated using MacWhisper and Claude Code.",
-   "whyMatters": [
-    "Demonstrates practical application of AI tools (Claude) in developer workflows for automating transcript generation",
-    "Relevant to educators using AI for data publishing and documentation tasks"
-   ]
-  },
-  {
-   "title": "Quoting Maciej Cegłowski",
-   "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-19T21:53:24+00:00",
-   "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrigh",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Maciej Cegłowski observes a stark divide in AI perception: developers and data workers who actively use AI coding assistants view it as transformative, while humanities and social science participants are skeptical, dismissing it as hype.",
-   "whyMatters": [
-    "Highlights the gap between AI adoption in technical versus humanistic fields—important for educators spanning both domains",
-    "Raises questions about how different professional and disciplinary communities evaluate AI's actual impact versus promotional claims"
    ]
   },
   {
@@ -2475,24 +2500,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Documents role of AI in electoral information landscape and company efforts at election security",
     "Relevant for educators tracking how AI shapes political information access and institutional approaches to preventing electoral manipulation"
-   ]
-  },
-  {
-   "title": "Top 5 AI Software Development Trends of 2026",
-   "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-   "source": "Latent Space",
-   "category": "podcast",
-   "date": "2026-12-17T15:00:00+00:00",
-   "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Latent Space identified five defining AI engineering trends of 2026: dim factories, token-maxxing, rogue agents, the SaaSpocalypse, and related developer-facing phenomena reshaping how AI systems are built.",
-   "whyMatters": [
-    "Provides technical landscape snapshot relevant to those tracking AI industry infrastructure shifts",
-    "Terms like 'rogue agents' and 'SaaSpocalypse' signal emerging concerns about AI system reliability and market consolidation"
    ]
   },
   {
