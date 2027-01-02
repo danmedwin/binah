@@ -1,79 +1,98 @@
 window.NEWS_DATA = {
- "generatedAt": "2027-01-02T03:12:56.796008+00:00",
+ "generatedAt": "2027-01-02T10:45:50.692679+00:00",
  "feedCount": 18,
  "highlights": {
-  "generatedAt": "2027-01-02T03:13:22.133011+00:00",
+  "generatedAt": "2027-01-02T10:46:00.048062+00:00",
   "bullets": [
    {
-    "text": "Hackers stole Gemini model code from Google's systems; FBI investigating whether AI model weights were compromised for the first time at a major lab.",
+    "text": "Google's Gemini model weights may have been stolen in an FBI-investigated breach—potentially the first known theft of frontier model weights from a major lab, with significant security implications.",
     "links": [
      "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
      "https://simonwillison.net/2026/Dec/30/helen-toner/"
     ]
    },
    {
-    "text": "Anthropic and Plaud both disclosed major data breaches exposing user conversations and recordings; Anthropic also unintentionally sent chat and location data to a fraud-prevention vendor for two years.",
+    "text": "Anthropic and Plaud both disclosed major data breaches: Anthropic sent user chat titles and location data to a fraud vendor for two years; Plaud's voice recorder exposed private conversations and AI summaries.",
     "links": [
-     "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-     "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+     "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
     ]
    },
    {
-    "text": "Meta's proposed Louisiana data center will require three new gas plants to supply triple New Orleans' annual electricity consumption, raising infrastructure and environmental stakes for AI expansion.",
-    "links": [
-     "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
-    ]
-   },
-   {
-    "text": "AI agents are reshaping healthcare and commerce by automating critical workflows like billing and insurance processing, but present novel privacy risks beyond traditional data harvesting.",
+    "text": "AI agents are reshaping labor markets and healthcare: they automate billing and clinical workflows, but insurers are building competing AI agents while hospitals face evolving consent and oversight challenges.",
     "links": [
      "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
      "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
+    ]
+   },
+   {
+    "text": "Alibaba shifted top image and text-to-speech models away from open-source release, signaling a broader move by major labs toward closed, proprietary AI rather than community availability.",
+    "links": [
+     "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
     ]
    }
   ]
  },
  "lastDigestBrief": {
-  "generatedAt": "2027-01-01T11:46:15.285687+00:00",
+  "generatedAt": "2027-01-02T10:46:00.048062+00:00",
   "bullets": [
    {
-    "text": "Meta's Louisiana AI data center will consume 3x New Orleans' annual electricity, forcing the utility to build three new gas plants—a $27B infrastructure project exemplifying AI's massive energy footprint and regional impacts.",
+    "text": "Google's Gemini model weights may have been stolen in an FBI-investigated breach—potentially the first known theft of frontier model weights from a major lab, with significant security implications.",
     "links": [
-     "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+     "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "https://simonwillison.net/2026/Dec/30/helen-toner/"
     ]
    },
    {
-    "text": "Grok 5 ranks #3 overall and #1 in knowledge work tasks on frontier benchmarks, positioning SpaceX Super Intelligence as a credible third player alongside OpenAI and Anthropic in frontier model competition.",
+    "text": "Anthropic and Plaud both disclosed major data breaches: Anthropic sent user chat titles and location data to a fraud vendor for two years; Plaud's voice recorder exposed private conversations and AI summaries.",
     "links": [
-     "https://latent.space/p/ainews-grok-5/",
-     "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+     "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
     ]
    },
    {
-    "text": "Sony has trained AI systems on PlayStation user data for months with notification arriving weeks after the privacy policy change took effect, raising questions about consent and disclosure timing.",
+    "text": "AI agents are reshaping labor markets and healthcare: they automate billing and clinical workflows, but insurers are building competing AI agents while hospitals face evolving consent and oversight challenges.",
     "links": [
-     "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+     "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+     "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/"
     ]
    },
    {
-    "text": "AI medical scribes are proliferating in clinical settings with insufficient patient awareness of how their data is documented and used, according to nursing professionals flagging consent and rights gaps.",
+    "text": "Alibaba shifted top image and text-to-speech models away from open-source release, signaling a broader move by major labs toward closed, proprietary AI rather than community availability.",
     "links": [
-     "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"
+     "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
     ]
    }
   ]
  },
  "tasteProfile": {
-  "updatedAt": "2027-01-01T11:46:11.096992+00:00",
+  "updatedAt": "2027-01-02T10:45:56.449285+00:00",
   "voteCount": 7,
   "bullets": [
-   "Interested in AI ethics and moral/religious leadership perspectives on technology",
-   "Prefers substantive AI stories with business or cultural impact over technical release notes",
-   "Values reporting on major tech companies (Apple, Waze) and their AI initiatives",
-   "Wants practical or meaningful angles rather than shallow product feature announcements"
+   "Interested in AI ethics and the role of religious/moral leadership in technology governance",
+   "Appreciates practical AI applications and product innovations from major tech companies",
+   "Prefers substantive tech news over low-level developer tool updates and release notes"
   ]
  },
  "items": [
+  {
+   "title": "No more trivial problems",
+   "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+   "source": "Simon Willison",
+   "category": "ai",
+   "date": "2027-01-02T09:01:52+00:00",
+   "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+   "religionScore": 0,
+   "religionHits": [],
+   "audio": "",
+   "image": "",
+   "themes": [],
+   "aiSummary": "Simon Willison observes that AI language models have shifted what programmers consider \"trivial\" versus \"non-trivial\" problems. What once required significant expertise—and was therefore called \"non-trivial\"—can now be generated by imagination-class AI models, making the old distinction less meaningful as a measure of programmer knowledge.",
+   "whyMatters": [
+    "Changes how we measure programmer skill and knowledge; the bar for what counts as achievable without deep expertise has moved significantly upward",
+    "Affects coding education and training—educators must reconsider what actually needs to be taught versus what AI can generate, forcing a rethinking of CS curricula and competency assessment"
+   ]
+  },
   {
    "title": "2026 in LLMs: The year of tools in a loop",
    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
@@ -1857,24 +1876,6 @@ window.NEWS_DATA = {
    "whyMatters": [
     "Demonstrates AI/robotics solving real infrastructure challenges in renewable energy transition",
     "Illustrates human-AI collaboration rather than pure displacement in physically demanding work"
-   ]
-  },
-  {
-   "title": "Datasette Files (Datasette Advent Day 21)",
-   "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-   "source": "Simon Willison",
-   "category": "ai",
-   "date": "2026-12-21T20:27:51+00:00",
-   "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your b",
-   "religionScore": 0,
-   "religionHits": [],
-   "audio": "",
-   "image": "",
-   "themes": [],
-   "aiSummary": "Datasette Files is a plugin that adds file storage and management capabilities to Datasette, allowing files to be attached to database rows or batch-uploaded. It supports storage on local filesystems or cloud services via plugins.",
-   "whyMatters": [
-    "Technical infrastructure development that enables easier data management and sharing",
-    "Incremental tooling improvement rather than transformative AI advance"
    ]
   },
   {
